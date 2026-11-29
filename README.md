@@ -43,7 +43,7 @@ npm run lint       # frontmatter, links, SEO and template contract checks
 
 ## Deploy
 
-Cloudflare Pages project `hela-of-mice-and-magic-guide`, deployed from the repository root with Wrangler. See `scripts/check-deploy-config.mjs` for the pre-deploy gate.
+Cloudflare Workers static assets (worker `hela-of-mice-and-magic-guide`), deployed from `out/` with Wrangler and served on the apex domain and `www`. See `wrangler.jsonc` and `scripts/check-deploy-config.mjs`.
 
 ---
 

@@ -34,8 +34,10 @@ if (!wf) {
     )
   }
   const proj = wf.match(/--project-name[= ]([A-Za-z0-9_.-]+)/)
-  if (!proj && !placeholder) warns.push('deploy.yml 里找不到 --project-name=，本地直传时请显式指定')
+  const workerName = (read(path.join(ROOT, 'wrangler.jsonc')).match(/"name"\s*:\s*"([^"]+)"/) || [])[1]
+  if (!proj && !placeholder && !workerName) warns.push('deploy.yml 里找不到 --project-name=，本地直传时请显式指定')
   else if (proj && !placeholder) { deployProject = proj[1]; oks.push(`部署项目名 = ${proj[1]}`) }
+  else if (workerName && !placeholder) { deployProject = workerName; oks.push(`Worker 名 = ${workerName}`) }
 }
 if (deployProject) oks.push(`本地直传目标项目 = ${deployProject}`)
 

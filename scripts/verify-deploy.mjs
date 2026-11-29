@@ -26,7 +26,11 @@ const arg = (n) => {
 }
 
 const wf = read(path.join(ROOT, '.github', 'workflows', 'deploy.yml'))
-const project = arg('project') || (wf.match(/--project-name[= ]([A-Za-z0-9_.-]+)/) || [])[1] || ''
+const isWorker = process.argv.includes('--worker')
+const project = arg('project')
+  || (wf.match(/--project-name[= ]([A-Za-z0-9_.-]+)/) || [])[1]
+  || (isWorker ? (read(path.join(ROOT, 'wrangler.jsonc')).match(/"name"\s*:\s*"([^"]+)"/) || [])[1] : '')
+  || ''
 const cfg = read(path.join(ROOT, 'lib', 'site-config.ts'))
 const siteUrl = (arg('url') || (cfg.match(/SITE_URL\s*=\s*['"`]([^'"`]+)['"`]/) || [])[1] || '').replace(/\/+$/, '')
 const expectCommit = (process.env.EXPECT_COMMIT || process.env.GITHUB_SHA || '').slice(0, 7)
@@ -37,11 +41,26 @@ const fail = []
 const ok = []
 const warn = []
 
-if (!project) fail.push('拿不到 CF Pages 项目名（用 --project=xxx 或 deploy.yml 的 --project-name）')
+if (!project) fail.push('拿不到部署名（用 --project=xxx、deploy.yml 的 --project-name 或 wrangler.jsonc 的 name）')
 if (!siteUrl) fail.push('拿不到 SITE_URL（lib/site-config.ts）')
 
 // ── 1/2) CF API 回读 canonical deployment ────────────────────────
-if (project && token && account) {
+if (project && token && account && isWorker) {
+  try {
+    const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${account}/workers/scripts/${project}`, {
+      headers: { Authorization: `Bearer ${token}`, Accept: 'application/json' },
+    })
+    if (r.status === 204) {
+      ok.push(`Worker ${project} 存在`)
+    } else {
+      const j = await r.json()
+      if (!j.success) fail.push(`CF API 读取 Worker ${project} 失败：${JSON.stringify(j.errors)}`)
+      else ok.push(`Worker ${project} 存在（modified ${String(j.result?.modified_on || '').slice(0, 16)}）`)
+    }
+  } catch (e) {
+    fail.push(`CF API 请求异常：${String(e).slice(0, 120)}`)
+  }
+} else if (project && token && account) {
   try {
     const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${account}/pages/projects/${project}`, {
       headers: { Authorization: `Bearer ${token}` },

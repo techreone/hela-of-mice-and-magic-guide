@@ -80,7 +80,8 @@
     "pagefind": "^1.5.2",
     "png-to-ico": "^3.0.2",
     "satori": "^0.26.0",
-    "typescript": "^5.7.0"
+    "typescript": "^5.7.0",
+    "wrangler": "^4.169.1"
   },
   "description": "SiteForge — 通用内容站/工具站前端框架（Next.js SSG + MDX + Pagefind + 集中式 JSON-LD），源自 RogueWiki"
 }
