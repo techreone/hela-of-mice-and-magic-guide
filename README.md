@@ -45,6 +45,8 @@ npm run lint       # frontmatter, links, SEO and template contract checks
 
 Cloudflare Workers static assets (worker `hela-of-mice-and-magic-guide`), deployed from `out/` with Wrangler and served on the apex domain and `www`. See `wrangler.jsonc` and `scripts/check-deploy-config.mjs`.
 
+Cloudflare Pages project creation was unavailable (the account is at its 10-project limit), so the same static export is served by a Workers static-asset script. The GitHub Actions workflow and local release path are both `npm run build && npx wrangler deploy`.
+
 ---
 
 Unofficial fan site. Hela: of Mice & Magic is developed by Windup Games AB and published by Knights Peak Interactive.
