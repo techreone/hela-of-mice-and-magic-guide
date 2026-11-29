@@ -136,6 +136,10 @@ The October 2026 demo runs roughly 35 to 50 minutes, depending on how much you e
 
 In the demo the six rituals are optional side content, and the main route only needs 48 Glimmer for the zipline fire. Whether the full game keeps every ritual optional has not been confirmed, so treat them as recommended detours rather than mandatory steps.
 
+### How long is the full game?
+
+There is no official completion time yet. The demo is 35 to 50 minutes, and the full game is a much larger open region, so treat any hour count you see before launch as an estimate.
+
 ## Sources & further reading
 
 - [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — release date, co-op wording and PC requirements.

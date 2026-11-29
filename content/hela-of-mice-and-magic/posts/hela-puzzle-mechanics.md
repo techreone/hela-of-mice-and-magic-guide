@@ -131,6 +131,10 @@ The demo caps you at three echoes. You stand on a plate, hold Q to leave a copy,
 
 No. It needs four bodies, not four people. Three Shades plus your mouse satisfy it in solo play, and the same room works with two local players who each place echoes.
 
+### Can I open the four-plate door solo?
+
+Yes. Stand on one plate, hold the Shade button to leave a copy on each of the other three, then take the fourth plate yourself. The demo caps you at three copies, which is exactly enough.
+
 ## Sources & further reading
 
 - [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — release date, co-op wording and PC requirements.

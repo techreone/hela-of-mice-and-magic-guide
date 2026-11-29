@@ -142,6 +142,10 @@ It counts bodies, not button presses. Place three Shades with a held Q, stand on
 
 Check the mouse count on the card, stand inside the ritual circle and press F. If the prompt is greyed out, you are short of the required number of mice; add a Shade or bring a co-op partner before resetting.
 
+### Is there a hint button?
+
+No hint system is listed on the store pages. The ritual cards show the required mouse count and difficulty, and the stone frogs repeat the local rule, but there is no skip prompt.
+
 ## Sources & further reading
 
 - [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — release date, co-op wording and PC requirements.

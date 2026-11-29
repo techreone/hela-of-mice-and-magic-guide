@@ -2,7 +2,7 @@
 
 English guide site for **Hela: of Mice & Magic** — <https://hela-of-mice-and-magic.wiki>
 
-A static Next.js 15 site built from [`gamewiki-base`](https://github.com/techreone/gamewiki-base). Ten long-form guides cover release times and platform differences, the walkthrough, puzzle rules, co-op, collectibles, stuck points, achievements, story, performance settings and an FAQ.
+A static Next.js 15 site built from [`gamewiki-base`](https://github.com/techreone/gamewiki-base). Twenty long-form guides cover release times and platform differences, the demo, the walkthrough, puzzle rules, co-op, collectibles, stuck points, achievements, story, performance settings, buying questions and an FAQ.
 
 ## Stack
 
@@ -25,14 +25,24 @@ npm run lint       # frontmatter, links, SEO and template contract checks
 | Guide | URL |
 | --- | --- |
 | Release time and platforms | `/guides/hela-release-time-platforms` |
+| Demo guide | `/guides/hela-demo-guide` |
 | Full walkthrough | `/guides/hela-full-walkthrough` |
 | Puzzle mechanics | `/guides/hela-puzzle-mechanics` |
 | Co-op guide | `/guides/hela-coop-guide` |
+| Local co-op | `/guides/hela-local-co-op` |
+| Crossplay | `/guides/hela-crossplay` |
 | Collectibles index | `/guides/hela-collectibles` |
 | Stuck points | `/guides/hela-stuck-points` |
 | Achievements and trophies | `/guides/hela-achievements-guide` |
 | Story and characters | `/guides/hela-story-characters` |
 | Settings and performance | `/guides/hela-settings-performance` |
+| Switch 2 | `/guides/hela-switch-2-guide` |
+| PS5 | `/guides/hela-ps5-guide` |
+| Xbox | `/guides/hela-xbox-guide` |
+| Switch 1 and PS4 | `/guides/hela-switch-1-ps4` |
+| PC requirements | `/guides/hela-pc-requirements` |
+| Price and editions | `/guides/hela-price-editions` |
+| Game Pass | `/guides/hela-game-pass` |
 | FAQ | `/guides/hela-faq` |
 
 ## Editorial rules

@@ -125,6 +125,10 @@ Yes. The full adventure is playable alone, and the Shade System supplies the ext
 
 Steam lists local split-screen for two players alongside online co-op for up to four. The demo supported local split-screen only, so verify the final build's menu after launch before planning a living-room session around it.
 
+### Can two players share one copy online?
+
+No. Local split-screen uses one copy, but online co-op needs one copy and one platform account per player. GameShare on Switch 2 is the exception for invited sessions.
+
 ## Sources & further reading
 
 - [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — release date, co-op wording and PC requirements.

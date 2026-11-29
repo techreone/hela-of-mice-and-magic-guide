@@ -135,6 +135,10 @@ The game is built around open exploration and story fragments can be found in an
 
 The demo treats trinkets as wearable equipment with effects that appear once equipped, but it does not publish numbers. Do not expect a damage or drop-rate system; treat them as small traversal or interaction modifiers until the community tests them.
 
+### Are collectibles chapter-locked?
+
+Some are. Traversal upgrades and story progress open areas you cannot reach at the start, so a first pass will leave items behind. The index marks the ones that need a later return.
+
 ## Sources & further reading
 
 - [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — release date, co-op wording and PC requirements.

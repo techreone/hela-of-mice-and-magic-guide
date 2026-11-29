@@ -38,7 +38,7 @@ The colon-less, "and" version is a search-friendly variant, not an alternate tit
 
 ### When does Hela release?
 
-1 December 2026. The PlayStation Store lists a precise unlock at **10:00 UTC**, and Steam's countdown points at the same window. Switch 2 and Xbox typically unlock at local midnight, so check the console's own timer.
+1 December 2026. The PlayStation Store lists a precise unlock at **10:00 UTC**, Steam's countdown points at the same window, and Xbox product data resolves to the same time. Switch 2 typically follows the eShop's local clock, so check the console's own timer.
 
 The full timezone table is in the [release-time guide →](/guides/hela-release-time-platforms).
 

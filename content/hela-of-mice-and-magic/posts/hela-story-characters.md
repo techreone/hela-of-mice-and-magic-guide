@@ -137,6 +137,10 @@ Hela is the witch in the title. You play one of her field-mouse familiars, carry
 
 No branching ending has been confirmed. The developers have said story fragments can be found in any order, which makes the telling non-linear, but that is not the same as multiple finales. Treat ending claims as unverified until players finish the retail build.
 
+### Is the witch playable?
+
+No. You play one of her mouse familiars, and the witch is the person you are helping. The store copy describes her as growing ill and sending her smallest familiars out into the world, not as a second playable character.
+
 ## Sources & further reading
 
 - [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — release date, co-op wording and PC requirements.

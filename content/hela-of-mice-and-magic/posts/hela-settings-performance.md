@@ -133,6 +133,10 @@ Windows 10 64-bit, an Intel i5-8600K or AMD Ryzen 5 2600, 16 GB of RAM, a GTX 10
 
 Nintendo's listing confirms TV, tabletop and handheld modes plus HDR, but it does not publish frame-rate or resolution targets. There is no separate performance-mode toggle in the official feature list, so judge it from the launch build rather than a promised number.
 
+### Is there a 60 fps mode on PS5?
+
+Sony lists the game as PS5 Pro Enhanced but does not publish resolution or frame-rate modes. Treat 60 fps as unconfirmed until the retail build is tested.
+
 ## Sources & further reading
 
 - [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — release date, co-op wording and PC requirements.

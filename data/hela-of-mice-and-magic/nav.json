@@ -1,7 +1,7 @@
 [
   {
     "label": "Getting Started",
-    "slugs": ["hela-release-time-platforms", "hela-settings-performance", "hela-faq"]
+    "slugs": ["hela-release-time-platforms", "hela-demo-guide", "hela-settings-performance", "hela-faq"]
   },
   {
     "label": "Walkthrough",
@@ -17,11 +17,18 @@
   },
   {
     "label": "Co-op",
-    "slugs": ["hela-coop-guide"]
+    "slugs": ["hela-coop-guide", "hela-local-co-op", "hela-crossplay"]
+  },
+  {
+    "label": "Platforms",
+    "slugs": ["hela-switch-2-guide", "hela-ps5-guide", "hela-xbox-guide", "hela-switch-1-ps4", "hela-pc-requirements"]
+  },
+  {
+    "label": "Buying",
+    "slugs": ["hela-price-editions", "hela-game-pass"]
   },
   {
     "label": "Reference",
     "slugs": ["hela-story-characters"]
   }
 ]
-

@@ -30,7 +30,7 @@ The table converts the PS5 timestamp. All rows are 1 December 2026; none of thes
 
 | Zone | Local unlock | Notes |
 |---|---|---|
-| Pacific (PST) | 02:00 | Midnight launch stream territory |
+| Pacific (PST) | 02:00 | |
 | Mountain (MST) | 03:00 | |
 | Central (CST) | 04:00 | |
 | Eastern (EST) | 05:00 | |
@@ -53,24 +53,24 @@ Sony's storefront exposes a machine-readable release date: `2026-12-01T10:00:00Z
 
 The [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) is equally clear about the date but not the hour. Valve unlocks games when the store backend flips them, usually on the hour, and the countdown above is consistent with 10:00 UTC. If you are on PC and the button still says "Coming soon" at 10:05, restart the client before assuming a delay.
 
-## Switch 2 and Xbox: local midnight, not 10:00 UTC
+## Switch 2 and Xbox: what each store shows
 
-Nintendo and Microsoft generally release on the local midnight of the console's region, and neither listing publishes a global hour. The Switch 2 eShop page lists 1 December and a 6.8 GB download; the Xbox store lists the same date and confirms Game Pass availability. Do not convert 10:00 UTC for these two. Check the countdown on the console itself.
+Nintendo's eShop page lists 1 December and a 6.8 GB download, but it does not publish a global hour. Xbox is different: its product data resolves to **2026-12-01T10:00:00Z**, the same timestamp as the PS5 store, so Xbox is not a local-midnight launch in every region. Treat Xbox as a 10:00 UTC release and Switch 2 as a local store clock until Nintendo publishes a global time. The console countdown is the final authority on both.
 
 | Platform | Storefront unlock | First-party performance notes |
 |---|---|---|
 | PS5 | 10:00 UTC, per PS Store | PS5 Pro Enhanced; power-saver mode supported |
 | PC (Steam) | Aligns with 10:00 UTC | 15 GB install; 1080p30 minimum, 1440p40 recommended solo |
-| Xbox Series X\|S | Local midnight, check console timer | 4K, HDR10, 60 fps and above on Series X; Play Anywhere |
-| Switch 2 | Local midnight, check console timer | TV, tabletop and handheld; HDR; touch screen; 6.8 GB |
+| Xbox Series X\|S | 10:00 UTC per product data, check console timer | 4K, HDR10, 60 fps and above on Series X; Play Anywhere |
+| Switch 2 | eShop local clock, usually midnight; check console timer | TV, tabletop and handheld; HDR; touch screen; 6.8 GB |
 
-If you own more than one platform, the Xbox version is the safest midnight pick because Play Anywhere gives you the PC build with the same purchase. On PlayStation and Steam you are buying separately.
+If you own more than one platform, Xbox and PS5 share the same 10:00 UTC window, and Play Anywhere gives you the PC build with the same Xbox purchase. Switch 2 is the one to check on the console, because Nintendo has not published a global hour. On PlayStation and Steam you are buying separately.
 
 > [!guide] hela-settings-performance
 
 ## What each version includes
 
-All four versions are the same game. The differences are in delivery, not content: no platform-exclusive levels, mice or story chapters have been announced. Cross-play is listed on the Xbox storefront, and cross-save is confirmed only through Xbox cloud saves. Sony, Nintendo and Steam cloud-save support has not been stated in the listings we checked.
+All four versions are the same game. The differences are in delivery, not content: no platform-exclusive levels, mice or story chapters have been announced. Cross-play is listed on the Xbox storefront. Cross-save itself has not been announced; Xbox cloud saves cover the Xbox and PC versions, not a save moving to PS5 or Switch 2. Sony, Nintendo and Steam cloud-save support has not been stated in the listings we checked.
 
 | Edition | Price | What is inside |
 |---|---|---|
@@ -89,7 +89,7 @@ The Harmony Edition soundtrack is credited to Frida, and the poster doubles as a
 
 ## Still unconfirmed
 
-- A single global unlock minute for Switch 2 and Xbox.
+- A single global unlock minute for Switch 2.
 - Preload windows on any platform.
 - Cross-save between PlayStation, Switch 2 and PC.
 - Whether the full game keeps the demo's split-screen-only restriction for local play (the store pages say two-player local, four-player online).
@@ -109,11 +109,16 @@ The PlayStation Store lists 10:00 UTC on 1 December 2026. That is 02:00 PST, 05:
 
 No. It launches the same day on PC, PlayStation 5, Xbox Series X|S and Nintendo Switch 2. The Switch 2 version is a separate build with handheld and TV modes, not a port that arrives later.
 
+### Does Hela unlock at midnight on Steam?
+
+No. Steam showed a countdown pointing to roughly 10:00 UTC on 1 December, not local midnight. The store clock on your account is the final check.
+
 ## Sources & further reading
 
 - [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — release date, co-op wording and PC requirements.
 - [Official Hela site](https://hela.jindermanpublishing.com/) — setting, mechanics and character premise.
 - [PlayStation Store listing](https://store.playstation.com/en-us/concept/10012485) — PS5 release timestamp and accessibility tags.
+- [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) — Xbox release timestamp, Game Pass and Play Anywhere labels.
 
 > [!next] Keep reading
 > - [Settings and performance →](/guides/hela-settings-performance)

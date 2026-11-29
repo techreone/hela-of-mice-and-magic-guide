@@ -144,6 +144,10 @@ Xbox and Epic list 32 achievements worth 1,000 points. PlayStation 5 reports 30 
 
 Cogs Are Turning asks for 10 rituals in a single playthrough, so spreading them across saves will not count. The Great Trek and Danger Mouse also need deliberate setup rather than normal story progress.
 
+### Do achievements unlock in the demo?
+
+No. The demo did not add achievement progress, and the 32 achievements listed on the store pages apply to the full game.
+
 ## Sources & further reading
 
 - [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — release date, co-op wording and PC requirements.
