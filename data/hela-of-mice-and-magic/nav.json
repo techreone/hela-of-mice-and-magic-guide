@@ -1,0 +1,27 @@
+[
+  {
+    "label": "Getting Started",
+    "slugs": ["hela-release-time-platforms", "hela-settings-performance", "hela-faq"]
+  },
+  {
+    "label": "Walkthrough",
+    "slugs": ["hela-full-walkthrough", "hela-stuck-points"]
+  },
+  {
+    "label": "Puzzles",
+    "slugs": ["hela-puzzle-mechanics"]
+  },
+  {
+    "label": "Collectibles",
+    "slugs": ["hela-collectibles", "hela-achievements-guide"]
+  },
+  {
+    "label": "Co-op",
+    "slugs": ["hela-coop-guide"]
+  },
+  {
+    "label": "Reference",
+    "slugs": ["hela-story-characters"]
+  }
+]
+

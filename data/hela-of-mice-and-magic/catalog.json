@@ -1,0 +1,14 @@
+{
+  "slug": "hela-of-mice-and-magic",
+  "name": "Hela: of Mice & Magic",
+  "description": "English guides for Hela: of Mice & Magic: release times, a stage-by-stage walkthrough, puzzle and Shade rules, co-op setup, collectibles and achievements.",
+  "about": "Hela: of Mice & Magic is a wholesome 3D open-world adventure from Windup Games, published by Knights Peak Interactive. You play a mouse familiar carrying the witch's magical Froggy backpack through a handcrafted region inspired by northern Sweden. This site covers the systems the game explains lightly: Shade puzzles, brewing, traversal, collectibles, co-op and platform differences. Facts are checked against the Steam store page, the official site and first-party platform listings; unverified numbers are labelled as such.",
+  "categories": [
+    {
+      "slug": "posts",
+      "name": "Guides",
+      "description": "Long-form Hela guides: walkthrough, puzzles, co-op, collectibles and reference"
+    }
+  ],
+  "icon": "/images/site/icon-256.webp"
+}
