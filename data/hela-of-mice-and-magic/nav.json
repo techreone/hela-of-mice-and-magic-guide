@@ -1,7 +1,7 @@
 [
   {
     "label": "Getting Started",
-    "slugs": ["hela-release-time-platforms", "hela-demo-guide", "hela-settings-performance", "hela-faq"]
+    "slugs": ["hela-release-time-platforms", "hela-of-mice-and-magic-release-2026-12-01", "hela-demo-guide", "hela-settings-performance", "hela-faq"]
   },
   {
     "label": "Walkthrough",
@@ -32,3 +32,4 @@
     "slugs": ["hela-story-characters"]
   }
 ]
+

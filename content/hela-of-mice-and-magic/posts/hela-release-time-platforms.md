@@ -15,7 +15,7 @@ humanizedAt: "2026-11-30"
 
 Hela: of Mice & Magic releases on 1 December 2026. The one hard timestamp we have comes from the PlayStation Store, which lists the launch at **10:00 UTC**. Steam's countdown on 29 November pointed at the same window, and the remaining platforms unlock through their own storefront clocks rather than a single global switch.
 
-That distinction matters if you are planning a launch-night session. This page collects the confirmed times, the platform differences that affect your first hour, and the handful of details that are still unverified. For setup advice after you are in, see the [settings and performance guide →](/guides/hela-settings-performance).
+That distinction matters if you are planning a launch-night session. This page collects the confirmed times, the platform differences that affect your first hour, and the handful of details that are still unverified. For setup advice after you are in, see the [settings and performance guide →](/guides/hela-settings-performance). For the launch-day checklist, including the Switch 2 price and co-op setup, see the [release-day guide →](/guides/hela-of-mice-and-magic-release-2026-12-01).
 
 > [!note] One timestamp, several storefronts
 > 10:00 UTC is the only launch time published in a first-party listing. Treat the other platform times below as storefront behaviour, not as announcements.
