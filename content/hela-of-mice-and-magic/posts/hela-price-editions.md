@@ -14,6 +14,8 @@ humanizedAt: "2026-11-30"
 
 The only standard-edition price confirmed at the time of writing is **$29.99 for the Switch 2 digital version**. The **Harmony Edition is $39.99** and includes physical extras. PS5, Xbox and Steam standard editions were not showing a price on their store pages on 30 November 2026, so any $29.99 figure for those platforms is tracking, not an official listing. That distinction is the whole point of this page. For the unlock clock and version differences, the [release time guide](/guides/hela-release-time-platforms) has the wider table.
 
+Update for 1 December 2026: the game is out, and every store now lists the standard edition at $29.99. Steam, Xbox and the Switch 2 eShop are selling it at $25.49 with a 15% launch discount, and the PS5 version drops to $25.49 for PS Plus members. The [launch day guide →](/guides/hela-of-mice-and-magic-release-2026-12-01) has each price with its end date.
+
 > Official source: [Nintendo US store listing](https://www.nintendo.com/us/store/products/hela-of-mice-and-magic-switch-2) for the Switch 2 edition and file size, checked 30 November 2026.
 
 > [!note] Prices move
