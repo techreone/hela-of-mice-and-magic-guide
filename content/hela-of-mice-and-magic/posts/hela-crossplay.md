@@ -1,124 +1,128 @@
 ---
 title: "Hela: of Mice & Magic Crossplay Explained"
 mainKeyword: "Hela of Mice and Magic crossplay"
-description: "Xbox lists cross-platform co-op for Hela, but the exact platform pairs are unpublished. Here is what is confirmed, what is not, and how cross-save works."
-lastUpdated: "2026-11-30"
+description: "Hela supports crossplay through Epic Online Services. Xbox and Steam list it, but the full platform-pair chart is still undocumented. Here is what works."
+lastUpdated: "2026-12-08"
 date: "2026-11-30"
 img: "/images/hela-of-mice-and-magic/coop-branch.webp"
 related: ["hela-coop-guide", "hela-local-co-op", "hela-xbox-guide", "hela-switch-2-guide"]
+faq: true
 humanized: true
-humanizedAt: "2026-11-30"
+humanizedAt: "2026-12-08"
 ---
 
 # Hela of Mice and Magic Crossplay: Confirmed Pairs and Unknowns
 
-Crossplay is **partly confirmed**. The Xbox store page explicitly lists **cross-platform co-op**, which is the only first-party page that uses that phrase. Sony's and Nintendo's pages do not list it, and none of the stores publish a platform-pair chart. So the honest answer is: crossplay exists as a listed Xbox feature, but Xbox-to-PS5, Xbox-to-Switch 2 and PS5-to-Switch 2 are not confirmed. Cross-save is a separate feature and has not been announced at all. For the mode basics, read the [co-op guide](/guides/hela-coop-guide).
+Yes, Hela supports crossplay. Steam lists Cross-Platform Multiplayer and Xbox lists Xbox cross-platform co-op, and the PC build uses Epic Online Services for online play. The part that is still undocumented is the full platform-pair chart: Xbox to PC is the safest pair, while PS5 and Switch 2 crossplay are not spelled out on their store pages.
 
-> Official source: [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for the cross-platform co-op listing, checked 30 November 2026.
+That matters before you buy a second copy. The game supports four-player online co-op and two-player local split-screen, but crossplay is a backend feature, not a promise that every pair of platforms can invite each other. For the mode basics, read the [co-op guide ->](/guides/hela-coop-guide).
+
+> Official source: [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the Cross-Platform Multiplayer and Epic Online Services labels, checked 8 December 2026.
 
 > [!note] Crossplay is not cross-save
-> Crossplay lets different platforms join the same session. Cross-save lets the same save file move between platforms. Hela has one listed feature and no announcement for the other.
+> Crossplay lets different platforms join the same session. Cross-save moves the same save file between platforms. Hela has the first and has not announced the second.
 
 ## What each store actually says
 
 | Platform | Crossplay wording | Cross-save wording |
 |---|---|---|
-| Xbox Series X\|S | Cross-platform co-op listed | Cloud saves listed, Xbox/PC only |
-| PC (Steam) | No crossplay wording on the page | Steam Cloud listed, Steam only |
-| PS5 | No crossplay wording on the concept page | No announcement |
-| Switch 2 | No crossplay wording on the eShop page | No announcement |
+| Xbox Series X\|S | Xbox cross-platform co-op listed | Xbox cloud saves, Xbox and PC |
+| PC (Steam) | Cross-Platform Multiplayer listed | Steam Cloud, Steam only |
+| PS5 | Online co-op listed; crossplay not named | No announcement |
+| Switch 2 | Online co-op and GameShare listed; crossplay not named | No announcement |
 
-This table is deliberately boring. It shows how little the stores confirm. A feature can exist without being advertised, but a buying decision should not rely on an unadvertised feature.
+Steam also lists a third-party account requirement for online play: the game uses Epic Online Services and supports linking to a Steam account. That is the clearest technical signal. EOS is platform-agnostic, so a PC host can usually invite console players through the game's own friend system rather than Steam friends.
 
-The Xbox cloud-save label is also narrower than it sounds. It covers Xbox consoles and the PC version through Play Anywhere. It does not mean a PS5 save can move to Xbox.
+The store labels still do not list which console versions are certified. Treat the table as documented support, not a guarantee for every pair.
 
 ## The platform-pair matrix
 
 | Pair | Status | What to do |
 |---|---|---|
-| Xbox ↔ PC | Most likely | Both are Microsoft storefronts; test with one copy each |
-| Xbox ↔ PS5 | Unconfirmed | Do not buy a second copy yet |
-| Xbox ↔ Switch 2 | Unconfirmed | Nintendo's page does not list crossplay |
-| PS5 ↔ PC | Unconfirmed | Steam and PlayStation are separate networks |
-| PS5 ↔ Switch 2 | Unconfirmed | No store page lists this pair |
-| Switch 2 ↔ PC | Unconfirmed | GameShare is not crossplay |
+| Xbox to PC | Documented by both stores | Safe to plan around |
+| PC to PS5 | Not documented | Test with one session before buying |
+| PC to Switch 2 | Not documented | GameShare is local, not crossplay |
+| Xbox to PS5 | Not documented | Do not assume it works |
+| Xbox to Switch 2 | Not documented | Nintendo's page does not list crossplay |
+| PS5 to Switch 2 | Not documented | No store page lists this pair |
 
-The Xbox-to-PC pair is the safest because Play Anywhere already ties the two storefronts together for ownership and cloud saves. That does not guarantee crossplay, but it is the pair with the most shared infrastructure.
-
-If you are planning a four-player group, the safest setup is four players on the same platform family. Mixed groups should test with one session before anyone buys a copy for a different platform.
+The Xbox-to-PC pair is the only one both storefronts describe. The PC build's EOS backend makes other pairs plausible, but "plausible" is not a buying recommendation. If your group is split across PS5 and Xbox, buy on the platform where most of you already play and use local split-screen for the rest.
 
 ## How online co-op is structured
 
-Hela supports **four-player online co-op** and **two-player local split-screen**. The local mode is on one device; the online mode uses separate devices and copies. There is no four-player split-screen mode.
+Hela supports four players online and two players locally. Online sessions use separate devices and separate copies of the game. There is no four-player split-screen mode, and no shared-screen mode where two players use one account.
 
-The Steam version uses Epic Online Services for online play, which means players may need an Epic account linked to the game. That is a Steam-side requirement, not a universal one. Console versions use their own platform networks, and the store pages do not spell out every account step.
+A typical session:
 
-A typical online session looks like this:
-
-1. Start the game and load a save.
-2. Open the co-op menu and choose online.
-3. Invite players through the platform's friend list or the game's invite system.
+1. Load a save and open the co-op menu.
+2. Choose online play.
+3. Invite through the game's EOS friend flow or your platform's invite system.
 4. Confirm the lobby size, up to four.
-5. Start when everyone has loaded into the same area.
+5. Wait for every player to load before starting a puzzle that needs all four.
 
-The exact invite flow may differ by platform. If the invite fails, check that both players are on the same game version and that the host's session is set to public or friends-only.
+The host controls progress. Guests keep their own cosmetics and achievements, but story progress is tied to the host's save. If you are swapping hosts, finish the current quest first.
 
 ![Two mice crossing a branch bridge in Hela](/images/hela-of-mice-and-magic/coop-branch.webp)
 
-## Why crossplay is hard to confirm before launch
+## Why the platform chart is still incomplete
 
-Crossplay requires more than a network connection. The developer has to connect each platform's account system, matchmaking service and party invites. A store label can be added for a feature that is still being tested, and it can be removed if certification fails.
+Crossplay needs account linking, matchmaking and party invites on each platform. A store label can be added before certification is finished, and Sony and Nintendo use different wording for the same feature. Steam's EOS label is the most useful clue because it names the backend rather than the marketing feature.
 
-That is why the Xbox wording matters but is not conclusive. It tells you the feature is planned for the Xbox build. It does not tell you which platforms are certified, whether crossplay is limited to friends, or whether it works for the full campaign.
-
-The absence of the label on PS5 and Switch 2 is also not proof of absence. Sony and Nintendo use different terminology, and some games support crossplay without advertising it on the store page. The only way to know is a live test after launch.
+The practical test is simple: host a session on one platform, send an invite to a friend on the other, and see whether the lobby accepts the join. Do this before anyone buys a copy for a different platform. A failed invite is cheaper than a second purchase.
 
 > [!guide] hela-coop-guide
 
 ## Cross-save and progression
 
-No cross-save feature has been announced. That means you should assume your save stays on the platform where you started it. If you play on Xbox and then buy the game on PS5, plan on a new save.
+No cross-save feature has been announced. Assume your save stays on the platform where you started it. If you play on Xbox and then buy on PS5, plan on a new save.
 
-There is one exception worth knowing: Xbox Play Anywhere and cloud saves cover the Xbox console and the PC version. That is a cross-device save within the Xbox ecosystem, not a cross-platform save. The [Xbox guide](/guides/hela-xbox-guide) explains how Play Anywhere works.
+There are two ecosystem-level exceptions:
 
-Steam Cloud is separate. It keeps your Steam save across Steam devices, not between Steam and a console. If you switch from Steam to Xbox, you are starting over unless the developer adds a cross-save system later.
+- **Xbox Play Anywhere and cloud saves** cover the Xbox console and the Microsoft Store PC version. That is cross-device within Xbox, not cross-platform.
+- **Steam Cloud** keeps a Steam save across Steam devices. It does not move a save to a console.
+
+The [Xbox guide ->](/guides/hela-xbox-guide) explains Play Anywhere. The [local co-op guide ->](/guides/hela-local-co-op) covers the zero-network option.
 
 ## Account requirements
 
-- **Steam**: online play uses Epic Online Services, so an Epic account link may be required.
-- **Xbox**: use your Microsoft account; Game Pass and Play Anywhere are tied to it.
-- **PS5**: use your PlayStation Network account; PlayStation Plus may be required for online sessions.
-- **Switch 2**: use your Nintendo account; Nintendo Switch Online may be required for online sessions.
+- **Steam:** online play uses Epic Online Services, so link an Epic account if prompted.
+- **Xbox:** use your Microsoft account. Game Pass and Play Anywhere are tied to it.
+- **PS5:** use your PlayStation Network account. PlayStation Plus may be required for online sessions.
+- **Switch 2:** use your Nintendo account. Nintendo Switch Online may be required for online sessions.
 
-These are platform-level requirements, not game-specific ones. The store pages do not list every step, so check your account status before you plan a session. A missing subscription is the most common reason an invite fails.
+These are platform-level requirements. A missing subscription is the most common reason an invite fails before the game even sees it.
 
 ## Should you buy for crossplay?
 
-Only if you are willing to test it. If your friends are on Xbox and PC, the listed feature and the shared Microsoft infrastructure make it a reasonable bet. If your friends are on PS5 or Switch 2, wait for a live report or buy on the same platform.
+If your group is Xbox and PC, yes. Both stores document the feature, and the shared Microsoft infrastructure covers ownership and cloud saves.
 
-The [local co-op guide](/guides/hela-local-co-op) covers the zero-risk option: two players on one screen, no network, no account linking. If you are in the same room, that is the mode to use.
+If your group is PS5 and Xbox, wait for a live test or buy on the same platform. The saves do not transfer, and the pair is not documented. For two players in the same room, local split-screen avoids the question entirely.
 
 ## FAQ
 
 ### Is Hela crossplay?
 
-Xbox's store page lists cross-platform co-op. The exact platform pairs are not published, so crossplay is confirmed as an Xbox feature but not as a full four-platform system.
+Yes. Steam lists Cross-Platform Multiplayer, Xbox lists cross-platform co-op, and the PC build uses Epic Online Services. The full platform-pair chart is not published.
 
 ### Can PS5 and Xbox play Hela together?
 
-That pair is not confirmed by either store page. Test it after launch before buying a second copy.
+Not documented. Test with one session before buying a second copy. The save does not transfer either way.
 
 ### Does Hela have cross-save?
 
-No cross-save feature has been announced. Xbox cloud saves cover Xbox and PC within the Microsoft ecosystem, not PS5 or Switch 2.
+No cross-save feature has been announced. Xbox cloud saves cover Xbox and the Microsoft Store PC version; Steam Cloud covers Steam devices.
+
+### Does crossplay need an Epic account?
+
+The Steam version uses Epic Online Services and lists a third-party account requirement. Console versions may link automatically. If the game prompts you, link the account before inviting friends.
 
 ## Sources and further reading
 
-- [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for the cross-platform co-op and cloud-save labels.
-- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for Epic Online Services, Steam Cloud and player counts.
-- [Nintendo US store listing](https://www.nintendo.com/us/store/products/hela-of-mice-and-magic-switch-2) for the Switch 2 online and GameShare details.
+- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for Cross-Platform Multiplayer, EOS and Steam Cloud.
+- [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for Xbox cross-platform co-op and cloud saves.
+- [Nintendo US store listing](https://www.nintendo.com/us/store/products/hela-of-mice-and-magic-switch-2) for Switch 2 online and GameShare details.
 
 > [!next] Keep reading
-> - [Co-op modes and player counts](/guides/hela-coop-guide)
-> - [Local split-screen setup](/guides/hela-local-co-op)
-> - [Xbox version guide](/guides/hela-xbox-guide)
+> - [Co-op modes and player counts ->](/guides/hela-coop-guide)
+> - [Local split-screen setup ->](/guides/hela-local-co-op)
+> - [Xbox version guide ->](/guides/hela-xbox-guide)

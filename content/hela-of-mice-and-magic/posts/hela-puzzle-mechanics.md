@@ -1,148 +1,169 @@
 ---
 title: "Hela: of Mice & Magic Puzzle Mechanics Explained"
 mainKeyword: "Hela: of Mice & Magic puzzle mechanics"
-description: "How Hela's Shade System, four-plate doors, Froggy traversal and physics puzzles actually work, with the demo-verified rules and their limits."
-lastUpdated: "2026-11-30"
+description: "How Hela's Shade System, plates, tethers, remedies and physics puzzles work, from the four-plate door to the final Instrument mechanisms."
+lastUpdated: "2026-12-08"
 date: "2026-11-30"
 img: "/images/hela-of-mice-and-magic/puzzle-yarn.webp"
-related: ["hela-full-walkthrough", "hela-stuck-points", "hela-coop-guide"]
+related: ["hela-full-walkthrough", "hela-stuck-points", "hela-coop-guide", "hela-rituals-guide"]
+faq: true
 humanized: true
-humanizedAt: "2026-11-30"
+humanizedAt: "2026-12-08"
 ---
-
 
 # Hela: of Mice & Magic Puzzle Mechanics: Shades, Plates and Physics
 
-Hela's puzzles look softer than they are. The game rarely locks a door with a key; it locks it with a headcount, a weight, a height or a state you have to change. Once you can read which of those four a puzzle is asking for, most rooms resolve in under a minute.
+Hela's puzzles are built from four questions: how many bodies, how much weight, how much height, and what state the world is in. Once you can name the question a room is asking, most layouts resolve in under a minute. The game rarely hides the answer behind a key item; it hides it behind a verb you have not unlocked yet.
 
-This page covers the rules the demo actually teaches, plus the boundaries that are easy to misread. For the route those puzzles sit on, use the [walkthrough →](/guides/hela-full-walkthrough). If a room has already defeated you, skip to the [stuck points checklist →](/guides/hela-stuck-points).
+This page covers the rules that apply across the whole game, from the four-plate door to the final Instrument. For the story order, use the [walkthrough ->](/guides/hela-full-walkthrough). If a specific room has already defeated you, the [stuck points checklist ->](/guides/hela-stuck-points) has the fixes.
 
-> [!note] Demo-verified versus inferred
-> Control bindings and Shade limits below come from the October 2026 Steam demo on PC. The full game may remap them. Statements about late-game puzzles are marked as inferred.
+> [!note] What changed after launch
+> The released game keeps the Shade and tether rules from the demo and adds three remedy verbs: Tailwind, Recollector and Matchmaker. Control prompts vary by platform, so this page names the action rather than the key.
 
 ![Stone frog statue beside a puzzle mechanism](/images/hela-of-mice-and-magic/puzzle-froggy.webp)
 
-> Official source: [Steam page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — store copy, system requirements and platform features, checked 30 November 2026.
+> Official source: [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the Shade System and Froggy feature descriptions, checked 8 December 2026.
 
 ## The four questions to ask any room
 
-Before touching anything, look for the tell:
+1. **Does it count bodies?** Plates, pressure pads, simultaneous switches. The answer is Shades or a second player.
+2. **Does it measure weight?** A cart, a plank, a bridge that sinks. The answer is a heavy object, a remedy, or a second mouse.
+3. **Does it measure height or distance?** A ledge out of jump range, a gap too wide for a glide. The answer is a movement upgrade or an animal friend.
+4. **Does it measure state?** A door that stays open, a villager who has not been helped, a ritual not yet started. The answer is quest progress.
 
-1. **Does it count bodies?** Plates, pressure pads, simultaneous switches. The answer is usually the Shade System.
-2. **Does it measure weight?** A seesaw, a cart, a bridge that sinks. The answer is a heavy object, a potion, or a second mouse.
-3. **Does it measure height or distance?** A ledge out of jump range, a gap too wide for a glide. The answer is a Froggy upgrade or an animal friend.
-4. **Does it measure state?** A door that stays open, a villager who has not been helped, a ritual not yet started. The answer is quest progress, not a puzzle trick.
-
-Most "unfair" puzzles are question four wearing the costume of question one. If the plates will not stay down no matter how many echoes you place, the room may be waiting for a quest flag, not more bodies.
+Most "unfair" rooms are question four wearing the costume of question one. If the plates will not stay down no matter how many Shades you place, the room may be waiting for a quest flag.
 
 ## Shade System rules
 
-The Shade System is the solo solution to co-op-shaped puzzles. The official wording is that it lets you create magical copies of yourself to assist with puzzles and interact with the world, and that it keeps the full journey open to solo players.
+Shades are the solo answer to co-op-shaped puzzles. You leave a copy in place, and it holds a position or an action while you move.
 
-| Rule | Demo behaviour | What it means in practice |
+| Rule | Behaviour | What it means |
 |---|---|---|
-| Create | Hold Q while standing still | The echo appears on your current spot |
-| Maximum | Three echoes at once | A fourth replaces the oldest |
-| Recall | Hold Z | All echoes return; they do not expire on a timer |
-| Movement | Echoes hold position | They are anchors, not followers |
-| Interaction | Echoes can hold plates and take part in multi-mouse interactions | They are bodies, not problem-solvers |
+| Create | Leave a copy while standing still | The copy appears on your current spot |
+| Maximum | Three active copies | A fourth replaces the oldest |
+| Recall | Remove all copies at once | They do not expire on a timer |
+| Movement | Copies hold position | They are anchors, not followers |
+| Actions | Copies can hold an action | Inflated backpack, tether, Tailwind, Matchmaker |
 | Scope | Solo tool | In co-op, human players fill the same role |
 
-The maximum of three is the number that matters. It means a four-body puzzle is the largest a solo room can ask for, and the four-plate door is exactly that: three echoes plus you.
+The maximum of three is the number that matters. A four-body puzzle is the largest a solo room can ask for, and the four-plate door is exactly that: three copies plus you.
 
-Two habits prevent most Shade failures. First, place echoes while standing dead centre on the plate; the edge of a plate can register before your feet look planted, and the echo inherits that marginal position. Second, recall before you leave a puzzle area. Echoes left behind can hold a door open, but they also count against your three, and the next puzzle may silently replace one you wanted.
+Two habits prevent most Shade failures. Place the copy while standing dead centre on the plate; an edge position can register visually but fail the check. Recall before leaving an area, because copies left behind count against your three and the next room may replace one you wanted.
 
 ## Case study: the four-plate door
 
-The demo's signature room has four round plates and an inscription that says it needs four mice, no more and no fewer. The solution is a sequence, not a scavenger hunt.
+The opening door has four round plates and an inscription that says it needs four mice, no more and no fewer.
 
-| Step | Action | Check |
+1. Stand on plate one and leave a Shade.
+2. Repeat on plates two and three.
+3. Stand on plate four yourself.
+4. Walk through, then recall the Shades.
+
+If the door stays shut, the problem is almost always a displaced copy. Walk back and look at each plate from a low angle. A Shade standing beside a plate can look correct from the default camera.
+
+> [!guide] hela-full-walkthrough
+
+## The movement verbs and their boundaries
+
+Froggy is the backpack, and it carries most of the traversal vocabulary. Each verb has a condition the tutorial does not always spell out.
+
+| Verb | Works when | Fails when |
 |---|---|---|
-| 1 | Stand on plate one, hold Q | Echo appears and stays |
-| 2 | Plate two, hold Q | Two echoes |
-| 3 | Plate three, hold Q | Three echoes, the cap |
-| 4 | Stand on plate four yourself | Door reads four bodies |
-| 5 | Walk through, then hold Z | Echoes recalled |
+| Jump | You are grounded or in coyote time | You jump into a wall with no ledge clearance |
+| Swing | You enter a white ring with momentum | You stand under it and jump straight up |
+| Glide | You deploy at the apex with forward speed | You deploy too late, below the ledge |
+| Double jump | The second jump comes near the peak | You burn it immediately after the first |
+| Plunge | You are above a fragile surface | You are over water or a scripted no-break surface |
+| Climb | The surface has paw markings | The surface is smooth scenery |
 
-If the door stays shut, the problem is almost always a displaced echo. Walk back and look at each plate. An echo standing beside a plate instead of on it still looks correct from the camera's default angle.
+The swing ring is the biggest source of quiet frustration. It is a pendulum, not a grappling hook that pulls you from a standstill. Run at it, jump at the edge and press interact as the ring fills the screen.
 
-> [!guide] hela-stuck-points
+Glide distance scales with entry speed. Jumping off a ledge and immediately gliding gives a short hop. Running off the same ledge and gliding at the apex gives the gap. If a gap looks just barely too wide, it usually is; come back with the next upgrade.
 
-## Froggy's verbs and their judgment boundaries
+## Remedies are the second verb set
 
-Froggy is the backpack, and it is the game's entire traversal vocabulary. Each verb has a narrow condition that the tutorial does not always spell out.
+The story remedies are puzzle keys. Each one changes how you interact with the world rather than adding a combat move.
 
-| Verb | Input (demo) | Works when | Fails when |
-|---|---|---|---|
-| Jump | Space | You are grounded or in a coyote-time window | You jump into a wall with no ledge clearance |
-| Swing | Interact near a white ring | You approach with forward momentum | You stand still under the ring and jump vertically |
-| Glide | Hold glide in the air | You have forward speed and open space | You deploy too late, below the ledge you want |
-| Gather | Interact with a resource | The node is in reach and highlighted | A quest or tool gate is still closed |
-| Interact | F | The object is a valid target | The object is scenery dressed as a target |
+| Remedy | Effect | Typical puzzle |
+|---|---|---|
+| Tailwind | Blows a gust at a target | Spin fans, clear dark clouds, power flutes |
+| Recollector | Carries heavy objects at range | Move coal, lift crates, carry memories |
+| Matchmaker | Creates magnetic attraction | Move discs, red boxes and sculpture parts |
+| Plunge Boost | Smashes downward | Break crates, clear leaf piles, hit burrows |
+| Jump Mixture | Double jump | Reach high ledges and ritual rings |
+| Flying Soup | Glide and inflated-backpack bounce | Cross gaps, reach aerial targets |
 
-The swing ring is the biggest source of quiet frustration. It is not a grappling hook that pulls you from a standstill; it is a pendulum you have to enter. Run at it, jump at the edge, and press interact as the ring fills the screen.
+The important rule is that some remedies can be held by a Shade. A Shade can keep blowing Tailwind at a fan or holding a Matchmaker link while you move to the next point. That is how solo players solve four-point mechanisms.
 
-Glide distance scales with your entry speed. Jumping off a ledge and immediately gliding gives you a short hop. Running off the same ledge and gliding at the apex gives you the gap. If a gap looks just barely too wide, it usually is; come back with the next Froggy upgrade rather than chain-attempting it.
+The [brewing recipes page ->](/guides/hela-brewing-recipes) lists the ingredients and cauldron order for each remedy.
+
+## The final Instrument puzzle
+
+The last area uses all four elements in one room. None of the four is a boss fight; each is a mechanism.
+
+**Water.** Pull the dead roots off the water wheel on the left side of the room. Grab each root section and pull until the wheel turns.
+
+**Earth.** Use Matchmaker on the patterned discs until both sides form a symmetrical design. Heavy discs may need a second attraction point held by a Shade.
+
+**Air.** Use Tailwind on the flute intakes and place Shades to hold the pipe lids. The puzzle completes when the air reaches all three formations.
+
+**Fire.** Find the Ever-burning Coal in the red-lit area and carry it to the furnace with Recollector. You cannot jump while holding it, so hand it between Shades at each gap.
+
+With all four restored, stand on the four glowing pads at the central platform with three Shades. Hold the position until the ending triggers.
 
 ## Physics puzzles
 
-The game uses movable objects as puzzle pieces, and the demo shows three families.
+The game uses movable objects as puzzle pieces, and the released build shows three families.
 
-**Weight and balance.** A cart, a plank or a crate can be pushed onto a pressure point. If the object is too heavy to push, a potion or a second mouse is the intended answer. Do not assume you can brute-force it with a running start.
+**Weight and balance.** A cart, a plank or a crate can be pushed onto a pressure point. If the object is too heavy to push, Recollector or a second mouse is the intended answer. A running start rarely helps.
 
-**Rolling and momentum.** One achievement in the pre-release list, No Pass, Only Roll, asks you to keep a ball rolling for 30 metres. That tells you rolling objects have persistent physics rather than scripted paths. Aim for a downhill line and clear the run-up before you push; a ball that clips a root will lose its speed and stop short.
+**Rolling and momentum.** Carts, balls and boxcars have persistent physics rather than scripted paths. Aim for a downhill line and clear the run-up before you push; a cart that clips a root loses speed.
 
-**Containment and air.** The Soft Paws achievement asks for a bubble to stay airborne for 60 seconds. Whatever object produces the bubble, the puzzle language is the same: keep it off the ground and away from geometry that pops it. Look for open air over water rather than a corridor.
-
-These are pre-release achievement descriptions, not solutions we have executed in the retail build. Treat the numbers as design signals, not as a guarantee that the same objects appear in the same rooms.
-
-## Potions are puzzle keys
-
-Brewing is the game's second progression axis. You collect plants, fungi, insects and feathers, add rare materials, and use magical essence earned by helping villagers. The official description lists three effects: jumping higher, gaining new abilities, and manipulating the physical world.
-
-That last one is the important one for puzzles. A potion that changes how you manipulate objects can turn an unreachable lever into a valid target without changing the level geometry. If a room has a lever behind glass, a gap you cannot cross, or a crate you cannot shift, check your potion list before you check your platforming.
-
-We do not have verified recipes, ingredient quantities or potion names beyond the system description. Any site that lists exact recipes before launch is guessing. The [collectibles index →](/guides/hela-collectibles) tracks ingredient locations as they are confirmed.
+**Containment and air.** Some rooms ask you to keep an object off the ground or move air through a pipe. Look for open space over water rather than a corridor, and use a Shade to hold the action while you reposition.
 
 ## Animals change the rules
 
-Friendship with the local wildlife unlocks shared movement abilities, and the game explicitly supports riding animals. The moose is the confirmed example: one achievement, The Great Trek, is tied to riding a moose around the world's long loop.
+Friendship with the local wildlife unlocks shared movement. The magpie flies, the hare runs and the pike swims. Each animal has an altar quest and a summon item.
 
-An animal friend is not a collectible. It is a traversal upgrade with a personality. If a region has a wide gap, a high ledge or a long straight run, look for the animal that lives there before you look for a hidden path.
+An animal friend is a traversal upgrade, not a collectible. If a region has a wide gap, a high ledge or a long stretch of water, look for the animal that lives there before hunting for a hidden path. The [full walkthrough ->](/guides/hela-full-walkthrough) lists which quest unlocks each one.
 
 ## When a puzzle refuses to resolve
 
 Run this order:
 
 1. Recall all Shades and count the bodies the room wants.
-2. Check whether the room is actually measuring weight or height instead.
+2. Check whether the room is measuring weight or height instead.
 3. Check the last villager or animal interaction for a quest flag.
-4. Leave the area, complete one other activity, and return. Some states only refresh on a reload of the region.
+4. Confirm you have the required remedy. Tailwind, Recollector and Matchmaker are story-gated.
+5. Leave the area, complete one other activity and return. Some states refresh on a region reload.
 
-If none of that works, the room is probably gated by a Froggy verb you have not unlocked. The [walkthrough →](/guides/hela-full-walkthrough) lists the upgrade order; the [co-op guide →](/guides/hela-coop-guide) covers what changes when a second mouse is present.
+If none of that works, the room is probably gated by an ability you have not unlocked. The [stuck points page ->](/guides/hela-stuck-points) lists the specific blockers, and the [rituals guide ->](/guides/hela-rituals-guide) covers the challenge layouts.
 
 ## FAQ
 
 ### How many Shades can you create?
 
-The demo caps you at three echoes. You stand on a plate, hold Q to leave a copy, then repeat on the next plate; your own mouse is the fourth body. Long-press Z to recall the copies.
+Three active copies. A fourth replaces the oldest. Three copies plus your mouse satisfy the four-plate door.
 
 ### Does the four-plate door need four real players?
 
-No. It needs four bodies, not four people. Three Shades plus your mouse satisfy it in solo play, and the same room works with two local players who each place echoes.
+No. It needs four bodies. Three Shades plus your mouse work in solo, and two local players can split the copies.
 
-### Can I open the four-plate door solo?
+### Can I hold a remedy action with a Shade?
 
-Yes. Stand on one plate, hold the Shade button to leave a copy on each of the other three, then take the fourth plate yourself. The demo caps you at three copies, which is exactly enough.
+Yes. Start the action, then leave the Shade. It keeps blowing Tailwind, holding a Matchmaker link or maintaining a tether while you move.
 
-## Sources & further reading
+### Does Hela have combat?
 
-- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — release date, co-op wording and PC requirements.
-- [Official Hela site](https://hela.jindermanpublishing.com/) — setting, mechanics and character premise.
-- [PlayStation Store listing](https://store.playstation.com/en-us/concept/10012485) — PS5 release timestamp and accessibility tags.
+No. There are no enemies to fight. The challenge comes from traversal, timing and multi-point puzzles.
+
+## Sources and further reading
+
+- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the Shade System, Froggy and physics feature descriptions.
+- [Official Hela site](https://www.helagame.com/) for the game overview.
+- [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for co-op and feature details.
 
 > [!next] Keep reading
-> - [Walkthrough →](/guides/hela-full-walkthrough)
-> - [Stuck points →](/guides/hela-stuck-points)
-> - [Co-op guide →](/guides/hela-coop-guide)
-
+> - [Stuck points ->](/guides/hela-stuck-points): the specific blockers and their fixes.
+> - [Rituals guide ->](/guides/hela-rituals-guide): the 23-rune gate and the fastest layouts.
+> - [Brewing recipes ->](/guides/hela-brewing-recipes): every remedy and its cauldron order.

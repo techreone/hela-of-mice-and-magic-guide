@@ -1,113 +1,127 @@
 ---
 title: "Hela: of Mice & Magic Local Co-op Guide"
 mainKeyword: "Hela of Mice and Magic local co-op"
-description: "Hela supports two-player local split-screen and four-player online co-op, and the whole game is playable solo. Here is how local play works."
-lastUpdated: "2026-11-30"
+description: "Hela supports two-player local split-screen and four-player online co-op. Here is how couch play works, the split-screen performance cost and the setup order."
+lastUpdated: "2026-12-08"
 date: "2026-11-30"
 img: "/images/hela-of-mice-and-magic/coop-cart.webp"
 related: ["hela-coop-guide", "hela-crossplay", "hela-switch-2-guide", "hela-faq"]
+faq: true
 humanized: true
-humanizedAt: "2026-11-30"
+humanizedAt: "2026-12-08"
 ---
 
 # Hela of Mice and Magic Local Co-op: Two Players, One Screen
 
-Hela supports **two-player local split-screen** on one device. It also supports **four-player online co-op**, and the entire game is playable **solo**. The local mode does not need a second copy of the game, and it does not need a second console. The catch is the player cap: four players are online only, and there is no four-player split-screen. If you are still choosing a platform, the [co-op overview](/guides/hela-coop-guide) compares the modes across PS5, Xbox, Switch 2 and PC.
+Hela supports two-player local split-screen on one device. The same copy covers both players, and the full story is playable this way. Four-player co-op is online only, and there is no four-player split-screen mode.
 
-> Official source: [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the two-player local and four-player online listings, checked 30 November 2026.
+That is the whole mode in one paragraph. The rest of this page covers the setup, the performance cost and the places where couch play changes the puzzle rhythm. If you are still choosing between local and online, the [co-op overview ->](/guides/hela-coop-guide) compares them across PS5, Xbox, Switch 2 and PC.
+
+> Official source: [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the shared/split-screen co-op and two-player local listing, checked 8 December 2026.
 
 > [!note] Same room, same screen
-> Local co-op is split-screen, not shared-screen. Both players see their own view, which is useful when one mouse is scouting ahead and the other is holding a switch.
+> Local co-op is split-screen, not shared-screen. Each player gets a camera. That helps when one mouse scouts ahead and the other holds a switch, but it halves the vertical view.
 
 ## The mode table
 
 | Mode | Players | Copies needed | Account needed |
 |---|---|---|---|
 | Solo | 1 | 1 | Platform account |
-| Local split-screen | 2 | 1 | One account for the host; guest profiles vary by platform |
-| Online co-op | 2–4 | 1 per player, unless GameShare covers the session | Platform account; EOS link on Steam |
+| Local split-screen | 2 | 1 | Host account; guest profile varies |
+| Online co-op | 2 to 4 | 1 per player, unless GameShare | Platform account; EOS link on Steam |
 
-The table is the short answer. The rest of this page explains the setup, the screen layout and the places where local play changes the puzzle rhythm.
+The local mode does not need a second console, a second copy or a subscription. It does need a second controller.
 
 ## How to start local co-op
 
-The retail build's menu labels are not published, so I cannot give you a button-by-button path. The reliable sequence is:
+1. Load a save or start a new game.
+2. Connect the second controller to the same device.
+3. Press a face button on the second controller so the game assigns player two.
+4. Open the pause menu and choose local co-op.
+5. Confirm the split-screen layout and let player two spawn at the host's checkpoint.
 
-1. Start the game and load a save, or begin a new one.
-2. Connect a second controller to the same device.
-3. Look for the co-op or party option in the game's menu.
-4. Assign the second controller to player two and confirm the split-screen layout.
+On PS5 and Xbox, a second wireless controller is the simplest setup. On Switch 2, use a Pro Controller or a second Joy-Con 2 pair. On PC, a second gamepad is safer than sharing keyboard and mouse.
 
-On Switch 2 you need two controllers; a Pro Controller or a second Joy-Con 2 pair is the obvious setup, but Nintendo has not published an input chart for local play. On PS5 and Xbox, a second wireless controller is the simplest setup. On PC, the demo used keyboard-and-mouse, and a second gamepad is the safer choice if you do not want to share one input device.
+If the second player cannot join, check three things: the controller is on the right profile, the save has finished loading, and you are past the opening cutscene. The join option usually appears once the first save point is active.
 
-If the second player cannot join, check three things: the second controller is connected to the right profile, the save has finished loading, and you are past any solo-only opening beat. I have not verified whether the first scripted walk blocks a join, so if the option is missing, continue to the first hub and try again.
+## What split-screen costs in performance
 
-## What split-screen changes
+Hela's Steam requirements list split-screen targets separately from solo. The minimum build is 1080p at 30 fps on Low in split-screen. The recommended build is 1440p at 30 fps on High in split-screen, or 1440p at 40 fps solo.
 
-Split-screen gives each player a separate camera. That is helpful for puzzles that require two mice in different places, but it also halves the screen space. On a TV, sit closer than you would for a single-player session. On a Switch 2 in handheld mode, the two views are small enough that the ritual cards become hard to read.
+That means split-screen is not a 60 fps mode on the recommended hardware. If you are choosing between resolution and frame rate on a mid-range PC, drop to 1080p and keep the frame rate stable. The [settings guide ->](/guides/hela-settings-performance) has the order that protects clarity first.
 
-I have not tested whether opening a menu pauses both views. Assume it might not, so agree on a "ready" signal before you split up. If player one is reading a recipe while player two keeps moving, one of you can trigger a cutscene before the other is looking at the screen.
-
-Local co-op also changes the Shade System's role. In solo play, you create magical copies to hold switches and stand on plates. With two players, you need fewer copies, and some puzzles that feel slow solo become quick. The [puzzle mechanics page](/guides/hela-puzzle-mechanics) explains the plate logic and the copy limit.
+On Switch 2, Nintendo does not publish a split-screen resolution or frame rate. Handheld split-screen is the tightest view; the ritual cards become small enough that you may want to play docked.
 
 ![Two mice standing together on a forest path](/images/hela-of-mice-and-magic/coop-two-mice.webp)
 
-## Solo play and the Shade System
+## What changes in the puzzle rhythm
 
-Solo is not a stripped-down mode. The full game is playable alone, and the Shade System is designed to cover the multi-mouse puzzles. You create magical copies of yourself, place them on switches or plates, and recall them when you are done.
+Split-screen gives each player a separate camera. That is useful for puzzles that need two mice in different places, and it removes some Shade setup. It also makes communication more important: one player can trigger a cutscene while the other is reading a recipe.
 
-The demo tutorial caps you at three copies and teaches the pattern on a four-plate door: place three copies, stand on the fourth plate yourself. The full game may change the cap or add new copy types, but the basic rule is likely to stay. If you are playing solo, practice the placement timing early; it saves a lot of backtracking later.
+A simple routine helps. Agree on a ready signal before you split up, and let the host control story interactions. The guest can scout, carry objects and hold plates. Swap roles after each region so neither player is stuck with the slow job.
 
-Solo play is also the better choice if you want to read the story at your own pace. Co-op is more social, but the dialogue and environmental text are easy to skip when two people are talking.
-
-## Local versus online
-
-Local co-op is the lowest-friction option. There is no network, no invite code and no subscription requirement beyond the platform's basic online services. It is also the only way to play with someone who does not own the game, because local guests do not need a second copy.
-
-Online co-op supports four players, but each player needs their own copy and a compatible account. Crossplay between different console families is not fully confirmed; the [crossplay guide](/guides/hela-crossplay) has the current matrix. If your group is mixed, test one session before everyone buys.
-
-The trade-off is screen space. Local co-op is two players on one screen; online co-op gives each player a full screen. For a four-player group, online is the only option.
+Local co-op also reduces the number of Shades you need. A four-plate door that takes three Shades plus you in solo can be solved with two players and two Shades, or four players online with no Shades at all. The [puzzle mechanics page ->](/guides/hela-puzzle-mechanics) explains the plate logic.
 
 > [!guide] hela-coop-guide
 
+## Solo play and the Shade System
+
+Solo is not a stripped-down mode. The full game is playable alone, and Shades cover the multi-mouse puzzles. You create copies, place them on switches or plates, and recall them when done.
+
+The opening caps you at three active Shades. The four-plate door teaches the pattern: three copies plus you. Later rooms add height, weight and timed elements, but the placement rule stays the same. If a plate will not stay down, the Shade is off-centre.
+
+Solo is also better if you want to read the story at your own pace. Co-op is more social, but dialogue and environmental text are easy to skip when two people are talking.
+
+## Local versus online
+
+Local is the lowest-friction option: no network, no invite code, no subscription beyond basic platform services. It is also the only way to play with someone who does not own the game.
+
+Online supports four players, but each player needs a copy and a compatible account. Crossplay is documented for Xbox and PC, and the [crossplay guide ->](/guides/hela-crossplay) has the pair matrix. For a mixed group, test one session before everyone buys.
+
+The trade-off is screen space. Local is two players on one screen; online gives each player a full screen. For four players, online is the only option.
+
 ## Controller and account details
 
-- **PS5**: a second DualSense is the simplest setup. Sony has not documented guest-profile behaviour for this game, so use a second profile if player two wants separate progress.
-- **Xbox**: a second wireless controller; the guest does not need a separate Game Pass subscription for local play.
-- **Switch 2**: two controllers; a Pro Controller or a second Joy-Con 2 pair is the obvious setup. Local play is listed for TV, tabletop and handheld modes.
-- **PC**: a second gamepad is recommended if you do not want to share a keyboard; the demo's default layout was keyboard-and-mouse.
+- **PS5:** a second DualSense. Use a second profile if player two wants separate progress.
+- **Xbox:** a second wireless controller. The guest does not need a separate Game Pass subscription for local play.
+- **Switch 2:** two controllers. Local play works in TV, tabletop and handheld, and GameShare covers invited sessions.
+- **PC:** a second gamepad. The PC build also supports online co-op for four.
 
-Local co-op does not require a second copy, but it may require a second platform profile if you want player two's collectibles and progress to persist separately. Guest-profile handling is not documented for every platform, so test it before a long session.
+Local co-op does not require a second copy, but it may require a second profile for separate collectibles. Guest progress handling is not documented for every platform, so test it before a long session.
 
 ## Is local co-op worth it?
 
-Yes, if you have someone in the same room and want a low-pressure cooperative game. The puzzles are built around sharing tasks, and the second player can take over traversal or collection while the first handles the story. It is also a good way to introduce a younger player, because the game has no combat and the difficulty adjustment is basic.
+Yes, if you have someone in the same room and want a low-pressure cooperative game. The puzzles are built around sharing tasks, and the second player can take over traversal while the first handles the story. It is also a gentle introduction for a younger player because there is no combat.
 
-No, if you need four players or a full-screen view for each person. The local cap is two, and the split-screen layout is fixed. For a larger group, plan an online session instead.
+No, if you need four players or a full-screen view for each person. The local cap is two, and the split-screen layout is fixed.
 
-The solo experience is complete, so you do not need a co-op partner to finish the story. Local co-op is an option, not a requirement.
+The solo experience is complete, so a partner is optional. For the time cost of each mode, the [how long to beat page ->](/guides/hela-how-long-to-beat) has the breakdown.
 
 ## FAQ
 
 ### Does Hela have local co-op?
 
-Yes. It supports two-player local split-screen on one device. The full game can also be played solo.
+Yes. Two-player local split-screen on one device, with one copy of the game.
 
 ### Can four players play locally?
 
-No. Four-player co-op is online only. Local play is capped at two players.
+No. Four-player co-op is online only. Local play is capped at two.
 
-### Does local co-op need two copies of the game?
+### Does local co-op need two copies?
 
-No. One copy is enough for two players on the same device. Online play requires one copy per player.
+No. One copy covers both players on the same device. Online needs one copy per player.
+
+### Does split-screen run at 60 fps?
+
+Not on the recommended hardware. The listed split-screen target is 1440p at 30 fps on High, or 1080p at 30 fps on Low for the minimum build.
 
 ## Sources and further reading
 
-- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the local and online player counts.
-- [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for the console co-op features.
-- [Nintendo US store listing](https://www.nintendo.com/us/store/products/hela-of-mice-and-magic-switch-2) for the Switch 2 local and online modes.
+- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for split-screen player counts and performance targets.
+- [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for 2-2 local co-op and 2-4 online.
+- [Nintendo US store listing](https://www.nintendo.com/us/store/products/hela-of-mice-and-magic-switch-2) for Switch 2 local play and GameShare.
 
 > [!next] Keep reading
-> - [Co-op modes and player counts](/guides/hela-coop-guide)
-> - [Crossplay explained](/guides/hela-crossplay)
-> - [Switch 2 version guide](/guides/hela-switch-2-guide)
+> - [Co-op modes and player counts ->](/guides/hela-coop-guide)
+> - [Crossplay explained ->](/guides/hela-crossplay)
+> - [Switch 2 version guide ->](/guides/hela-switch-2-guide)

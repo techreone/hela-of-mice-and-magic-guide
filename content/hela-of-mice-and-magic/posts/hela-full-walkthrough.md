@@ -1,154 +1,156 @@
 ---
 title: "Hela: of Mice & Magic Walkthrough: Opening Route"
 mainKeyword: "Hela: of Mice & Magic walkthrough"
-description: "A stage-by-stage Hela walkthrough: the demo-verified Ansjön opening, the four-plate door, the 48 Glimmer zipline and the progression loop beyond it."
-lastUpdated: "2026-11-30"
+description: "A stage-by-stage Hela walkthrough: the opening cave, Arctic Tonic, glide, the three Harmony quests, the 23-ritual door and the final Instrument."
+lastUpdated: "2026-12-08"
 date: "2026-11-30"
 img: "/images/hela-of-mice-and-magic/hero-forest.webp"
 related: ["hela-puzzle-mechanics", "hela-collectibles", "hela-stuck-points"]
+faq: true
 humanized: true
-humanizedAt: "2026-11-30"
+humanizedAt: "2026-12-08"
 ---
-
 
 # Hela: of Mice & Magic Walkthrough: From Ansjön to the Wider World
 
-This walkthrough starts with the only section we can document move by move: the Ansjön opening from the October 2026 demo. It then lays out the progression loop the full game uses, so you can keep moving after the demo's boundary without waiting for a chapter list that the developers have not published.
+The full story runs about 10 to 14 hours: the opening cave, Arctic Tonic, the glide unlock, three Harmony quests, 23 rituals and the final Instrument. The route below follows that order and marks the points where players normally get stuck. If you only need the clock, the [how long to beat page ->](/guides/hela-how-long-to-beat) has the breakdown by playstyle.
 
-The full game's chapter names, boss encounters and region order were still under embargo when this page was written. Everything below is labelled either **demo-verified** or **framework**. If a step says framework, it describes the system the game has shown, not a scripted sequence we have played. For the mechanics behind the opening, keep the [puzzle guide →](/guides/hela-puzzle-mechanics) open beside this page.
+This walkthrough is written for the released game, not the demo. It covers the critical path and the side content that changes traversal. It does not list every collectible; the [collectibles index ->](/guides/hela-collectibles) handles that cleanup after the credits.
 
-> [!warning] Scope, not spoilers
-> The opening section covers the demo in detail. The later sections describe systems and routing principles only. No story ending is spoiled here.
+> [!note] Route order is flexible
+> After the glide unlock, the three villager letters can be done in any order. The order below is the one that saves the most backtracking because Recollector and Tailwind both help later puzzles.
 
 ![Wooden path winding through a Swedish forest](/images/hela-of-mice-and-magic/walkthrough-path.webp)
 
-> Official source: [Steam page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — store copy, system requirements and platform features, checked 30 November 2026.
+> Official source: [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the release date, features and system requirements, checked 8 December 2026.
 
-## How to read this walkthrough
+## The critical path at a glance
 
-The game is built around three verbs: reach, carry and connect. Froggy gets you to a place, your paws or a potion change what is there, and a villager or animal opens the next route. The demo teaches that loop in about 35 to 50 minutes. The full game stretches it across a region inspired by Swedish Norrland: mountain trails, forest, lakes and wetland.
+| Stage | Main task | Gate | Time |
+|---|---|---|---|
+| 1 | Restore the three Harmony pieces in the opening cave | None | 45 to 75 min |
+| 2 | Open the four-plate stone door | 3 Shades plus you | 5 min |
+| 3 | Complete four tutorial rituals | None | 10 to 20 min |
+| 4 | Brew Arctic Tonic | 25 Glimmer, 3 mushrooms, 5 starflowers | 30 to 45 min |
+| 5 | Unlock glide with Flying Soup | Owl essence, 6 cloudberries, 3 cornflowers | 45 to 75 min |
+| 6 | Help Holger (Summer Memories) | Recollector | 2 to 3 hours |
+| 7 | Help Jesper (Dark Voice) | Tailwind | 1.5 to 2.5 hours |
+| 8 | Help Gohar (Almost Lovers) | Matchmaker | 2 to 3 hours |
+| 9 | Reach 23 rituals | Any completed runes | 2 to 5 hours |
+| 10 | Restore the Instrument | All four elements | 45 to 75 min |
 
-| Label | Meaning |
-|---|---|
-| Demo-verified | We performed this step in the October 2026 Steam demo |
-| Framework | Inferred from official mechanics and store copy, not a played sequence |
-| Unverified | No first-party source; do not treat as fact |
+The three Harmony rewards come from the villagers, not from the opening cave. The opening cave Harmony pieces burn out on purpose. Do not stand in front of the instrument trying to reinstall them.
 
-## Ansjön opening, step by step
+## Opening cave: the three Harmony pieces
 
-### 1. Leave the witch's home and find the Frog Guardian
+Follow the path to the frog conductor. The old Harmony is stuck in a stone socket; grab it with the backpack tongue and pull it out. The replacement is on the floor nearby. Install it in one of the three slots.
 
-The opening is a tutorial disguised as a walk. Follow the path until the stone frog introduces Froggy's basic verbs. You do not need to hunt for this trigger; it sits on the main trail. If you have passed the first wooden bridge without a prompt, you have gone too far.
+The second piece is above the cave. Look for paw markings on the rock, climb the marked wall and rest on the ledge when the stamina spiral runs low. The third piece is in a side cavern to the right of the large statues, behind three grapple points. Swing across, collect it and use the lift on the right to return.
 
-### 2. Learn the four movement verbs
+With all three installed, the instrument starts and then fails. Follow the frog conductor toward the exit instead of repeating the installation.
 
-Froggy handles jump, swing, glide and interact. The demo teaches the first three in sequence: a short gap for the jump, a white ring for the swing, and a drop for the glide. Hold the glide input in the air rather than tapping it. The swing ring only accepts you if you approach it with momentum; standing under it and jumping straight up is the most common failed attempt.
+## The four-plate door
 
-### 3. Meet the Ritual Keeper and take the six rituals
+The door needs four bodies. In solo play, place a Shade on each of the first three plates and stand on the fourth yourself. Hold the recall input to remove the Shades when the door opens.
 
-The Ritual Keeper offers six optional ritual challenges. Each pays **8 Glimmer**, and the cards show a 1-to-3 star difficulty plus the number of mice required. The six are Intersection, Party time!, Friendly bond, Spiral, All for one and Perfect pitch. You can reset a ritual with F and read its rules with Q.
+If the door stays shut, check the centring. A Shade half a step off its plate does not count, and a fourth Shade can replace the first if you are not careful. The [puzzle mechanics guide ->](/guides/hela-puzzle-mechanics) explains the placement rules.
 
-Six rituals at 8 Glimmer each is 48 Glimmer, which is exactly the demo's return gate. That is not a coincidence. If you are short of the zipline total, finish the rituals before combing the shore for loose orbs.
+Beyond the door, the Room of Rituals teaches four layouts: Circular Climb, Fast Track, Floating Bridge and Fast Switch. Floating Bridge is the one that stops most players. Put one Shade on each outer pillar, tether between them, and occupy the middle target yourself. All four tutorial rituals count toward the 23 needed later.
 
-### 4. Open the four-plate door
+> [!guide] hela-rituals-guide
 
-The door is the demo's Shade tutorial. Four round plates sit in front of it, and the inscription says it needs four mice, no more and no fewer. In solo play you cannot recruit three friends, so you place echoes:
+## Arctic Tonic and the first stamina upgrade
 
-1. Stand on a plate and hold Q to leave a Shade.
-2. Repeat on two more plates. The build caps you at three echoes.
-3. Stand on the fourth plate yourself.
-4. The door reads four bodies and opens.
-5. Hold Z to recall the echoes when you are done.
+Talk to the witch, inspect the ritual door, the customization table and the recipe book, then speak to the frog near the exit. The Arctic Tonic needs 25 Glimmer, 3 Sticky Bun Mushrooms and 5 Arctic Starflowers.
 
-If the door does not open, count the plates again. A Shade that drifted off its plate, or a fourth echo that replaced the first, will leave you one short. The [puzzle mechanics page →](/guides/hela-puzzle-mechanics) explains the placement rules in more detail.
+The mushrooms grow down the slope behind the hut, and the starflowers are in the grass in front. Feed the fire first, then add the mushrooms, then the flowers, ring the gong twice and lower the phial. The exact sequence is on the [brewing recipes page ->](/guides/hela-brewing-recipes).
 
-> [!guide] hela-puzzle-mechanics
+Deliver the tonic to the witch. Your stamina bar increases, which makes the next climb much less annoying.
 
-### 5. Sweep the area for trinkets and offerings
+## Learn to Glide
 
-Three collectible threads are confirmed in the demo:
+Take the glide letter to the witch, then visit the owl altar between Hexmark and Stenvattnet. Cross the water on lily pads, climb the slope and talk to the altar.
 
-| Item | Type | Where to look |
-|---|---|---|
-| Yarn Bracelet | Wearable trinket | At the foot of the large rock behind the Frog Warden |
-| Pin Cushion | Wearable trinket | On top of the same rock; climb from the uphill side |
-| Witch Leaf | Wearable trinket | Reward for completing all six rituals |
-| Resin drops (3) | Altar offering | Stone altar marked A Broken Horn |
-| Fireflies (4) | Altar offering | Stone altar marked Fear of the Dark |
+The owl essence sits high in the two bare trees behind the altar. Climb the inner side of the right-hand tree and move between the branches. The living owl can knock you off; wait in sheltered spots when it circles. Pick up six cloudberries in the nearby clearing and three cornflowers closer to the water.
 
-The trinkets are not just counters. You can try them on at the dress form in the witch's cave, and the demo treats them as wearable gear. Do not leave the area without checking the top of the Warden's boulder; the Pin Cushion is easy to miss because the camera does not naturally look that high.
+Brew Flying Soup, then climb to the Circle of Altars on the roof of the witch's house. Offer the soup at the owl statue to unlock glide and the inflated-backpack jump. Two training rituals appear behind the altar. Completing them also unlocks fast travel to the witch with the radial menu.
 
-### 6. Pay the zipline and return home
+## A New Song: the three Harmony quests
 
-The return zipline is the demo's exit gate. Once you have 48 Glimmer, activate it at the bonfire and ride back. This is also the point where the demo ends. In the full game, treat the same pattern as a region-completion check: a visible route home, a currency requirement, and acheckpoint screen that confirms you have seen the area's main beats.
+After glide, the witch offers three letters. Each villager gives one Harmony when their request is finished. You need all three for the ritual door.
 
-## The progression loop after the demo
+### Summer Memories: Holger
 
-The full game keeps the same shape at a larger scale. The loop below is the one the official mechanics describe, arranged in the order that avoids backtracking.
+Holger sleeps outside his red house in Ulshuset. His workshop holds the broken toy elephant; repair it to get the Lasting Token. Gather 5 Forget-Me-Nots, 3 Resin Beads and 50 Glimmer, then brew Recollector.
 
-| Step | What you do | Why it matters |
-|---|---|---|
-| 1 | Follow the main trail until a villager or animal asks for help | Requests point at the next unlocked route |
-| 2 | Gather the local plants, fungi, insects and feathers | Potion ingredients are biome-specific |
-| 3 | Help the villager to earn magical essence | Essence is the rare input you cannot farm |
-| 4 | Brew at a potion station | Potions raise jump height, grant abilities or move heavy objects |
-| 5 | Use the new ability to reach a blocked path | This is the real gate, not a key item |
-| 6 | Befriend the local animal | Friendship unlocks shared movement, including riding |
-| 7 | Return to the hub and bank story fragments | Fragments can be found in any order |
+The three memories are in the treehouse, the boxcar and the kitchen oven. The treehouse needs a battery from the stump below. The boxcar memory needs a downhill crash; the plunge ability makes it easier. The kitchen is reached through the old well and the underground tunnel. Bring each memory back to the violin.
 
-The important consequence: if a path looks impossible, the answer is usually a potion or an animal friend you have not met, not a hidden switch. Turning around and helping the nearest villager is more productive than pixel-hunting a wall.
+Recollector is the most useful story remedy because it carries heavy objects at range. Do this quest first if you want the rest of the game to be easier.
 
-## A chapter tracker you can fill in
+### Dark Voice: Jesper
 
-Because the full chapter list is not public, use a tracker that records state rather than names. One row per region is enough.
+Jesper lives in Ersgarn. Find the blank cassette near the green box outside his house, copy it on the boombox for the Strong Token, then drive the magpie or climb to the sea cave.
 
-| Region | Main route done | Froggy upgrade | Animal friend | Trinkets | Altars | Notes |
-|---|---|---|---|---|---|---|
-| Ansjön (demo) | Zipline home | Glide, swing | None confirmed | 3 documented | 2 | Rituals optional |
-| Next region | | | | | | |
-| Next region | | | | | | |
+The sea cave machine has four switches. Set triangle to 1, rectangle to 3, pentagon to 2 and hexagon to 2, then pull the lever. Collect the Sea Cave Rumble.
 
-When you enter a new region, write down the Froggy verb you learned there. That verb is the region's key. If you are stuck later, the answer is often "go back to the region that taught the verb I am missing".
+Brew Tailwind with 5 Devil's Tooth and 50 Glimmer. Return to Jesper's garden shed, blow the dark clouds off all four instruments, then use the mixer to draw him inside. Tailwind also spins fans and clears the final Air mechanism, so it stays useful after the quest.
 
-## Missable and optional content
+### Almost Lovers: Gohar
 
-- **Rituals.** In the demo these are explicitly optional side content. They pay Glimmer, which makes them worth doing early, but they are not required to finish the area.
-- **Wearable trinkets.** They sit off the critical path. The Yarn Bracelet and Pin Cushion are both tied to the Frog Warden's boulder.
-- **Altar offerings.** Resin and fireflies are consumed by the altars. If you find an altar before the offering, mark it and come back.
-- **Story fragments.** The developers have said fragments can be discovered in any order. That means there is no single "correct" reading order, but it also means a fragment you skip will not be pushed into your path later.
-- **Animal friendships.** These unlock movement, so they are soft gates. Skipping one can make a later region feel harder than it is.
+Gohar's garden is in Smastuge. The Bold Token sits on top of the two pillars; the magpie can drop you there. The Passionate Token is in Karl-Goran's safe. Climb onto the roof, enter through the window, find the June 22 photograph in the red cupboard and enter 226.
 
-## When the route stops making sense
+Collect four Longing pickups and five Rose Petals. Rose petals fly away when you approach, so chase them instead of stopping. Brew Matchmaker with both tokens, the Longings, the petals and 50 Glimmer.
 
-If you have circled the same area twice, stop and run the three checks on the [stuck points page →](/guides/hela-stuck-points): count the bodies a puzzle needs, check whether a Froggy verb is missing, and confirm the quest state with the last villager you helped. Most dead ends in this game are one of those three.
+Use Matchmaker to move the red boxes and enter Gohar's porch. The painting shows a tree; the broken half is in the cave by the water. The stump gives the date June 22 at 9:00. Return to the garden and set the sculptures to day 22, month 6 and time 9. If the puzzle does not complete, check that the sunlight reaches the central figure.
 
-For collectible cleanup after the credits, use the [collectibles index →](/guides/hela-collectibles). It separates what is confirmed from what still needs a community check.
+## Opening the Ritual Door
 
-The official [Steam page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) is the source for the co-op and Shade wording, and the [official site](https://hela.jindermanpublishing.com/) covers the setting and brewing loop.
+The door needs 3 Harmony and 23 completed rituals. Check both counters before travelling. A missing Harmony means another villager request; a low ritual count means more runes.
+
+The four tutorial rituals count. Ability trials count. Open-world runes count. You do not need all 88 Witch Runes, and you do not need a specific set. The [rituals guide ->](/guides/hela-rituals-guide) lists the fastest 23 and the layouts with published solutions.
+
+## The final Instrument
+
+Beyond the door, the instrument has four elemental mechanisms.
+
+- **Water:** pull the dead roots off the water wheel on the left.
+- **Earth:** use Matchmaker on the patterned discs until both sides are symmetrical.
+- **Air:** use Tailwind on the flute intakes and place Shades to hold the pipe lids.
+- **Fire:** carry the Ever-burning Coal to the furnace with Recollector. You cannot jump while holding it, so hand it between Shades.
+
+With all four lit, return to the central platform and stand on the four glowing pads with three Shades. Hold the position until the ending triggers. The story ends there; you keep every ability and can clean up achievements afterward.
+
+## What to do after the credits
+
+Nothing is permanently locked. The world stays open, fast travel still works, and every collectible remains available. Use the [collectibles index ->](/guides/hela-collectibles) for hats, fur patterns, burrows and egg nests, and the [achievements guide ->](/guides/hela-achievements-guide) for the 30-task cleanup.
+
+The only achievement that needs a second player is Arctic Mouse Trap in Jesper's garage. Everything else can be done solo with Shades.
 
 ## FAQ
 
-### How long is the Ansjön opening?
-
-The October 2026 demo runs roughly 35 to 50 minutes, depending on how much you explore. That is a demo slice, not a estimate for the full game, which has no first-party completion time yet.
-
-### Are the rituals optional?
-
-In the demo the six rituals are optional side content, and the main route only needs 48 Glimmer for the zipline fire. Whether the full game keeps every ritual optional has not been confirmed, so treat them as recommended detours rather than mandatory steps.
-
 ### How long is the full game?
 
-There is no official completion time yet. The demo is 35 to 50 minutes, and the full game is a much larger open region, so treat any hour count you see before launch as an estimate.
+About 10 hours for the critical path and 12 to 14 hours for a normal first run with the 23 rituals. Full completion runs 22 to 30 hours.
 
-## Sources & further reading
+### Can I do the villager quests in any order?
 
-- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — release date, co-op wording and PC requirements.
-- [Official Hela site](https://hela.jindermanpublishing.com/) — setting, mechanics and character premise.
-- [PlayStation Store listing](https://store.playstation.com/en-us/concept/10012485) — PS5 release timestamp and accessibility tags.
+Yes, once glide is unlocked. Summer Memories first is the easiest order because Recollector helps with the other two.
+
+### Do I need all 88 rituals?
+
+No. The door needs 23. The remaining runes are optional Glimmer and completion content.
+
+### What happens after the ending?
+
+You return to the open world with all abilities intact. No collectible or achievement is permanently missable.
+
+## Sources and further reading
+
+- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the release date, features and requirements.
+- [Official Hela site](https://www.helagame.com/) for the setting and game overview.
+- [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for Game Pass, Play Anywhere and co-op details.
 
 > [!next] Keep reading
-> - [Puzzle mechanics →](/guides/hela-puzzle-mechanics)
-> - [Collectibles index →](/guides/hela-collectibles)
-> - [Stuck points →](/guides/hela-stuck-points)
-
-
+> - [Puzzle mechanics ->](/guides/hela-puzzle-mechanics): the Shade, tether and remedy rules behind every gate.
+> - [Rituals guide ->](/guides/hela-rituals-guide): the fastest route to 23.
+> - [Brewing recipes ->](/guides/hela-brewing-recipes): every remedy and its exact cauldron order.

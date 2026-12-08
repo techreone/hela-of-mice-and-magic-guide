@@ -1,159 +1,171 @@
 ---
 title: "Hela: of Mice & Magic Stuck Points: Three Checks"
 mainKeyword: "Hela: of Mice & Magic stuck"
-description: "Stuck in Hela? Run three checks: count the bodies, check the missing Froggy verb, confirm the quest state. Plus the demo's most common dead ends."
-lastUpdated: "2026-11-30"
+description: "Stuck in Hela? Run three checks, then the five named blockers: the 23 rituals, Floating Bridge, safe code 226, the sculpture date and the sea cave switches."
+lastUpdated: "2026-12-08"
 date: "2026-11-30"
 img: "/images/hela-of-mice-and-magic/stuck-wheelbarrow.webp"
-related: ["hela-puzzle-mechanics", "hela-full-walkthrough", "hela-collectibles"]
+related: ["hela-puzzle-mechanics", "hela-full-walkthrough", "hela-collectibles", "hela-rituals-guide"]
+faq: true
 humanized: true
-humanizedAt: "2026-11-30"
+humanizedAt: "2026-12-08"
 ---
-
 
 # Hela: of Mice & Magic Stuck Points: The Three Checks That Fix Most Dead Ends
 
-Hela is not a hard game, but it is a quiet one. It rarely tells you that you are missing an ability, and it almost never marks a soft gate as a gate. That combination produces a specific kind of stuck: you can see the destination, you can reach the room, and nothing responds.
+Hela is not a hard game, but it is a quiet one. It rarely tells you that you are missing an ability, and it almost never marks a soft gate as a gate. That produces a specific kind of stuck: you can see the destination, you can reach the room, and nothing responds.
 
-Before you search for a walkthrough of a level that may not exist yet, run three checks. They resolve most dead ends in the demo, and they map cleanly onto the full game's systems.
+Run three checks before searching for a level guide: count the bodies, name the missing verb, confirm the quest state. If those fail, the five named blockers below cover most post-launch dead ends. The [puzzle mechanics guide ->](/guides/hela-puzzle-mechanics) explains why each check works.
 
-If you have not read the underlying rules, the [puzzle mechanics guide →](/guides/hela-puzzle-mechanics) explains why each check works.
-
-> [!note] Why three
-> Hela gates progress with bodies, verbs and quest state. Almost every blocked route is one of those three, wearing a puzzle costume.
+> [!note] The three checks
+> Bodies, verbs and quest state. Almost every blocked route is one of those three wearing a puzzle costume.
 
 ![Broken branch blocking a forest trail](/images/hela-of-mice-and-magic/stuck-wheelbarrow.webp)
 
-> Official source: [Steam page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — store copy, system requirements and platform features, checked 30 November 2026.
+> Official source: [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the Shade and co-op feature descriptions, checked 8 December 2026.
 
 > [!guide] hela-full-walkthrough
 
-
-## The three checks
-
-1. **Count the bodies.** Does the room want more simultaneous inputs than you are providing?
-2. **Name the missing verb.** Is there a jump, glide, swing, potion or animal ability you have not unlocked?
-3. **Confirm the quest state.** Has the last villager or animal actually registered your help?
-
-Run them in that order. They go from cheapest to most expensive: recalling echoes takes seconds, checking your verbs takes a menu, and backtracking to a villager can take ten minutes.
-
 ## Check 1: count the bodies
 
-The Shade System caps you at three echoes. Add yourself and the maximum is four bodies. Any room asking for five is either not a body-count puzzle or not solvable solo, and the latter has not appeared in anything we have played.
+The Shade System caps you at three active copies. Add yourself and the maximum is four bodies. A room that asks for five is either not a body-count puzzle or needs a co-op player.
 
-The four-plate door is the clean example. Four plates, four bodies, three echoes plus you. When it fails, the cause is usually positional:
+The four-plate door is the clean example. Four plates, four bodies, three Shades plus you.
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| Door reads three | One echo is beside its plate, not on it | Walk the plates and look at foot placement |
-| Door reads three with four echoes | A fourth echo replaced the oldest | Recall all, place three, stand on the last |
-| Door opens, then closes | You stepped off before the animation finished | Hold the plate until the door is fully open |
-| Echo will not place | You are moving or airborne | Stand still, then hold the create input |
+| Door reads three | One Shade is beside its plate | Walk the plates and check foot placement |
+| Door reads three with four Shades | A fourth replaced the oldest | Recall all, place three, stand on the last |
+| Door opens, then closes | You stepped off before the animation | Hold the plate until the door is fully open |
+| Shade will not place | You are moving or airborne | Stand still, then leave the copy |
 
-Recall is not optional housekeeping. Echoes persist, and the next placement can silently overwrite one you left on a distant plate. If a puzzle has two stages, recall between stages unless the room explicitly needs the first set held.
+Recall is not optional housekeeping. Shades persist, and the next placement can overwrite one you left on a distant plate.
 
 ## Check 2: name the missing verb
 
-Hela's traversal is a small vocabulary, and every gap is aimed at one word in it.
+Hela's traversal is a small vocabulary. Every gap is aimed at one word in it.
 
 | Obstacle | Verb that solves it | Where it comes from |
 |---|---|---|
 | Chest-high ledge | Jump | Base kit |
-| Gap with a white ring above | Swing | Base kit |
-| Long horizontal gap | Glide | Base kit, improved later |
-| Ledge above jump height | Potion or Froggy upgrade | Brewing or story progression |
-| Wide water | Raft or swim route | Physics object or ability |
-| Very long straight route | Animal friend | Friendship, including the moose |
+| Gap with a white ring | Swing | Base kit |
+| Long horizontal gap | Glide | Flying Soup |
+| Ledge above jump height | Double jump | Jump Mixture |
+| Fragile crates or leaf piles | Plunge | Plunge Boost |
+| Fan or dark cloud | Tailwind | Dark Voice |
+| Heavy object at range | Recollector | Summer Memories |
+| Magnetic object | Matchmaker | Almost Lovers |
+| Wide water | Pike | Pike altar |
 
-If you cannot name the verb, you are not stuck on the puzzle. You are early. The correct move is to leave and find the nearest villager, because essence and potions are the usual gate.
-
-The glide deserves its own note. Distance depends on entry speed, so the same gap can be impossible from a standing jump and trivial from a running one. Before you conclude that a gap needs an upgrade, try it from the highest available run-up. If the gap still eats you at full speed, it needs an upgrade.
+If you cannot name the verb, you are not stuck on the puzzle. You are early. Leave and do the side quest that grants the missing ability. The [brewing recipes page ->](/guides/hela-brewing-recipes) lists the remedy for each one.
 
 ## Check 3: confirm the quest state
 
-This is the check people skip, and it produces the most false "bug" reports. Hela's world changes when you help someone, but the change is often environmental rather than UI-driven. A bridge appears, a door is unlatched, an animal moves to a new spot.
+This is the check people skip, and it produces the most false bug reports. Hela's world changes when you help someone, but the change is often environmental rather than UI-driven. A bridge appears, a door unlatches, an animal moves.
 
 Ask three questions:
 
-- Did the villager's dialogue change after you helped them? If they are repeating the request, the game may not have registered the delivery.
-- Did you receive essence? Essence is the visible proof that a request completed.
-- Did the environment change within sight of the villager? If not, the reward may be somewhere else, and the route may open from the other side.
+- Did the villager's dialogue change after you helped them?
+- Did you receive the Harmony or the quest item?
+- Did the environment change within sight of the villager?
 
-If the answer to all three is no, leave the area and return. Region state refreshes on reload in the demo. If it still does not change, move on; Hela has enough parallel threads that a stalled request is rarely the only route forward.
+If all three are no, leave the area and return. Region state refreshes on reload. If it still does not change, move on; Hela has enough parallel threads that a stalled request is rarely the only route.
 
-## The demo's common sticking points
+## Blocker 1: the Ritual Door will not open
 
-| Where | What blocks people | What actually helps |
-|---|---|---|
-| Four-plate door | Miscounted echoes | Recall, place three, stand on the fourth |
-| Return zipline | Fewer than 48 Glimmer | Finish rituals; each pays 8 |
-| Pin Cushion | Camera never looks up | Climb the Frog Warden's boulder from the uphill side |
-| Yarn Bracelet | Hidden behind the same boulder | Walk the base of the rock, not the path |
-| Swing ring | Jumping from a standstill | Approach with momentum, then press interact |
-| Firefly altar | Sprinting at the fireflies | Walk slowly; the altar counts deliveries |
-| Witch Leaf | Expecting a pickup | Complete all six rituals |
+The door needs two things: 3 Harmony and 23 completed rituals. Check both counters before travelling.
 
-None of these are skill checks. They are all observation or state checks, which is the design philosophy in miniature.
+- **Harmony:** one from Holger, one from Jesper, one from Gohar. The opening cave pieces burn out and do not count.
+- **Rituals:** any 23 completed runes. The four tutorial runes count. Ability trials count. Open-world runes count.
 
-## Stuck on a ritual
+A common mistake is finishing all three villagers and assuming the door will open. The ritual counter is separate. The [rituals guide ->](/guides/hela-rituals-guide) lists the fastest 23.
 
-The six demo rituals are Intersection, Party time!, Friendly bond, Spiral, All for one and Perfect pitch. Each card shows a difficulty from one to three stars and a required mouse count. Two inputs are worth memorising: F starts or resets the ritual, and Q opens its rules card.
+## Blocker 2: Floating Bridge
 
-When a ritual fails repeatedly:
+Floating Bridge asks for three simultaneous positions. Two targets sit on top of the snake statues, and the third floats between them.
 
-1. **Read the card again.** The required mouse count is the most common miss. A three-mouse ritual cannot be soloed without two echoes.
-2. **Reset with F before changing your approach.** Partial state from a failed attempt can make the next attempt look impossible.
-3. **Start with the lowest-star ritual.** The one-star challenges teach the timing that the three-star ones assume.
-4. **Try it in co-op if you have the option.** Rituals are attention tests, and two players can split the watching.
+1. Place a Shade on each outer target. Centre it.
+2. Attach a tether from under the first Shade.
+3. Switch to the second Shade and attach the other end.
+4. Adjust the length until your active mouse can stand on the middle target.
+5. Hold for a few seconds.
 
-We do not have verified solutions for each ritual's layout. They are procedural enough that a written sequence would be misleading. The rules card is the authority.
+The common failure is treating the tether as a bridge for one mouse. It is a line between two fixed points. The middle target is completed by the line, not by a third body.
 
-## When to leave and come back
+## Blocker 3: the safe code in Karl-Goran's house
 
-Hela uses soft gates more than hard locks. A route that feels closed is often a route you are meant to see and not yet use. Leave when:
+The safe has three dials. The clue is the photograph inside the red cupboard: June 22. Enter **226**, pull the handle and take the Passionate Token.
 
-- The only path forward needs a verb you do not have.
-- A collectible is visible but sits above your maximum jump.
-- A villager's request mentions an item or animal you have not met.
-- You have spent more than ten minutes on one screen without a state change.
+If the dials will not turn, you are probably at the wrong safe. Karl-Goran's house is the red wooden building next to Gohar's garden. Climb onto the roof and enter through the open window.
 
-Coming back later is cheap. The game does not punish backtracking, and the regions are small enough that a return trip is a few minutes.
+## Blocker 4: the Gohar sculpture date
+
+The sculpture puzzle wants June 22 at 9:00. Set the day to 22, the month to 6 and the time to 9. The fourth sculpture needs a Matchmaker link to close.
+
+If the puzzle does not complete, check the sunlight. The central figure must be lit. If it is night, use the nap interaction to advance time and try again.
+
+## Blocker 5: the sea cave switches
+
+The Sea Cave machine has four switches marked with shapes. Set them to:
+
+| Shape | Position |
+|---|---:|
+| Triangle | 1 |
+| Rectangle | 3 |
+| Pentagon | 2 |
+| Hexagon | 2 |
+
+Pull the lever after setting all four. If the machine resets, you moved a switch after the lever. Set them in one pass.
+
+## The final Instrument will not trigger
+
+Four mechanisms must be restored before the last platform works:
+
+- **Water:** pull the roots off the water wheel.
+- **Earth:** use Matchmaker until both disc patterns are symmetrical.
+- **Air:** use Tailwind on the flute intakes and hold the pipe lids with Shades.
+- **Fire:** carry the Ever-burning Coal to the furnace with Recollector. Hand it between Shades at each gap; you cannot jump while holding it.
+
+Then stand on the four glowing pads with three Shades and hold. If the ending does not trigger, one pad is empty or one mechanism is still dark.
 
 ## When it might actually be a bug
 
 Real blockers are rare, but they have a signature:
 
-- An echo stands on a plate and the door still reads zero.
-- A required item does not appear after the quest completion animation.
+- A Shade stands on a plate and the door still reads zero.
+- A required item does not appear after the quest animation.
 - The interact prompt appears but does nothing on repeated attempts.
 - A cutscene triggers twice and leaves the camera locked.
 
-For any of these, reload the last checkpoint first. If the state persists across a full restart, note the platform, the region and the last quest you completed. The [puzzle mechanics page →](/guides/hela-puzzle-mechanics) explains what normal echo behaviour looks like, so you can tell a bug from a miscount.
+Reload the last checkpoint first. If the state persists across a full restart, note the platform, region and last quest. The [puzzle mechanics page ->](/guides/hela-puzzle-mechanics) explains normal Shade behaviour so you can tell a bug from a miscount.
 
-For item-specific dead ends, the [collectibles index →](/guides/hela-collectibles) lists the confirmed demo locations. For route order, the [walkthrough →](/guides/hela-full-walkthrough) is the place to restart from.
+For item-specific dead ends, the [collectibles index ->](/guides/hela-collectibles) covers the glass orbs and customization sets. For route order, restart from the [walkthrough ->](/guides/hela-full-walkthrough).
 
 ## FAQ
 
 ### Why will the four-plate door not open?
 
-It counts bodies, not button presses. Place three Shades with a held Q, stand on the fourth plate yourself, and make sure no echo was recalled by a long Z. If a plate is empty, the door stays shut.
+It counts bodies, not button presses. Place three Shades, stand on the fourth plate yourself and make sure no Shade was replaced. If a plate is empty, the door stays shut.
 
-### What should I check when a ritual will not start?
+### Why is my ritual count stuck at 22?
 
-Check the mouse count on the card, stand inside the ritual circle and press F. If the prompt is greyed out, you are short of the required number of mice; add a Shade or bring a co-op partner before resetting.
+Check the door counter, not the map. A rune you started but did not finish can still show as discovered. Finish one more rune and re-check the door.
+
+### What is the safe code in Hela?
+
+226, taken from the June 22 date in Karl-Goran's photograph. The safe is in the red house next to Gohar's garden.
 
 ### Is there a hint button?
 
-No hint system is listed on the store pages. The ritual cards show the required mouse count and difficulty, and the stone frogs repeat the local rule, but there is no skip prompt.
+No hint system is listed. The ritual cards show the required mouse count and difficulty, and the stone frogs repeat the local rule, but there is no skip prompt.
 
-## Sources & further reading
+## Sources and further reading
 
-- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — release date, co-op wording and PC requirements.
-- [Official Hela site](https://hela.jindermanpublishing.com/) — setting, mechanics and character premise.
-- [PlayStation Store listing](https://store.playstation.com/en-us/concept/10012485) — PS5 release timestamp and accessibility tags.
+- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the release date and features.
+- [Official Hela site](https://www.helagame.com/) for the game overview.
+- [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for co-op and Game Pass details.
 
 > [!next] Keep reading
-> - [Puzzle mechanics →](/guides/hela-puzzle-mechanics)
-> - [Collectibles index →](/guides/hela-collectibles)
-> - [Full walkthrough →](/guides/hela-full-walkthrough)
-
+> - [Puzzle mechanics ->](/guides/hela-puzzle-mechanics)
+> - [Rituals guide ->](/guides/hela-rituals-guide)
+> - [Full walkthrough ->](/guides/hela-full-walkthrough)

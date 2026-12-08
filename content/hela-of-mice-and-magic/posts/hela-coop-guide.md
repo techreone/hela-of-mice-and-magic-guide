@@ -1,142 +1,144 @@
 ---
 title: "Hela: of Mice & Magic Co-op Guide: Split-Screen and Online"
 mainKeyword: "Hela: of Mice & Magic co-op"
-description: "Hela co-op explained: two-player split-screen, four-player online, full solo access through the Shade System, and what cross-play actually covers."
-lastUpdated: "2026-11-30"
+description: "Hela co-op explained: two-player split-screen, four-player online through Epic Online Services, full solo access and the one achievement that needs a partner."
+lastUpdated: "2026-12-08"
 date: "2026-11-30"
 img: "/images/hela-of-mice-and-magic/coop-two-mice.webp"
-related: ["hela-puzzle-mechanics", "hela-settings-performance", "hela-release-time-platforms"]
+related: ["hela-puzzle-mechanics", "hela-settings-performance", "hela-release-time-platforms", "hela-crossplay"]
+faq: true
 humanized: true
-humanizedAt: "2026-11-30"
+humanizedAt: "2026-12-08"
 ---
-
 
 # Hela: of Mice & Magic Co-op Guide: Split-Screen, Online and Solo
 
-Hela is built to be finished alone, but it is also built to be shared. The store copy is unusually direct about this: the full adventure works solo, with a friend in local split-screen, or in online co-op for up to four players. Nothing is locked behind a second person.
+Hela supports two-player local split-screen and four-player online co-op, and the full story is playable solo through the Shade System. Nothing in the main campaign is locked behind a second person. The one exception is the Arctic Mouse Trap achievement, which specifically needs another player in Jesper's garage.
 
-That last point is the one to hold onto. Co-op changes how puzzles feel, not whether you can see the ending. This guide covers the supported modes, the setup order, and the places where a second mouse makes a real difference. For the puzzle logic itself, read the [puzzle mechanics page →](/guides/hela-puzzle-mechanics) first.
+That is the short version. The longer version matters if you are planning a mixed-platform group: the PC build uses Epic Online Services, Xbox lists cross-platform co-op, and the other console pages do not spell out every pair. This guide covers the modes, the setup order and the places where a second mouse changes the puzzle. For the puzzle logic itself, read the [puzzle mechanics page ->](/guides/hela-puzzle-mechanics).
 
-> [!note] The numbers, as listed
-> Local split-screen: 2 players. Online: up to 4. Solo: full game with the Shade System. A November 2026 report quoting Windup describes a hybrid arrangement of two players per device and four in a group; the storefronts only state the local and online caps.
+> [!note] The confirmed player counts
+> Local split-screen: 2 players. Online: up to 4. Solo: full game with Shades. Xbox lists local co-op as 2-2 and online as 2-4. No four-player split-screen mode exists.
 
 ![Two mice pushing a wooden cart together](/images/hela-of-mice-and-magic/coop-cart.webp)
 
-> Official source: [Steam page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — store copy, system requirements and platform features, checked 30 November 2026.
+> Official source: [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for the local 2-2, online 2-4 and cross-platform co-op labels, checked 8 December 2026.
 
 > [!guide] hela-settings-performance
-
 
 ## What each mode supports
 
 | Mode | Players | Requirements | Notes |
 |---|---|---|---|
-| Solo | 1 | None | Shade System provides up to three echoes |
+| Solo | 1 | None | Shades provide up to three copies in the opening |
 | Local split-screen | 2 | Two controllers | Same device, split screen |
-| Online co-op | 2–4 | Network, EOS account on PC | Host invites; cross-play varies by platform |
-| Hybrid group | Up to 4 | Two devices, two players each | Reported, not listed on storefronts |
+| Online co-op | 2 to 4 | Network, EOS account on PC | Host invites; crossplay varies by pair |
+| Switch 2 GameShare | 2 | Two Switch 2 systems | Guest does not need a copy |
 
-Solo is not a reduced version. The official Steam text says the Shade System ensures "every part of the journey remains open to you". Puzzles that want four bodies accept three echoes plus you. Puzzles that want two simultaneous actions accept one echo and one mouse.
+Solo is not a reduced version. The Shade System lets you leave copies on plates, hold actions and tether between points. A puzzle that wants four bodies accepts three Shades plus you. A puzzle that wants two simultaneous actions accepts one Shade and one mouse.
 
 ## Setting up local split-screen
 
-Local play is the least complicated option and the best way to show the game to someone who has never touched it.
+1. Start the game and reach the first save point.
+2. Connect the second controller and press a face button so the game assigns player two.
+3. Open the pause menu and choose local co-op. The screen splits and the second mouse spawns at the host's checkpoint.
+4. Run the movement tutorial with both players. The swing ring behaves differently with two mice, so practise it before a timed ritual.
 
-1. Start the game and reach the first save point. Split-screen is usually enabled from the pause menu rather than the title screen.
-2. Connect the second controller and press a face button so the game assigns it to player two.
-3. Choose local co-op from the pause menu. The screen splits; the second mouse spawns at the first player's checkpoint.
-4. Run the movement tutorial again with both players. The swing ring in particular is worth practising together, because two mice on one ring behave differently from one.
+On Switch 2, local play works in TV, tabletop and handheld modes. GameShare lets a second console join a local or online session without owning the game, which is the cheapest way to try co-op if you have two systems.
 
-On Switch 2, local play works in TV, tabletop and handheld modes, and the console supports GameShare for local and online sharing. GameShare lets a second console join without owning the game, which makes it the cheapest way to try co-op if you have two Switch 2 systems in the house.
-
-On Xbox, the store lists local co-op for two and online for up to four, with cross-platform co-op enabled. On PS5 and PC, local split-screen is listed as two-player; online caps at four.
+On Xbox, local co-op is listed as 2-2. PS5 and PC list two-player split-screen. Online caps at four everywhere.
 
 ## Setting up online co-op
 
-Online play uses Epic Online Services on PC, which means a third-party account. Budget two minutes for the first setup.
+Online play uses Epic Online Services on PC, so budget two minutes for the first sign-in.
 
-1. Launch the game and sign in when the EOS prompt appears. You can link an existing Epic account or create one.
-2. From the pause menu, choose online co-op and host a session.
-3. Set the lobby to friends-only if you do not want drop-ins. The player cap is four.
-4. Invite through the platform overlay: Steam friends, PlayStation friends, Xbox friends or Epic.
-5. Have each player confirm their microphone and subtitle settings before the first puzzle. Split audio is not guaranteed, and puzzle callouts are easier with subtitles on.
+1. Launch the game and link an Epic account when prompted.
+2. Open the pause menu, choose online co-op and host a session.
+3. Set the lobby to friends-only if you do not want drop-ins.
+4. Invite through the game's EOS flow or your platform overlay.
+5. Check subtitle and audio settings before the first puzzle. Split audio is not guaranteed.
 
-If the invite fails, check the host's privacy settings first. A friends-only lobby combined with an offline-appearing platform profile is the most common mismatch. The second most common is a region or cross-play toggle: if the host has cross-play disabled, players on another platform will see the lobby but fail to join.
+If the invite fails, check the host's privacy setting first. The second most common cause is a crossplay toggle on the host side. The third is a version mismatch after a patch.
 
 ## Solo play and the Shade System
 
-Solo is the mode the puzzle design is built around. You create echoes with a hold input, up to three at a time, and recall them with another hold. Echoes stand where you leave them and hold interactive objects, including pressure plates.
+Solo is the mode the puzzle design is built around. You create Shades with a hold input, up to three at a time in the opening, and recall them with another hold. They stand where you leave them and can maintain an action such as an inflated backpack, a tether or a Tailwind gust.
 
-The practical rhythm is: scout the room, identify how many bodies it needs, place echoes, then solve the last part yourself. The four-plate door in the opening is the tutorial version. Later rooms combine plates with height, weight or a timed element, and the same rhythm still works.
+The practical rhythm is: scout the room, count how many bodies it needs, place Shades, then solve the last part yourself. The four-plate door is the tutorial version. Later rooms combine plates with height, weight or a timer, and the same rhythm still works.
 
-Echoes are not a difficulty toggle. They are a tool with a hard cap. If a room wants five simultaneous inputs, three echoes plus you is not enough, and the answer is a co-op session or a different route. We have not seen a room like that in the demo; treat it as a possibility, not a warning.
+Shades are not a difficulty toggle. They are a tool with a cap. If a room wants five simultaneous inputs, three Shades plus you is not enough, and the answer is a different route or a co-op session. The main story does not contain such a room.
 
 ## What actually changes with a second mouse
 
 | Situation | Solo | Two players |
 |---|---|---|
-| Four-plate door | Three echoes plus you | Two echoes each, or two players plus two echoes |
-| Ritual challenges | Doable, but multitasking is on you | One player can read the card while the other moves |
-| Wide gaps | Glide timing is solo | One player can spot the landing |
+| Four-plate door | Three Shades plus you | Two Shades each, or two players plus two Shades |
+| Ritual challenges | Multitasking is on you | One player reads the card, the other moves |
+| Wide gaps | Glide timing is solo | One player spots the landing |
 | Split-screen camera | Full screen | Each half is narrower; vertical puzzles suffer |
-| Collectible hunting | One pair of eyes | Two pairs, but no shared map ping confirmed |
+| Collectible hunting | One pair of eyes | Two pairs, but no shared map ping |
 
-The biggest real difference is cognitive, not mechanical. A ritual like Perfect pitch or All for one asks you to watch several things at once. Two players can divide that attention. Solo, you either pause to read the card or accept a reset.
+The biggest difference is attention, not mechanics. A ritual like Perfect Pitch or All for One asks you to watch several things at once. Two players can divide that. Solo, you either pause to read the card or accept a reset.
 
 The biggest cost is screen space. Split-screen halves the vertical field of view, and Hela's platforming often asks you to look up. If either player wears glasses or plays on a small TV, sit closer than you would for a single-player game.
 
-## Are there co-op-only mechanisms?
+## Is any content co-op only?
 
-No co-op-exclusive level, boss or collectible has been announced. The store copy frames co-op as a way to share the same journey, not a separate campaign. The one thing that is genuinely co-op-shaped is the multi-body puzzle, and solo players get the Shade System precisely so those rooms stay open.
+No level, boss or collectible is co-op exclusive. The campaign is the same in every mode. The one task that genuinely needs two players is the Arctic Mouse Trap achievement: go to Jesper's garage, find the minifridge behind the shelving to the left of the drums, have player two climb inside and close the door.
 
-There is also no confirmed "second player controls Froggy" mode. Both players appear to be mice with their own packs. If that changes at launch, this section will be corrected rather than quietly expanded.
+Everything else, including the story completions and the ritual achievements, can be done solo with Shades.
 
-## Cross-play and cross-save
+## Crossplay and cross-save
 
-The Xbox storefront lists cross-platform co-op, which is the clearest first-party statement we have. PlayStation, Steam and Switch 2 listings do not spell out cross-play in the same way, so do not promise a mixed group until the game is live and the lobby confirms it.
+Steam lists Cross-Platform Multiplayer and Xbox lists Xbox cross-platform co-op. The PC build uses Epic Online Services, which is the backend that makes mixed sessions possible. PS5 and Switch 2 store pages list online co-op but do not name crossplay.
 
-Cross-save is similarly narrow. Xbox cloud saves are listed, and Play Anywhere covers Xbox and PC. Cross-save between PS5, Switch 2 and Steam has not been announced. If you plan to play on two platforms, assume separate saves until proven otherwise.
+The safest pair is Xbox to PC because both stores document it. For other pairs, test one session before buying a second copy. The [crossplay guide ->](/guides/hela-crossplay) has the full pair matrix.
 
-The [release-time page →](/guides/hela-release-time-platforms) covers which storefronts share a purchase and which do not.
+Cross-save is narrower. Xbox cloud saves cover Xbox and the Microsoft Store PC version. Steam Cloud covers Steam devices. No cross-save between PS5, Switch 2 and PC has been announced. If you plan to play on two platforms, assume separate saves.
 
 ## Connection troubleshooting
 
-- **Lobby visible, join fails.** Check cross-play and privacy toggles on the host.
-- **EOS sign-in loops.** Close the game, sign out of the Epic launcher, and relaunch. On Steam, verify the EOS overlay is not blocked by the overlay settings.
-- **Rubber-banding for one player.** Have the host check upload bandwidth first. Four-player sessions are peer-hosted unless the platform provides dedicated servers, and the host carries the sync.
-- **Second controller not detected locally.** Return to the title screen and connect the controller before starting the save. Some builds only poll for controllers at the main menu.
-- **Split-screen text too small.** Increase subtitle size and UI scale before adjusting resolution. The [settings guide →](/guides/hela-settings-performance) has the order that preserves frame rate.
+- **Lobby visible, join fails.** Check the host's crossplay and privacy toggles.
+- **EOS sign-in loop.** Close the game, sign out of the Epic launcher, relaunch and link again.
+- **Rubber-banding for one player.** The host carries the sync. Check upload bandwidth before blaming the guest.
+- **Second controller not detected.** Return to the title screen and connect it before loading the save.
+- **Split-screen text too small.** Raise subtitle size and UI scale before lowering resolution.
+
+The [settings guide ->](/guides/hela-settings-performance) covers the display order that protects frame rate in split-screen.
 
 ## Who should play which role
 
-There is no class system, so roles are informal. The most useful split is **scout and porter**: one mouse runs ahead to find the puzzle's shape, the other carries the object or holds the plate. Swap after each region so neither player is stuck with the slow job.
+There is no class system, so roles are informal. The most useful split is scout and porter: one mouse runs ahead to read the puzzle, the other carries the object or holds the plate. Swap after each region so neither player is stuck with the slow job.
 
-For rituals, the reader should be the player with the clearer view of the card, and the mover should be the one with the steadier hands. That is a better division than "player one does everything", which is how most split-screen sessions stall.
+For rituals, the reader should be the player with the clearer view of the card, and the mover should be the one with steadier hands. That beats "player one does everything", which is how most split-screen sessions stall.
 
-If you are introducing a new player, let them control the mouse during the opening and keep the Shade tutorial for yourself. The four-plate door is the moment the game clicks, and it is more fun to solve it together than to watch it solved.
+If you are introducing a new player, let them control the mouse during the opening and keep the Shade tutorial for yourself. The four-plate door is the moment the game clicks, and it is more fun to solve together than to watch solved.
 
 ## FAQ
 
 ### Can you finish Hela solo?
 
-Yes. The full adventure is playable alone, and the Shade System supplies the extra bodies that multi-mouse puzzles expect. No level, collectible or ending is locked behind a second player according to the store copy.
+Yes. The full story is playable alone, and Shades supply the extra bodies. No level, collectible or ending is locked behind a second player.
 
 ### Does split-screen work on PC?
 
-Steam lists local split-screen for two players alongside online co-op for up to four. The demo supported local split-screen only, so verify the final build's menu after launch before planning a living-room session around it.
+Yes. Steam lists shared/split-screen co-op for two players. The PC build also supports online co-op for four.
 
 ### Can two players share one copy online?
 
-No. Local split-screen uses one copy, but online co-op needs one copy and one platform account per player. GameShare on Switch 2 is the exception for invited sessions.
+No. Local split-screen uses one copy, but online needs one copy and one account per player. Switch 2 GameShare is the exception for invited guests.
 
-## Sources & further reading
+### Does co-op make the game easier?
 
-- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — release date, co-op wording and PC requirements.
-- [Official Hela site](https://hela.jindermanpublishing.com/) — setting, mechanics and character premise.
-- [PlayStation Store listing](https://store.playstation.com/en-us/concept/10012485) — PS5 release timestamp and accessibility tags.
+It removes some Shade setup and adds coordination. Most groups finish in the same 12 to 15 hours as solo. The [how long to beat page ->](/guides/hela-how-long-to-beat) has the breakdown.
+
+## Sources and further reading
+
+- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for split-screen, online co-op and EOS.
+- [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for 2-2 local, 2-4 online and cross-platform co-op.
+- [Official Hela site](https://www.helagame.com/) for the game overview.
 
 > [!next] Keep reading
-> - [Puzzle mechanics →](/guides/hela-puzzle-mechanics)
-> - [Settings and performance →](/guides/hela-settings-performance)
-> - [Release times →](/guides/hela-release-time-platforms)
-
+> - [Local co-op setup ->](/guides/hela-local-co-op)
+> - [Crossplay pairs ->](/guides/hela-crossplay)
+> - [Puzzle mechanics ->](/guides/hela-puzzle-mechanics)

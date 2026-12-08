@@ -1,148 +1,112 @@
 ---
 title: "Hela: of Mice & Magic FAQ: Name, Languages, Saves"
 mainKeyword: "Hela: of Mice & Magic FAQ"
-description: "The Hela FAQ: the correct name, release time, Game Pass, co-op and cross-save, languages, the physical Harmony Edition and whether solo is enough."
-lastUpdated: "2026-11-30"
+description: "The Hela FAQ: the correct name, price, Game Pass, co-op and cross-save, languages, the Harmony Edition, game length and whether solo is enough."
+lastUpdated: "2026-12-08"
 date: "2026-11-30"
 img: "/images/hela-of-mice-and-magic/faq-logo-forest.webp"
-related: ["hela-release-time-platforms", "hela-coop-guide", "hela-settings-performance"]
+related: ["hela-release-time-platforms", "hela-coop-guide", "hela-settings-performance", "hela-how-long-to-beat"]
 faq: true
 humanized: true
-humanizedAt: "2026-11-30"
+humanizedAt: "2026-12-08"
 ---
-
 
 # Hela: of Mice & Magic FAQ
 
-The questions below are the ones that keep coming up in the week before launch: what the game is called, when it unlocks, whether you need a second player, and what is actually in the box. Answers are kept short, with links to the longer guides where a topic needs one.
+The questions below are the ones that keep coming up after launch: what the game is called, what it costs, whether you need a second player, and how long it takes. Answers are short, with links to the longer guides where a topic needs one.
 
-If your question is about launch timing, the [release-time and platform guide →](/guides/hela-release-time-platforms) has the full timezone table.
+If your question is about the clock, the [how long to beat page ->](/guides/hela-how-long-to-beat) has the full breakdown.
 
-> [!note] Last checked 30 November 2026
-> Store pages can change at launch. Prices, unlock times and language lists below reflect the listings as of this date.
+> [!note] Last checked 8 December 2026
+> Prices, player counts and store features below reflect the live listings on this date. The launch sale ends 15 December.
 
 ![Hela key art with mice in a forest](/images/hela-of-mice-and-magic/faq-lodge-blur.webp)
 
-> Official source: [Steam page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — store copy, system requirements and platform features, checked 30 November 2026.
+> Official source: [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the release date, price, languages and features, checked 8 December 2026.
 
 > [!guide] hela-coop-guide
-
 
 ## FAQ
 
 ### Is it "Hela: of Mice & Magic" or "Hela of Mice and Magic"?
 
-The official title is **Hela: of Mice & Magic**, with a colon and an ampersand. The punctuation is part of the branding on Steam, the PlayStation Store and the publisher site.
+The official title is **Hela: of Mice & Magic**, with a colon and an ampersand. The colon-less, "and" version is a search-friendly variant. Both work in search; use the official one in writing.
 
-The colon-less, "and" version is a search-friendly variant, not an alternate title. If you are searching, both forms usually work; if you are writing about the game, use the official one. Some storefronts and databases strip the colon for URL reasons, which is why you will see `hela-of-mice-and-magic` in links.
+### Is Hela out now?
 
-### When does Hela release?
-
-1 December 2026. The PlayStation Store lists a precise unlock at **10:00 UTC**, Steam's countdown points at the same window, and Xbox product data resolves to the same time. Switch 2 typically follows the eShop's local clock, so check the console's own timer.
-
-The full timezone table is in the [release-time guide →](/guides/hela-release-time-platforms).
+Yes. It released on 1 December 2026 at 10:00 UTC on PS5, Xbox Series X|S and PC. The Switch 2 version is also live in the eShop.
 
 ### Which platforms is it on?
 
-PS5, Xbox Series X|S, Nintendo Switch 2 and PC via Steam and Epic. All four launch on the same day.
-
-The Xbox version supports Play Anywhere across Xbox and PC, and the game is listed on Game Pass for console and PC. The Switch 2 version is a native Switch 2 release, not a Switch 1 game with an upgrade path.
+PS5, Xbox Series X|S, Nintendo Switch 2 and PC via Steam and Epic. It is not on Switch 1 or PS4.
 
 ### How much does it cost?
 
-The Switch 2 digital standard edition is listed at **$29.99**. The physical Harmony Edition is **$39.99**. PS5, Xbox and Steam had not opened preorders at the time of writing, so their standard-edition price is expected to match but is not confirmed on the store page.
-
-Check the storefront before buying. Regional pricing varies, and a launch discount has not been announced.
+$29.99 standard, or $25.49 during the 15% launch sale that ends 15 December 2026. The Harmony Edition is $39.99. The [price guide ->](/guides/hela-price-editions) has every platform and bundle.
 
 ### What is in the Harmony Edition?
 
-The physical Harmony Edition includes:
-
-- A physical box with a slipcase
-- A disc on PS5 and Xbox Series X, or a Game-Key Card on Switch 2
-- A 48-page softcover art book
-- A digital soundtrack composed by Frida
-- A double-sided poster that includes a map
-- A sticker sheet
-
-The Switch 2 version is a Game-Key Card, which means the card is a license and the game still downloads. It is not a fully offline cartridge.
+A slipcase box, a disc on PS5 and Xbox or a Game-Key Card on Switch 2, a 48-page artbook, a digital soundtrack, a double-sided poster map and a sticker sheet. There is no extra gameplay.
 
 ### Can you play Hela solo?
 
-Yes. The full adventure is playable solo, and the Shade System exists specifically to keep co-op-shaped puzzles open to one player. You can create up to three magical echoes of yourself to hold plates and take part in multi-mouse interactions.
-
-Solo is not a stripped mode. The official wording says every part of the journey remains open to you. The [co-op guide →](/guides/hela-coop-guide) explains where a second player changes the pace rather than the content.
+Yes. The full story is playable alone, and the Shade System supplies the extra bodies for multi-mouse puzzles. Nothing in the campaign is locked behind a second player.
 
 ### How does co-op work?
 
-Local split-screen supports two players. Online supports up to four. A November 2026 report quoting the developer describes a hybrid setup of two players per device and four in a group, though the storefronts only list the local and online caps.
-
-Online play on PC uses Epic Online Services, so you need a third-party account. Cross-platform co-op is listed on the Xbox storefront; the other platform pages do not spell it out, so confirm in the lobby before promising a mixed group.
+Two-player local split-screen, or four-player online. The PC build uses Epic Online Services. Steam lists Cross-Platform Multiplayer and Xbox lists cross-platform co-op; PS5 and Switch 2 pairs are not documented. The [co-op guide ->](/guides/hela-coop-guide) covers setup.
 
 ### Is there cross-save?
 
-Only partially confirmed. Xbox cloud saves and Play Anywhere cover Xbox and PC. Cross-save between PS5, Switch 2 and Steam has not been announced.
-
-If you plan to play on two platforms, assume separate saves until the game proves otherwise. Do not buy a second copy expecting to continue the same file.
+No cross-save has been announced. Xbox cloud saves and Play Anywhere cover Xbox and the Microsoft Store PC version. Steam Cloud covers Steam devices. PS5, Switch 2 and PC saves do not transfer between platforms.
 
 ### What languages does it support?
 
-Interface and subtitles are listed in twelve languages on Steam: English, French, Italian, German, Spanish (Spain), Japanese, Korean, Portuguese (Brazil), Simplified Chinese, Traditional Chinese, Russian and Ukrainian. English is the only language with full audio support, so the other eleven are text-only. The Switch 2 listing confirms Simplified and Traditional Chinese text as well.
-
-There is no Chinese voice-over. Audio is English, with subtitles in the supported languages.
+Twelve interface and subtitle languages: English, French, Italian, German, Spanish (Spain), Japanese, Korean, Portuguese (Brazil), Simplified Chinese, Traditional Chinese, Russian and Ukrainian. English is the only full-audio language.
 
 ### Does Hela have combat?
 
-No. There is no combat system, no health bar and no enemy faction. The challenge comes from traversal, puzzles, physics and finding the right route.
-
-That does not make it a walking simulator. The platforming has fail states (falls, missed swings), and the puzzles can stall you for a while. But nothing attacks you.
+No. There is no health bar, no enemy faction and no attack button. The challenge comes from traversal, puzzles, physics and route finding.
 
 ### Is Hela the witch or the mouse?
 
-Hela is the witch named in the title. You play one of her mice, a familiar carrying her magical Froggy backpack. The witch is ill and cannot make the journey, which is why the mice leave home.
-
-Some coverage describes the player as Hela. That is a convenient shorthand, not the story's framing. The [story guide →](/guides/hela-story-characters) breaks down the cast.
+Hela is the witch. You play one of her mice, a familiar carrying the Froggy backpack. The witch is ill and cannot make the journey.
 
 ### How long is the game?
 
-Not confirmed. The October 2026 demo runs about 35 to 50 minutes for the Ansjön opening, but a demo slice is not a reliable multiplier for an open-world game.
-
-No first-party source has published a completion time. Treat claims of "10 hours" or "20 hours" as estimates until players report their own. The achievement list suggests a story of moderate length with substantial optional cleanup.
+About 10 hours for the main story, 12 to 15 hours for a normal first run, and 22 to 30 hours for full completion. The [how long to beat page ->](/guides/hela-how-long-to-beat) explains what changes the clock.
 
 ### Does it have achievements and trophies?
 
-Xbox and Epic list 32 achievements worth 1,000 points. PS5 reports 30 trophies and no platinum. The full public list and a cleanup route are in the [achievements guide →](/guides/hela-achievements-guide).
+Yes. Steam lists 30 achievements, including 19 hidden ones. The [achievements guide ->](/guides/hela-achievements-guide) has the full list and cleanup route.
+
+### Is Hela on Game Pass?
+
+Yes, on PC Game Pass and Game Pass Ultimate. It is not part of PS5 or Switch 2 subscriptions.
 
 ### Is there a Switch 2 performance mode?
 
-Nintendo's listing does not publish frame rate or resolution targets for TV, tabletop or handheld modes. It confirms HDR, touch input and a 6.8 GB download.
-
-Any specific frame-rate claim for Switch 2 is unverified until the game is measured. The [settings guide →](/guides/hela-settings-performance) covers what to check first in the options menu.
-
-### Can I preload?
-
-Preload availability depends on the storefront and was not confirmed for all platforms at the time of writing. Steam preloads usually open a few days before launch; PlayStation preloads depend on the preorder going live, which had not happened for the standard edition.
-
-If preload matters to you, check the store page on 30 November rather than assuming.
+Nintendo does not publish frame rate or resolution targets. The eShop lists a 6.8 GB download, HDR, touch input and GameShare. Any claim of a locked 60 fps is unverified.
 
 ### Is the game good for children?
 
-It is a wholesome, non-violent adventure with a gentle tone, and the co-op mode is designed for shared play. The reading level and puzzle logic are family-friendly, though some platforming sections need precise timing.
+It is a non-violent adventure rated Everyone by the ESRB, with a Comic Mischief descriptor. The puzzle logic is family-friendly, though some platforming sections need precise timing.
 
-The PS5 listing includes basic subtitle and difficulty options. There is no content rating breakdown in this answer; check your regional rating board for the official age recommendation.
+### Does Hela have a physical edition?
+
+Yes, the Harmony Edition. On PS5 and Xbox it is a disc; on Switch 2 it is a Game-Key Card that still requires a download.
 
 ## Still unsure?
 
-The three pages that answer most follow-ups are the [release-time guide →](/guides/hela-release-time-platforms), the [co-op guide →](/guides/hela-coop-guide) and the [settings guide →](/guides/hela-settings-performance). For everything that is still unverified, those pages mark it as such rather than filling the gap with a guess.
+The three pages that answer most follow-ups are the [price guide ->](/guides/hela-price-editions), the [co-op guide ->](/guides/hela-coop-guide) and the [how long to beat page ->](/guides/hela-how-long-to-beat). For route help, start with the [full walkthrough ->](/guides/hela-full-walkthrough).
 
-## Sources & further reading
+## Sources and further reading
 
-- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — release date, co-op wording and PC requirements.
-- [Official Hela site](https://hela.jindermanpublishing.com/) — setting, mechanics and character premise.
-- [PlayStation Store listing](https://store.playstation.com/en-us/concept/10012485) — PS5 release timestamp and accessibility tags.
+- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the price, languages and features.
+- [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for Game Pass, co-op and cloud saves.
+- [Nintendo US store listing](https://www.nintendo.com/us/store/products/hela-of-mice-and-magic-switch-2) for the Switch 2 file size and features.
 
 > [!next] Keep reading
-> - [Release times →](/guides/hela-release-time-platforms)
-> - [Co-op guide →](/guides/hela-coop-guide)
-> - [Settings and performance →](/guides/hela-settings-performance)
-
+> - [How long to beat ->](/guides/hela-how-long-to-beat)
+> - [Co-op guide ->](/guides/hela-coop-guide)
+> - [Full walkthrough ->](/guides/hela-full-walkthrough)
