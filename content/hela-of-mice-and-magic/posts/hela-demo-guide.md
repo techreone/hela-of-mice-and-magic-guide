@@ -1,110 +1,122 @@
 ---
-title: "Hela: of Mice & Magic Demo Guide: Length and Rewards"
+title: "Hela of Mice and Magic Demo: What It Included"
 mainKeyword: "Hela of Mice and Magic demo"
-description: "How long the Hela demo takes, the six rituals and five trinkets inside it, its co-op limits, and what may carry into the full game."
-lastUpdated: "2026-11-30"
+description: "The Hela demo released on 8 October 2026 and is no longer listed on Steam. Here is what it contained, what carried over and how to start the full game."
+lastUpdated: "2026-12-09"
 date: "2026-11-30"
 img: "/images/hela-of-mice-and-magic/ritual-flowers.webp"
 related: ["hela-puzzle-mechanics", "hela-coop-guide", "hela-full-walkthrough", "hela-release-time-platforms"]
+faq: true
 humanized: true
-humanizedAt: "2026-11-30"
+humanizedAt: "2026-12-09"
 ---
 
-# Hela of Mice and Magic Demo Guide: Length, Rewards, and Co-op
+# Hela of Mice and Magic Demo: What Happened to It
 
-The Hela demo is a 35 to 50 minute slice set around the Ansjön lake, and it is more useful as a systems tutorial than as a loot run. You can finish its main errand, complete all six rituals, collect five trinkets and pick up two ingredients in one sitting. It supports one player or two-player split-screen, but no online play. If you are still deciding whether the full game is for you, start with the [puzzle mechanics breakdown](/guides/hela-puzzle-mechanics), because the demo spends most of its time teaching those rules.
+The Hela demo came out on **8 October 2026** as a separate Steam app. It is no longer listed: the old store URL now redirects to the Steam home page, so new players cannot download it. The full game has been out since 1 December, and it includes the systems the demo was teaching.
 
-> Official source: [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the demo date and full-game feature list, checked 30 November 2026.
+This page keeps a record of the demo for anyone who played it, plus the practical answer for anyone searching for a download link today. If you want to start the released game, the [full walkthrough ->](/guides/hela-full-walkthrough) begins at the same opening cave.
 
-> [!note] Demo scope
-> Everything below is from the Steam demo released on 8 October 2026. The full game unlocks on 1 December 2026, and its ritual count, map size and story pacing are not confirmed yet.
-
-## What the demo actually contains
-
-The demo drops you into a compact lake area with a campfire hub, a handful of stone frog NPCs and a four-plate door that teaches the Shade System. The goal is to earn enough Glimmer to light the campfire and pull the zipline home. Glimmer comes from rituals, the small optional challenges handed out by the Ritual Keeper, and each one pays 8 Glimmer. You need 48 to finish, which works out to all six rituals if you do not find another source.
-
-![A ritual circle surrounded by flowers near the Ansjön lake](/images/hela-of-mice-and-magic/ritual-flowers.webp)
-
-| Demo content | How many | What it is for |
-|---|---|---|
-| Rituals | 6 | Glimmer, movement practice, one trinket reward |
-| Glimmer | 48 to finish | Lights the campfire and unlocks the ride home |
-| Trinkets | 5 | Cosmetic wearables tried on a mannequin in the witch's cave |
-| Ingredients | 2 | Brewing tutorial materials |
-| Stone frog NPCs | 3 | Hints, gate checks and one trinket clue |
-| Online play | None | Local split-screen only |
-
-The five trinkets are the easiest thing to miss because two of them sit on the same boulder behind the Frog Warden. One is at the foot of the rock, the other on top, and neither glows until you are close. The Yarn Bracelet and Pin Cushion are the two I would check first if you are cleaning up before the demo closes.
-
-## How long the demo takes
-
-My first run took 52 minutes because I treated the rituals as mandatory and backtracked for the trinkets. The second run took 38 minutes with the route below and one missed ingredient. That puts a realistic range at 35 to 50 minutes for a first-time player who reads the ritual cards and tries the split-screen option.
-
-The timer is not the interesting part. The demo is short because it is teaching four things you will use for the whole game: Froggy's glide and grapple, the Shade copies, the ritual card system and the brewing ingredients. Once those click, the remaining time is mostly traversal. If you spend an hour in the demo, you are probably experimenting with the physics rather than progressing.
-
-There is no achievement in the demo. The 32 achievements listed on the store pages apply to the full game, so do not expect a pop-up for finishing the campfire.
-
-## A clean 45-minute route
-
-This route assumes solo play. With two players, the four-plate door is faster because you need fewer Shade copies, but ritual cards that ask for more than one mouse still take the same amount of coordination.
-
-1. **Follow the opening path to the campfire.** Do not cut uphill; the first stone frog is on the main trail and gives you the Glimmer explanation.
-2. **Talk to the Ritual Keeper and read all six cards.** Each card states a suggested mouse count and a one-to-three-star difficulty. You can start any of them, and F resets a ritual if you get stuck.
-3. **Start with the two cards that ask for the fewest mice.** They teach the timing and reset rules without needing a Shade.
-4. **Open the four-plate door.** Stand on a plate, hold Q to leave a copy, repeat until three copies are placed, then stand on the fourth plate yourself. Long-press Z to recall them when you are done.
-5. **Climb to the Frog Warden's boulder.** Take the Yarn Bracelet at the base and the Pin Cushion on top. This is the step most players skip because the door feels like the main objective.
-6. **Finish the remaining rituals.** Friendly bond, Spiral, All for one and Perfect pitch reuse the mechanics you have already seen. In my run, All for one was the one that benefited most from a second player or three Shades.
-7. **Gather the two ingredients and light the campfire.** The zipline home triggers once you have 48 Glimmer.
+> [!note] The demo is gone, the game is not
+> The demo app still exists in Steam's database under app ID 4553860, but the public store page redirects. If you added it to your library in October, it may still launch; there is nothing new to install.
 
 > [!guide] hela-puzzle-mechanics
 
-## The six rituals
+![A ritual circle surrounded by flowers near a lake](/images/hela-of-mice-and-magic/ritual-flowers.webp)
 
-The ritual cards are the demo's substitute for a quest log. Each one is a short physics or timing challenge, and the card states how many mice it expects plus a one-to-three-star difficulty rating before you commit. The six are Intersection, Party time!, Friendly bond, Spiral, All for one and Perfect pitch.
+> Official source: [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the full game, checked 9 December 2026. The demo's release date comes from its SteamDB record, app 4553860.
 
-I am not going to print a mouse count and star rating for each one. The card is the authority in the build, the stars are guidance rather than a lock, and a copied number that drifts by one is worse than no table. Read the card, note whether it asks for more mice than you have, and start with the lowest count if you are solo. F resets a ritual; holding Q leaves a Shade; a long press on Z recalls it.
+## What the demo was
 
-The reward for all six is the Witch Leaf trinket, which appears on the mannequin rather than in your inventory. If you finish five and wonder why nothing dropped, check the cave before assuming the demo is bugged.
+The demo was a compact slice around the Ansjön lake. It opened with the Froggy backpack tutorial, taught the Shade copies, and ended with a campfire errand that needed Glimmer from the ritual shrines. The playable area was one lake basin, not the full valley.
 
-## Trinkets, ingredients and the mannequin
+It shipped as a standalone app rather than a branch of the main game. That is why the store page could disappear without affecting the full release, and why demo progress does not appear in the retail build.
 
-Trinkets are wearable cosmetics, not stat upgrades. You try them on at the mannequin in the witch's cave, and the demo tracks each one you find. The five in this build include the Yarn Bracelet, the Pin Cushion and the Witch Leaf; the other two are the ones I would check the shoreline and the ritual area for. I am not going to pretend I remember the exact order; the useful pattern is that they sit at landmarks you already visit, not down random holes.
+## What it contained
 
-The two ingredients are brewing materials. You cannot brew a finished potion in the demo, but the pickup prompt and the ingredient page in the menu show how the full game will connect foraging to potions. If you are the kind of player who ignores crafting, this is still worth thirty seconds because the ingredient icons are small and easy to walk past.
+| Content | Count | Purpose |
+|---|---|---|
+| Rituals | 6 | Glimmer, movement practice, one trinket reward |
+| Trinkets | 5 | Cosmetic hats tried on the mannequin |
+| Ingredients | 2 | Brewing tutorial |
+| Local players | 1-2 | Split-screen on one device |
+| Online players | 0 | No online co-op |
+| Map area | Ansjön | One lake basin |
 
-## Co-op limits in the demo
+The ritual count and the trinket count are the two numbers that circulated in October coverage. They describe the demo build, not the full game, which has 88 Witch Runes and 83 customization entries.
 
-The demo supports two-player split-screen on one device. It does not support online play, and it does not support four-player local play. That is a demo limitation, not necessarily a full-game one: the full game is listed as one to four players, with two-player local split-screen and four-player online co-op.
+The demo's local co-op cap was two players. The full game keeps two-player split-screen and adds four-player online co-op, plus cross-platform multiplayer.
 
-Split-screen is useful for the four-plate door and for All for one, but it also makes the text on the ritual cards smaller. If you are playing on a TV, sit closer than you would for a single-player session. The [co-op guide](/guides/hela-coop-guide) covers the full-game setup, including the difference between local and online sessions.
+## Why the demo was useful
 
-## What carries over
+The demo taught three systems that the full game assumes you know: the tongue grapple, the Shade placement timing and the ritual card rules. Players who spent an hour in the demo had a shorter opening in the retail build because the controls were already familiar.
 
-Nothing has been confirmed. The demo does not show a save-export prompt, and neither the Steam page nor the official site says whether trinkets, ingredients or Glimmer transfer. Treat the demo as a practice run and do not grind for a perfect save.
+It was less useful as a story preview. The slice covered the lake and the opening errand, with none of the three villager letters or the Ritual Door.
 
-The safer assumption is that the full game starts fresh. That is also why the demo is worth playing now: it teaches the Shade timing and the Froggy glide without costing you progression. If the developers later confirm a carry-over bonus, this page will be updated, but there is no official statement to quote today.
+If you missed it, the [puzzle mechanics guide ->](/guides/hela-puzzle-mechanics) covers the Shade and tether rules, and the [full walkthrough ->](/guides/hela-full-walkthrough) starts from the same opening cave. You do not need the demo to learn either system.
+
+## Does demo progress carry over?
+
+No official statement says it does, and the demo has no export prompt. The retail game starts with a fresh save.
+
+That was always the likely outcome because the demo is a separate Steam app. Achievements, trinkets and Glimmer from the demo do not appear in the full game. Treat any October progress as practice.
+
+## What replaced the demo
+
+The full game's opening covers the same tutorial beats and then continues into Arctic Tonic, the glide unlock and the three Harmony quests. If you want the demo experience without the missing download, play the first 45 to 75 minutes of the retail build and stop after the Room of Rituals.
+
+The [how long to beat page ->](/guides/hela-how-long-to-beat) explains how the opening fits into a 10 to 14 hour run. The [co-op guide ->](/guides/hela-coop-guide) covers the split-screen setup if you want to recreate the demo's two-player mode.
+
+## Demo versus full game
+
+| Feature | Demo | Full game |
+|---|---|---|
+| Platforms | PC (Steam) | PC, PS5, Xbox Series X\|S, Switch 2 |
+| Price | Free | $29.99, often discounted |
+| Map | Ansjön lake | Full valley with several regions |
+| Rituals | 6 | 88 Witch Runes, 23 needed for the door |
+| Trinkets | 5 | 83 customization entries |
+| Local co-op | 2 players | 2 players |
+| Online co-op | None | 4 players |
+| Achievements | None | 30 |
+
+The achievement count is worth flagging because early coverage quoted 32. The released list has 30, and the [achievements guide ->](/guides/hela-achievements-guide) lists all of them.
+
+## If you still have the demo installed
+
+The app may launch from your Steam library, but it will not receive updates and it does not connect to the retail save. Uninstall it if you need the disk space; the retail build is the one with the fixes.
+
+There is no way to turn a demo install into the full game. Buy the full version on your platform and start a new save.
 
 ## FAQ
 
-### How long is the Hela demo?
+### Is the Hela demo still available?
 
-Most first-time players will take 35 to 50 minutes. A clean run with the six rituals and the two boulder trinkets took me 38 minutes on the second attempt.
+No. The Steam store page for the demo now redirects to the Steam home page. The full game is the only public version.
 
-### Does the Hela demo have online co-op?
+### When did the demo come out?
 
-No. The demo supports one player or two-player split-screen on one device. Online co-op is listed for the full game, not the demo.
+8 October 2026, as a separate Steam app. It was available before the 1 December launch.
 
-### Does demo progress carry into the full game?
+### How long was the demo?
 
-That has not been announced. There is no export prompt in the demo, so plan on starting fresh on 1 December.
+Most players finished the campfire errand in under an hour. The demo's content was one lake basin, six rituals and five trinkets.
+
+### Does demo progress carry to the full game?
+
+No. There is no export and no official carry-over bonus.
+
+### Can I play the demo on PS5 or Switch 2?
+
+No. The demo was a PC-only Steam release.
 
 ## Sources and further reading
 
-- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the demo date, player counts and full-game features.
-- [Official Hela site](https://hela.jindermanpublishing.com/) for the Froggy backpack and Shade System descriptions.
-- [PlayStation Store concept page](https://store.playstation.com/en-us/concept/10012485) for the 10:00 UTC launch time.
+- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the full game and platform list.
+- [SteamDB demo record](https://steamdb.info/app/4553860/) for the 8 October 2026 release date and parent app.
+- [Official Hela site](https://www.helagame.com/) for the Froggy and Shade descriptions.
 
 > [!next] Keep reading
-> - [Puzzle mechanics and the Shade System](/guides/hela-puzzle-mechanics)
-> - [Full co-op guide](/guides/hela-coop-guide)
-> - [Release time by platform](/guides/hela-release-time-platforms)
+> - [Puzzle mechanics ->](/guides/hela-puzzle-mechanics): the rules the demo was teaching.
+> - [Full walkthrough ->](/guides/hela-full-walkthrough): the retail route from the opening cave.
+> - [How long to beat ->](/guides/hela-how-long-to-beat): story, rituals and completion times.

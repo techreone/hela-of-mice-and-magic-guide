@@ -10,10 +10,10 @@
 ---
 
 ## 进度概览
-- **成熟度进度**：13 / 24 Mature (54%)
-- **本轮（2026-12-08）**：存量 10 篇 raw → mature；新增 3 篇 mature（how long / rituals / brewing）
-- **剩余 raw**：11 篇（平台、购买、设置、剧情、演示、发售日页）
-- **数据基准**：Steam 商店页与成就页、Xbox 产品页、Nintendo eShop、HowLongToBeat、Into Indie Games / ShowGamer 实机流程交叉核对，2026-12-08。
+- **成熟度进度**：26 / 27 Mature (96%)
+- **本轮（2026-12-09）**：存量 10 篇 raw → mature；新增 3 篇 mature（almost lovers / dark voice / help the birds）
+- **剩余 raw**：1 篇（发售日历史页 `hela-of-mice-and-magic-release-2026-12-01`，保留作 12-01 当日存档）
+- **数据基准**：Steam API / SteamDB、PlayStation Store、Xbox 产品页、Nintendo eShop、Neoseeker、Mice and Magic、TheGamer，2026-12-09。
 
 ---
 
@@ -34,23 +34,26 @@
 | hela-how-long-to-beat | mature | 2026-12-08 | 2026-12-08 | HLTB / Steam / 实机流程 | 新增：主线约 10 小时、常规 12-15、100% 22-30；按章节拆时长与提速顺序 |
 | hela-rituals-guide | mature | 2026-12-08 | 2026-12-08 | 实机流程交叉核对 / 数据库 | 新增：23 门门槛 vs 88 总符文；22 个有解布局表；最快 23 路线；Floating Bridge 拆解 |
 | hela-brewing-recipes | mature | 2026-12-08 | 2026-12-08 | 配方数据库 / 实机流程 | 新增：10 个配方全部步骤（Arctic Tonic、Flying Soup、Jump Mixture、Plunge、Stamina ×2、Tailwind、Recollector、Matchmaker、Butterfly） |
-| hela-release-time-platforms | raw | 2026-11-30 | - | - | 发售前时间表已过期，待并入发售后版本差异页或改写为历史记录 |
-| hela-of-mice-and-magic-release-2026-12-01 | raw | 2026-12-01 | - | - | 发售日页事实正确，但未做发售后复盘与补链 |
-| hela-demo-guide | raw | 2026-11-30 | - | - | 演示已结束，待标注“演示已下架/仅存档”并补正式版差异 |
-| hela-game-pass | raw | 2026-11-30 | - | - | 待核 Game Pass 当前在库状态与云游戏细节 |
-| hela-pc-requirements | raw | 2026-11-30 | - | - | 配置表正确，待补 Steam Deck / 实测帧率与设置联动 |
-| hela-settings-performance | raw | 2026-11-30 | - | - | 待补发售后实测设置顺序、分屏帧率与 Steam Deck |
-| hela-ps5-guide | raw | 2026-11-30 | - | - | 待补 PS5 实际性能、Pro 增强表现与 Plus 价格 |
-| hela-xbox-guide | raw | 2026-11-30 | - | - | 待补 Xbox 实际性能、Game Pass 云游戏与跨平台邀请 |
-| hela-switch-2-guide | raw | 2026-11-30 | - | - | 待补 Switch 2 实际分辨率/帧率与 GameShare 实测 |
-| hela-switch-1-ps4 | raw | 2026-11-30 | - | - | 结论正确（无 Switch 1/PS4），待做发售后确认与补链 |
-| hela-story-characters | raw | 2026-11-30 | - | - | 待补完整剧透边界、结局解释与角色关系核实 |
+| hela-release-time-platforms | mature | 2026-11-30 | 2026-12-09 | Steam API / PS Store / Nintendo / Xbox | 改为发售后版本：10:00 UTC 解锁记录、5 个商店（含 Epic）、$29.99/15% 折扣、Switch 2 5.6GB、Steam Deck Verified |
+| hela-demo-guide | mature | 2026-11-30 | 2026-12-09 | SteamDB 4553860 / Steam | 更正演示已下架（旧链接跳商店首页）、8 Oct 2026 上线、6 仪式/5 饰品/2 人本地、进度不继承 |
+| hela-game-pass | mature | 2026-11-30 | 2026-12-09 | Xbox 产品页 | 确认在库：Ultimate 含云、PC Game Pass、Essential/Premium 需购买才能串流；Play Anywhere 与 Steam 边界 |
+| hela-pc-requirements | mature | 2026-11-30 | 2026-12-09 | Steam API / SteamDB | 保留配置表；补 Steam Deck Verified（11-27 测试）、无 Mac/Linux 原生、Epic 版本同配置、40fps 目标解释 |
+| hela-settings-performance | mature | 2026-11-30 | 2026-12-09 | Steam / PS Store / Nintendo | 删除虚构菜单名；改为设置类别顺序、分屏双机位成本、Pro Enhanced/Power Saver 边界、首发周 bug 公告 |
+| hela-ps5-guide | mature | 2026-11-30 | 2026-12-09 | PS Store | 补 $29.99 / Plus $25.49 至 12-15、3.59 评分（531）、1-2 本地 + 4 在线需 Plus、Remote Play、无跨平台标注 |
+| hela-xbox-guide | mature | 2026-11-30 | 2026-12-09 | Xbox 产品页 | 补 $29.99/$25.49、10 语言、Handheld Optimized、ESRB E；删除未证实的 4K/60 声明；Game Pass 购买按钮边界 |
+| hela-switch-2-guide | mature | 2026-11-30 | 2026-12-09 | Nintendo 产品页 | 更正 6.8GB → 5.6GB；补 1-2 本地、1-4 在线、GameShare 需 GameChat/NSO、Save Data Cloud、10 语言 |
+| hela-switch-1-ps4 | mature | 2026-11-30 | 2026-12-09 | Nintendo / PS / Xbox / Steam | 确认 Switch 1、PS4、Xbox One 均无版本；补 Epic、Switch 2 5.6GB、三条替代路径与选购对比 |
+| hela-story-characters | mature | 2026-11-30 | 2026-12-09 | Steam / PS Store / Neoseeker | 更正“Hela 是女巫”说法（官方未命名女巫）；补 Holger/Jesper/Gohar/Karl/Sanna、歌曲与乐器结局、碎片叙事 |
+| hela-almost-lovers-quest | mature | 2026-12-09 | 2026-12-09 | Neoseeker Part 5 / 站内流程 | 新增：4 个 Longing、保险箱 226、Bold Token 图腾、Matchmaker 完整 brew、6/22 9:00 雕塑与晨光判定 |
+| hela-dark-voice-quest | mature | 2026-12-09 | 2026-12-09 | Neoseeker Part 4 / 站内流程 | 新增：Ersgarn 磁带、海洞 1/3/2/2（菱形非矩形）、Devil's Tooth ×5、Tailwind brew、四乐器与 mixer |
+| hela-help-the-birds | mature | 2026-12-09 | 2026-12-09 | Mice and Magic / TheGamer / 站内流程 | 新增：Keeper 五项请求、羽毛标记、10 鸟巢、Toskahola 会合、Witch Mountain Emblem 与 Whoosh! |
 
 ---
 
 ## 本轮说明
 
-- 新增 3 页全部直接入 `mature`，并已补入 `data/hela-of-mice-and-magic/nav.json`。
-- 存量 10 页均为加法/事实替换，保留原有 title、H1 与主关键词，避免影响已有排名。
-- 所有页面统一把来源从占位域名改为 Steam / 官方 `helagame.com` / Xbox / Nintendo。
-- 剩余 raw 以平台页与发售前时间页为主，下一轮优先处理 `hela-settings-performance`、`hela-pc-requirements`、`hela-switch-2-guide`。
+- 新增 3 页全部直接入 `mature`，并已补入 `data/hela-of-mice-and-magic/nav.json` 的 Walkthrough / Puzzles 分组。
+- 存量 10 页保留原 slug、主关键词与 H1 主词，做事实替换与补链，避免影响已有排名。
+- 本轮重点纠错：Switch 2 下载 5.6GB（非 6.8GB）、演示已下架、Game Pass 层级与云串流边界、PS5 无跨平台标注、女巫官方未命名。
+- 所有新页补齐 3 条以上权威外链、GEO 官方出处引用、FAQ 与本地上标图（≤200KB）。
+- 剩余 1 篇 raw 为 12-01 发售日历史存档页，保留原样，不再作为增量改写目标。

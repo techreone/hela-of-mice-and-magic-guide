@@ -1,127 +1,135 @@
 ---
-title: "Hela: of Mice & Magic Release Time by Platform"
-mainKeyword: "Hela: of Mice & Magic release time"
-description: "Hela unlocks on 1 December 2026 at 10:00 UTC on PS5, with Steam on the same clock. Switch 2 and Xbox timing, editions and platform differences."
-lastUpdated: "2026-11-30"
+title: "Hela of Mice and Magic Release Time and Platforms"
+mainKeyword: "Hela of Mice and Magic release time"
+description: "Hela released on 1 December 2026 at 10:00 UTC. Here is the launch clock, every store that sells it, file sizes and the platform differences that matter."
+lastUpdated: "2026-12-09"
 date: "2026-11-30"
 img: "/images/hela-of-mice-and-magic/release-sunset.webp"
-related: ["hela-settings-performance", "hela-coop-guide", "hela-faq"]
+related: ["hela-ps5-guide", "hela-xbox-guide", "hela-switch-2-guide", "hela-price-editions"]
+faq: true
 humanized: true
-humanizedAt: "2026-11-30"
+humanizedAt: "2026-12-09"
 ---
 
+# Hela of Mice and Magic Release Time and Platforms
 
-# Hela: of Mice & Magic Release Time and Platform Differences
+Hela: of Mice & Magic released on **1 December 2026 at 10:00 UTC**. The game is now on PC, PlayStation 5, Xbox Series X|S and Nintendo Switch 2, with a second PC storefront on Epic Games. Nothing about the launch clock is a mystery any more, so this page keeps the timestamp for the record and collects the store details that still change: price, file size, sale dates and the features each platform lists.
 
-Hela: of Mice & Magic releases on 1 December 2026. The one hard timestamp we have comes from the PlayStation Store, which lists the launch at **10:00 UTC**. Steam's countdown on 29 November pointed at the same window, and the remaining platforms unlock through their own storefront clocks rather than a single global switch.
+If you are already past the title screen, the [settings guide ->](/guides/hela-settings-performance) covers performance and the [PS5 guide ->](/guides/hela-ps5-guide) covers the console-specific labels. This page is the availability picture.
 
-That distinction matters if you are planning a launch-night session. This page collects the confirmed times, the platform differences that affect your first hour, and the handful of details that are still unverified. For setup advice after you are in, see the [settings and performance guide →](/guides/hela-settings-performance). For the launch-day checklist, including the Switch 2 price and co-op setup, see the [release-day guide →](/guides/hela-of-mice-and-magic-release-2026-12-01).
-
-> [!note] One timestamp, several storefronts
-> 10:00 UTC is the only launch time published in a first-party listing. Treat the other platform times below as storefront behaviour, not as announcements.
-
-![Sunset over the Hela forest and lake](/images/hela-of-mice-and-magic/release-header-art.webp)
-
-> Official source: [Steam page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — store copy, system requirements and platform features, checked 30 November 2026.
-
-## Release time in your timezone
-
-The table converts the PS5 timestamp. All rows are 1 December 2026; none of these fall on 30 November.
-
-| Zone | Local unlock | Notes |
-|---|---|---|
-| Pacific (PST) | 02:00 | |
-| Mountain (MST) | 03:00 | |
-| Central (CST) | 04:00 | |
-| Eastern (EST) | 05:00 | |
-| GMT / UTC | 10:00 | The reference point |
-| Central Europe (CET) | 11:00 | |
-| Eastern Europe (EET) | 12:00 | |
-| Moscow (MSK) | 13:00 | |
-| India (IST) | 15:30 | |
-| UTC+7 | 17:00 | |
-| Beijing, Singapore, Manila | 18:00 | |
-| Tokyo, Seoul | 19:00 | |
-| Sydney (AEDT) | 21:00 | |
-| Auckland (NZDT) | 23:00 | |
-
-Steam has not published a separate unlock hour, but its store page countdown is the useful cross-check. At 22:33 UTC on 29 November it showed "approximately 1 day and 11 hours", which puts the PC unlock between 09:33 and 10:00 UTC on 1 December. In practice, plan for the top of the hour and give the client a few minutes to flip.
-
-## Why PS5 is the anchor
-
-Sony's storefront exposes a machine-readable release date: `2026-12-01T10:00:00Z`. That is a first-party listing, not a countdown widget, and it is the cleanest fact in the launch puzzle. The [PS5 concept page](https://store.playstation.com/en-us/concept/10012485) also confirms PS5 Pro Enhanced support and the console's power-saver mode.
-
-The [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) is equally clear about the date but not the hour. Valve unlocks games when the store backend flips them, usually on the hour, and the countdown above is consistent with 10:00 UTC. If you are on PC and the button still says "Coming soon" at 10:05, restart the client before assuming a delay.
-
-## Switch 2 and Xbox: what each store shows
-
-Nintendo's eShop page lists 1 December and a 6.8 GB download, but it does not publish a global hour. Xbox is different: its product data resolves to **2026-12-01T10:00:00Z**, the same timestamp as the PS5 store, so Xbox is not a local-midnight launch in every region. Treat Xbox as a 10:00 UTC release and Switch 2 as a local store clock until Nintendo publishes a global time. The console countdown is the final authority on both.
-
-| Platform | Storefront unlock | First-party performance notes |
-|---|---|---|
-| PS5 | 10:00 UTC, per PS Store | PS5 Pro Enhanced; power-saver mode supported |
-| PC (Steam) | Aligns with 10:00 UTC | 15 GB install; 1080p30 minimum, 1440p40 recommended solo |
-| Xbox Series X\|S | 10:00 UTC per product data, check console timer | 4K, HDR10, 60 fps and above on Series X; Play Anywhere |
-| Switch 2 | eShop local clock, usually midnight; check console timer | TV, tabletop and handheld; HDR; touch screen; 6.8 GB |
-
-If you own more than one platform, Xbox and PS5 share the same 10:00 UTC window, and Play Anywhere gives you the PC build with the same Xbox purchase. Switch 2 is the one to check on the console, because Nintendo has not published a global hour. On PlayStation and Steam you are buying separately.
+> [!note] The unlock time was 10:00 UTC
+> The PlayStation Store and the Xbox product data both pointed at 2026-12-01T10:00:00Z. Steam, Epic and the eShop went live in the same window, not at local midnight.
 
 > [!guide] hela-settings-performance
 
-## What each version includes
+![Sunset over the Hela forest and lake](/images/hela-of-mice-and-magic/release-sunset.webp)
 
-All four versions are the same game. The differences are in delivery, not content: no platform-exclusive levels, mice or story chapters have been announced. Cross-play is listed on the Xbox storefront. Cross-save itself has not been announced; Xbox cloud saves cover the Xbox and PC versions, not a save moving to PS5 or Switch 2. Sony, Nintendo and Steam cloud-save support has not been stated in the listings we checked.
+> Official source: [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the release date, price and platform features, checked 9 December 2026.
 
-| Edition | Price | What is inside |
-|---|---|---|
-| Standard digital | $29.99 on Switch 2; other storefronts had not posted a price at the time of writing | Base game |
-| Harmony Edition | $39.99 | Physical disc on PS5 and Xbox Series X, Game-Key Card on Switch 2, 48-page softcover art book, digital soundtrack, double-sided poster with map, stickers, slipcase |
+## The launch clock in each timezone
 
-The Harmony Edition soundtrack is credited to Frida, and the poster doubles as a map. If you want the art book, check that your region stocks the edition; the $39.99 figure comes from retail listings, while the standard $29.99 figure is the Switch 2 MSRP. Prices on PS5, Xbox and Steam were still unpinned when this page was last checked, so treat $29.99 there as the expected parity price rather than a confirmed one.
+The times below convert 10:00 UTC on 1 December 2026. They are useful if you are matching a patch note or a store receipt to your local clock.
 
-## Launch-day checklist
+| Zone | Local unlock on 1 December |
+|---|---|
+| Pacific (PST) | 02:00 |
+| Mountain (MST) | 03:00 |
+| Central (CST) | 04:00 |
+| Eastern (EST) | 05:00 |
+| UTC | 10:00 |
+| Central Europe (CET) | 11:00 |
+| Eastern Europe (EET) | 12:00 |
+| Moscow (MSK) | 13:00 |
+| India (IST) | 15:30 |
+| UTC+7 | 17:00 |
+| Beijing, Singapore, Manila | 18:00 |
+| Tokyo, Seoul | 19:00 |
+| Sydney (AEDT) | 21:00 |
+| Auckland (NZDT) | 23:00 |
 
-1. **Pre-install if you can.** The download is 15 GB on PC and 6.8 GB on Switch 2. Neither storefront had opened preload at the time of writing; check again a few hours before unlock.
-2. **Decide solo or split-screen before you start.** The opening teaches the Shade System, and the tutorial reads differently with a second mouse on screen. The [co-op guide →](/guides/hela-coop-guide) covers the setup order.
-3. **Do not chase collectibles in the first hour.** The opening area gates traversal behind Froggy upgrades. You will pass items you cannot reach yet.
-4. **Set subtitles and difficulty first.** Both are listed as basic accessibility options on the PS5 store, and the game has no combat, so difficulty affects puzzle assists rather than enemy health.
-5. **Expect the first ritual to be optional.** In the demo build, the six ritual shrines were side content that paid Glimmer. The full game may change that, but do not assume a ritual is the main path.
+There was no regional midnight unlock and no staggered rollout. Players who restarted Steam at 10:05 UTC found the install button live.
 
-## Still unconfirmed
+## Every store that sells the game
 
-- A single global unlock minute for Switch 2.
-- Preload windows on any platform.
-- Cross-save between PlayStation, Switch 2 and PC.
-- Whether the full game keeps the demo's split-screen-only restriction for local play (the store pages say two-player local, four-player online).
-- Regional pricing outside the Switch 2 MSRP and the Harmony Edition retail price.
+| Platform | Storefront | Price at launch | Notes |
+|---|---|---|---|
+| PC | Steam | $29.99, 15% off $25.49 | Steam Deck Verified |
+| PC | Epic Games Store | Regional pricing | Listed by the publisher, not linked on Steam |
+| PS5 | PlayStation Store | $29.99, 15% off $25.49 | PS Plus price, offer ends 15 December |
+| Xbox Series X\|S | Microsoft Store | $29.99, 15% off $25.49 | Also on Game Pass |
+| Switch 2 | Nintendo eShop | $29.99, 15% off $25.49 | Sale ends 15 December, 09:59 UTC |
 
-We will update this page after the unlock with the actual storefront behaviour rather than guessing at it. For the wider launch picture, the [FAQ →](/guides/hela-faq) covers language support, the physical edition and the name spelling. The [full walkthrough →](/guides/hela-full-walkthrough) picks up once you are past the title screen.
+The 15% launch discount runs to **15 December 2026 at 09:59 UTC** on PlayStation, Xbox and Nintendo. Steam's discount follows its own timer, and it was still active when this page was checked. Epic's price varies by region and currency, so check the local store rather than converting the US figure.
 
-The official site is [hela.jindermanpublishing.com](https://hela.jindermanpublishing.com/), which is the source for the game's premise and feature list; the store pages above are the source for dates, sizes and platform features.
+The Harmony Edition is the physical version. It has a disc on PS5 and Xbox Series X, a Game-Key Card on Switch 2, a 48-page art book, a poster map, stickers, a soundtrack download and a slipcase. It is a retail product, not a digital upgrade, and it is not included with Game Pass or PlayStation Plus.
+
+## File sizes and install space
+
+The Switch 2 download is **5.6 GB**, according to Nintendo's product page. That is smaller than the 6.8 GB figure that circulated before launch, so update your storage plan if you saved an old number.
+
+The PC install is **15 GB** at both minimum and recommended tiers. Leave headroom for saves, shader caches and patches; a drive with 20 GB free is a safer target than one with exactly 15 GB.
+
+The Xbox install size is not published on the store page. Xbox Series S owners should check the console's storage estimate before downloading, since the game is Optimized for Series X|S and the S build can differ.
+
+## What the PC version runs on
+
+Hela is a Windows game. There is no native macOS or Linux build on the Steam page, and SteamOS support comes through Proton. Valve tested the game on 27 November 2026 and marked it **Steam Deck Verified**, with the note that the default graphics configuration performs well and the interface text is legible on the Deck.
+
+The one Deck caveat on the compatibility report is controller switching: the game does not default to an external Bluetooth or USB controller, so you may need to change the active controller in the Quick Access menu. The built-in controls work without changes.
+
+The [PC requirements page ->](/guides/hela-pc-requirements) has the full minimum and recommended tables. The short version is 16 GB of RAM, a GTX 1060 6 GB or RX 580 8 GB at minimum, and an RTX 3070 or RX 6700 XT for the recommended 1440p target.
+
+## Platform features worth knowing
+
+**PS5.** PS5 Pro Enhanced and Power Saver are both listed. Local play supports two players, online supports four with PS Plus, and Remote Play works. The store also lists basic subtitles and an adjustable difficulty preset.
+
+**Xbox Series X|S.** The game is Optimized for Series X|S, supports Xbox Play Anywhere, and is included with Game Pass. The store lists 10 supported languages and marks the title as Handheld Optimized, which covers Windows handhelds rather than the Switch 2.
+
+**Switch 2.** Nintendo lists TV, tabletop and handheld modes, 1-2 players on one system, 1-4 online, HDR output, touch screen support and GameShare for local and online sessions. Online GameShare needs GameChat and a Nintendo Switch Online membership.
+
+**PC.** Steam and Epic are separate purchases. Cross-platform multiplayer is listed on Steam and Xbox, and Nintendo's page carries a cross-platform play tag. Cross-save between platforms is not advertised anywhere.
+
+## What is not supported
+
+There is no Switch 1, PS4 or Xbox One version. The store pages list current-generation hardware only, and a Game Pass subscription does not add Xbox One compatibility. The [Switch 1 and PS4 page ->](/guides/hela-switch-1-ps4) explains the hardware gap and the alternatives for older-console owners.
+
+## Launch week state
+
+Windup posted a launch week update acknowledging bugs reported since 1 December and said fixes were being tested. No dated patch notes had been published when this page was checked, so treat the launch build as the current one and report repeatable issues through the game's support page.
+
+Steam's public numbers put the launch peak at 2,722 concurrent players, with roughly 1,100 playing on 9 December. That is a small audience by open-world standards, which is normal for a 10 to 14 hour co-op adventure at this price.
 
 ## FAQ
 
-### What time does Hela unlock on PS5?
+### What time did Hela unlock?
 
-The PlayStation Store lists 10:00 UTC on 1 December 2026. That is 02:00 PST, 05:00 EST, 10:00 GMT, 11:00 CET, 18:00 in Beijing and 19:00 in Tokyo, all on the same date. Steam's countdown pointed at the same window.
+1 December 2026 at 10:00 UTC. That was 02:00 Pacific, 05:00 Eastern and 11:00 Central European time.
 
-### Is Hela a Switch 2 exclusive?
+### Is Hela on Epic Games Store?
 
-No. It launches the same day on PC, PlayStation 5, Xbox Series X|S and Nintendo Switch 2. The Switch 2 version is a separate build with handheld and TV modes, not a port that arrives later.
+Yes. The publisher lists Epic alongside Steam for PC. It is a separate purchase from the Steam version.
 
-### Does Hela unlock at midnight on Steam?
+### How big is the Switch 2 download?
 
-No. Steam showed a countdown pointing to roughly 10:00 UTC on 1 December, not local midnight. The store clock on your account is the final check.
+5.6 GB, per Nintendo's product page. The earlier 6.8 GB figure was wrong.
 
-## Sources & further reading
+### Is Hela on PS4 or Switch 1?
 
-- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) — release date, co-op wording and PC requirements.
-- [Official Hela site](https://hela.jindermanpublishing.com/) — setting, mechanics and character premise.
-- [PlayStation Store listing](https://store.playstation.com/en-us/concept/10012485) — PS5 release timestamp and accessibility tags.
-- [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) — Xbox release timestamp, Game Pass and Play Anywhere labels.
+No. The released platforms are PS5, Xbox Series X|S, Switch 2 and PC. There is no last-generation version.
+
+### Is the 15% discount still running?
+
+On PlayStation, Xbox and Nintendo it ends 15 December 2026 at 09:59 UTC. Steam and Epic follow their own sale timers.
+
+## Sources and further reading
+
+- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for price, requirements and Steam Deck status.
+- [PlayStation Store listing](https://store.playstation.com/en-us/concept/10012485) for the PS5 price, PS Plus offer and features.
+- [Nintendo product page](https://www.nintendo.com/us/store/products/hela-of-mice-and-magic-switch-2/) for file size, modes and GameShare.
+- [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for Play Anywhere and Game Pass.
+- [Official Hela site](https://www.helagame.com/) for the platform list and game overview.
 
 > [!next] Keep reading
-> - [Settings and performance →](/guides/hela-settings-performance)
-> - [Co-op guide →](/guides/hela-coop-guide)
-> - [FAQ →](/guides/hela-faq)
-
+> - [PS5 guide ->](/guides/hela-ps5-guide): Pro Enhanced, Power Saver and local co-op.
+> - [Switch 2 guide ->](/guides/hela-switch-2-guide): 5.6 GB, GameShare and handheld play.
+> - [Price and editions ->](/guides/hela-price-editions): what the Harmony Edition includes.

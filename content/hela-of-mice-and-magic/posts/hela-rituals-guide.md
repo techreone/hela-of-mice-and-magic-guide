@@ -32,6 +32,8 @@ The counter does not care which 23 you pick. This is why a player who ignores ri
 
 Rewards are separate. Early rituals pay 8 Glimmer, later ones pay more, and the door only checks the completed count. If you are short of Glimmer for a recipe, rituals are the most reliable repeatable source.
 
+The Ritual Keeper's Broken Rituals are a separate request chain, not part of the 23. They pay Glimmer and an Emblem, and the last request sends you back to empty bird nests. The [Help the Birds guide ->](/guides/hela-help-the-birds) walks through that chain.
+
 > [!guide] hela-puzzle-mechanics
 
 ## The 22 rituals with published solutions

@@ -59,7 +59,7 @@ Burrows are the closest thing to fast travel. There are 22, and entering one add
 
 Landmarks are 16 named locations. They do not reward an item, but they fill the map and make the last cleanup pass shorter.
 
-Bird egg nests are 10 climbing puzzles. Each nest sits high in a tree, and the egg is usually visible from the trunk. The magpie summon can drop you near the top, which turns a five-minute climb into a ten-second flight.
+Bird egg nests are 10 climbing puzzles. Each nest sits high in a tree, and the egg is usually visible from the trunk. The magpie summon can drop you near the top, which turns a five-minute climb into a ten-second flight. The [Help the Birds guide ->](/guides/hela-help-the-birds) covers the Keeper request, the feather markers and the Witch Mountain reward.
 
 ## Witch Runes and the 23-rune gate
 

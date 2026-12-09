@@ -1,119 +1,125 @@
 ---
-title: "Hela: of Mice & Magic PC Requirements"
+title: "Hela of Mice and Magic System Requirements"
 mainKeyword: "Hela of Mice and Magic system requirements"
-description: "Hela needs 16 GB RAM, a GTX 1060 6 GB or RX 580 8 GB and 15 GB storage at minimum. The recommended target is 1440p at 40 fps, not 60."
-lastUpdated: "2026-11-30"
+description: "Hela needs 16 GB RAM, a GTX 1060 6 GB or RX 580 8 GB and 15 GB storage. The recommended target is 1440p at 40 fps, and Steam Deck is Verified."
+lastUpdated: "2026-12-09"
 date: "2026-11-30"
 img: "/images/hela-of-mice-and-magic/pc-cart.webp"
 related: ["hela-settings-performance", "hela-release-time-platforms", "hela-price-editions", "hela-faq"]
+faq: true
 humanized: true
-humanizedAt: "2026-11-30"
+humanizedAt: "2026-12-09"
 ---
 
-# Hela of Mice and Magic System Requirements: Minimum and Recommended
+# Hela of Mice and Magic System Requirements
 
-Hela's Steam page asks for **16 GB of RAM**, a **GTX 1060 6 GB or RX 580 8 GB** at minimum, and **15 GB of storage**. The recommended build steps up to an **RTX 3070 or RX 6700XT**. The part most people miss is the performance note: the minimum target is **1080p at 30 fps on Low in split-screen**, and the recommended target is **1440p at 40 fps in single-player** or **30 fps in split-screen**. This is not a game that promises 60 fps on the recommended hardware. For the settings that matter after installation, see the [settings and performance guide](/guides/hela-settings-performance).
+Hela asks for **16 GB of RAM**, a **GTX 1060 6 GB or RX 580 8 GB** at minimum, and **15 GB of storage**. The recommended build steps up to an **RTX 3070 or RX 6700XT**. The published targets are **1080p at 30 fps on Low in split-screen** and **1440p at 40 fps on High in single-player**, with split-screen dropping to 30 fps at the same resolution.
 
-> Official source: [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the system requirements and performance targets, checked 30 November 2026.
+Those targets matter more than the parts list. A machine that meets the recommended hardware is still only promised 40 fps solo, so do not buy a GPU expecting a locked 60. The [settings and performance guide ->](/guides/hela-settings-performance) explains what to change after installation.
 
-> [!note] Read the targets, not just the parts list
-> A build that meets the recommended parts list can still run at 40 fps in single-player and 30 fps in split-screen. That is the developer's stated target, not a worst-case estimate.
+> [!guide] hela-settings-performance
 
-## Minimum and recommended table
+> [!note] No 60 fps promise
+> The developer's published target stops at 40 fps in single-player. A faster card may push higher, but 40 is the number the store page commits to.
+
+![A wooden cart on a forest path in Hela](/images/hela-of-mice-and-magic/pc-cart.webp)
+
+> Official source: [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the minimum, recommended and performance targets, checked 9 December 2026.
+
+## Minimum and recommended
 
 | Component | Minimum | Recommended |
 |---|---|---|
 | OS | Windows 10 64-bit | Windows 11 64-bit |
 | CPU | Intel Core i5-8600K or AMD Ryzen 5 2600 | Intel Core i7-12700K or AMD Ryzen 7 7800X3D |
 | RAM | 16 GB | 16 GB |
-| GPU | NVIDIA GTX 1060 6 GB or AMD RX 580 8 GB | NVIDIA RTX 3070 or AMD RX 6700XT |
+| GPU | NVIDIA GTX 1060 6 GB or AMD RX 580 8 GB | NVIDIA RTX 3070 or AMD RX 6700 XT |
 | Storage | 15 GB | 15 GB |
-| Target | Split-screen, Low, 1080p, 30 fps | Single-player High 1440p 40 fps; split-screen High 1440p 30 fps |
+| Target | Split-screen, Low, 1080p, 30 fps | Solo High 1440p 40 fps; split-screen High 1440p 30 fps |
 
-If you are still deciding which storefront to use, the [release time and platform guide](/guides/hela-release-time-platforms) compares the four versions; the short version is that the Steam build is the one these numbers apply to.
+The 16 GB RAM figure is the same at both tiers. An 8 GB machine is below the supported floor, and a strong GPU does not make up for it. The 15 GB storage figure is also unchanged between tiers, though you should leave more free space for saves, shader caches and patches.
 
-The RAM figure is the same for both tiers. That is unusual for a modern PC game, and it means 8 GB machines are below the supported floor. If you have 8 GB and a strong GPU, the GPU will not save you; the game lists 16 GB as a requirement, not a suggestion.
+## What the targets mean in practice
 
-The storage figure is also the same for both tiers. 15 GB is modest, but leave headroom for save files, shader caches and future patches. A drive with less than 20 GB free is a risk.
+The minimum tier already assumes split-screen. Two viewports are the expensive case, so a solo player on minimum hardware has some headroom.
 
-## What the performance targets mean
+The recommended tier is a 1440p target. On a 1080p monitor, the same build can run faster, but the developer has not published a 1080p recommended number. On a 60 Hz display, a 40 fps cap looks uneven because 40 does not divide into 60. If the game offers 30 or 60, try those instead. On a 120 Hz display, 40 divides cleanly.
 
-The minimum target is split-screen at 1080p and 30 fps on Low. That is a console-style target, not a high-refresh PC target. If you are playing solo, the minimum build may do better than 30 fps, but the developer does not promise it.
-
-The recommended target is more specific:
-
-- **Single-player, High, 1440p, 40 fps.**
-- **Split-screen, High, 1440p, 30 fps.**
-
-The drop from 40 to 30 fps in split-screen makes sense: the game renders two cameras, so the GPU has roughly twice the work. If you plan to play local co-op, budget for the split-screen number, not the single-player number.
-
-There is no listed 60 fps target. That does not mean the game cannot reach 60 on a faster GPU; it means the developer's published target stops at 40. If you see a "60 fps build" claim before launch, treat it as unverified.
-
-## CPU, GPU and RAM in practice
-
-The CPU minimum is an i5-8600K or Ryzen 5 2600. Those are older six-core parts, and they are likely there to handle the physics interactions and the second camera in split-screen. The recommended jump to an i7-12700K or Ryzen 7 7800X3D is large, which suggests the game can use more CPU threads in busy scenes.
-
-The GPU minimum is a GTX 1060 6 GB or RX 580 8 GB. Both are 1080p cards from the previous console generation. The 6 GB and 8 GB VRAM figures matter; a 3 GB GTX 1060 is not the same card as the 6 GB version, even though the name looks similar.
-
-The recommended GPUs are RTX 3070 and RX 6700XT. Those are 1440p cards, which matches the 1440p target. If you have a 1080p monitor, you may be able to run the recommended settings at a higher frame rate, but the developer has not published a 1080p recommended target.
-
-## Laptops and small-form-factor PCs
-
-Laptop versions of these GPUs are not directly comparable to the desktop cards. A laptop RTX 3070 can be slower than a desktop RTX 3060 Ti depending on power limits and cooling. If you are on a laptop, check the wattage and the actual GPU model, not just the name.
-
-The 16 GB RAM requirement is usually fine on a gaming laptop, but some thin-and-light models solder 8 GB and cannot be upgraded. Check before you buy.
-
-Small-form-factor PCs have the same issue with GPU length and power supply. The recommended cards are physically large, and a 450 W PSU may not be enough for an RTX 3070. The minimum cards are easier to fit.
-
-> [!guide] hela-settings-performance
+Split-screen is the setting to test before you settle. The second camera does not show up in a solo benchmark, and the drop from 40 to 30 fps at the same resolution is the developer's own estimate. The [local co-op guide ->](/guides/hela-local-co-op) covers the setup side.
 
 ## Steam Deck and handheld PCs
 
-Valve's store page does not show a Steam Deck Verified badge for Hela. That means the retail build has not been marked Verified; it does not tell you whether the demo ran or how it performed. Treat any "runs on Deck" claim as a report to test, not a compatibility rating.
+Valve tested Hela on 27 November 2026 and marked it **Steam Deck Verified**. The compatibility report says the default graphics configuration performs well, the interface text is legible, and the game shows Deck controller icons.
 
-If you try it on a Steam Deck, start at 720p or 800p and the Low preset. The 16 GB RAM is shared with the GPU, so the effective VRAM is lower than a desktop card. Split-screen is the hardest case; expect to drop resolution or frame rate.
+The one caveat is controller switching. Hela does not default to an external Bluetooth or USB controller on Deck, so you may need to change the active controller in the Quick Access menu. The built-in controls work without changes.
 
-The same advice applies to Windows handhelds. They are closer to a low-power laptop than a desktop, and the 15 GB install plus shader cache can fill a small SSD quickly.
+SteamOS compatibility is listed as Compatible. There is no native Linux build; the game runs through Proton.
 
-![A mouse pulling a cart through a forest in Hela](/images/hela-of-mice-and-magic/pc-cart.webp)
+Windows handhelds are a different case. The Xbox store page marks the game Handheld Optimized, but that label covers the Windows build, not the Steam Deck. Check the specific device's performance rather than assuming the Deck result carries over.
 
-## Upgrade priorities
+## Laptops and small-form-factor PCs
 
-If you are below the minimum, the first upgrade is RAM to 16 GB. It is the cheapest requirement to fix and the one that affects stability.
+Laptop versions of the listed GPUs are not directly comparable to the desktop cards. A laptop RTX 3070 can be slower than a desktop RTX 3060 Ti depending on power limits and cooling, so check the wattage and the exact GPU model.
 
-The second is the GPU. A GTX 1060 6 GB is the floor; an RTX 3060 or RX 6600 XT is a reasonable step up if you want 1080p High. For 1440p, the recommended RTX 3070 or RX 6700XT is the target.
+Many thin-and-light laptops solder 8 GB of RAM and cannot be upgraded. Since 16 GB is the floor, those machines are out unless the vendor offers a 16 GB configuration.
 
-The CPU is the least urgent upgrade unless you are on an older four-core part. The i5-8600K is the minimum, and it is still usable for 30–40 fps targets. If you are on a Ryzen 5 2600, you are also at the minimum; a Ryzen 5 5600 is a cost-effective upgrade if your motherboard supports it.
+Small-form-factor builds have the same issue with GPU length and power supply. The recommended cards are physically large, and a 450 W PSU may not be enough for an RTX 3070. The minimum cards are easier to fit.
 
-## Should you buy the PC version?
+## Can an older PC run it?
 
-Buy it if you want the highest resolution and the option to use a controller or keyboard, and if your machine meets the recommended spec. The PC version also has Steam Cloud and achievements, and it is the version most likely to receive community fixes or mods.
+A GTX 1060 6 GB is a 2016 card, and the CPU floor is a six-core part from the same era. That is an older gaming PC, but not a very old one. The 3 GB GTX 1060 is a different card and does not meet the 6 GB requirement.
 
-Do not buy it if you only have 8 GB of RAM or a 3 GB GTX 1060. The game lists 16 GB and 6 GB VRAM as requirements, and there is no lower spec tier listed.
+If you are below the floor, the console versions are the cheaper route. The Switch 2 build is 5.6 GB and runs on the handheld, and the PS5 and Xbox versions avoid the hardware question entirely. The [release time and platforms page ->](/guides/hela-release-time-platforms) compares the four storefronts.
 
-If you are choosing between PC and console, the [release time guide](/guides/hela-release-time-platforms) has the platform differences, and the [price guide](/guides/hela-price-editions) has the edition comparison. The PC version is not the cheapest option; Game Pass on PC is, if you already subscribe.
+## Storage and download size
+
+The PC install is 15 GB. The download can be larger than the installed size, and a day-one patch adds to both. A drive with 20 GB free is a safer target than one with exactly 15 GB.
+
+The Switch 2 download is 5.6 GB, which is smaller than the PC build. The Xbox install size is not published on the store page.
+
+## Mac, Linux and Epic
+
+There is no macOS build. There is no native Linux build. SteamOS support comes through Proton, and Valve's Verified rating is the current evidence for it.
+
+The game is also sold on the Epic Games Store. The system requirements are the same because it is the same Windows build. A Steam purchase and an Epic purchase are separate, and saves do not move between them.
+
+## What to upgrade first
+
+If you are building around this game, the GPU matters more than the CPU at 1440p. A card at the RX 6700 XT level covers the recommended target. The CPU floor is low enough that most six-core gaming CPUs from the last few years clear it.
+
+RAM is the one place not to compromise. 16 GB is the requirement at both tiers, and 8 GB machines are unsupported. If you are on a laptop with soldered 8 GB, plan on a different platform.
+
+The [settings and performance guide ->](/guides/hela-settings-performance) covers the in-game options and the comfort settings once the game is installed.
 
 ## FAQ
 
-### Can I run Hela with a GTX 1060?
+### Is 16 GB of RAM really required?
 
-Yes, if it is the 6 GB version and you have 16 GB of RAM. That is the minimum spec, targeting 1080p at 30 fps on Low in split-screen.
+Yes. Both the minimum and recommended tiers list 16 GB. 8 GB is below the supported floor.
 
-### How much RAM does Hela need?
+### Can Hela run at 60 fps?
 
-16 GB, for both minimum and recommended. 8 GB is below the supported floor.
+The developer targets 40 fps in single-player at 1440p on the recommended build. Faster hardware may exceed that, but 60 is not a published target.
 
-### Does Hela run at 60 fps on recommended hardware?
+### Is Hela Steam Deck Verified?
 
-The developer's recommended target is 40 fps in single-player at 1440p High, and 30 fps in split-screen. There is no published 60 fps target.
+Yes. Valve tested it on 27 November 2026 and marked it Verified, with a note about manually switching external controllers.
+
+### Does Hela run on Mac?
+
+No. The Steam page lists Windows only. There is no macOS build.
+
+### Does the Epic version have different requirements?
+
+No. It is the same Windows build, so the hardware floor is identical.
 
 ## Sources and further reading
 
-- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the minimum and recommended specs, storage and performance targets.
-- [Hela official site](https://hela.jindermanpublishing.com/) for the game's feature set and world setting.
-- [Steam Hardware Survey](https://store.steampowered.com/hwsurvey/) for comparing your GPU with the current player base.
+- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the system requirements and Steam Deck status.
+- [SteamDB app record](https://steamdb.info/app/3161310/) for the Deck compatibility report and test date.
+- [Official Hela site](https://www.helagame.com/) for the game overview.
 
 > [!next] Keep reading
-> - [Settings and performance advice](/guides/hela-settings-performance)
-> - [Release time by platform](/guides/hela-release-time-platforms)
-> - [Price and editions](/guides/hela-price-editions)
+> - [Settings and performance ->](/guides/hela-settings-performance): what to change after installation.
+> - [Release time and platforms ->](/guides/hela-release-time-platforms): storefronts, prices and file sizes.
+> - [Co-op guide ->](/guides/hela-coop-guide): split-screen costs and setup.

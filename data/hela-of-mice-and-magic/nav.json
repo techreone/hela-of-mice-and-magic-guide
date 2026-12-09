@@ -14,7 +14,9 @@
     "label": "Walkthrough",
     "slugs": [
       "hela-full-walkthrough",
-      "hela-stuck-points"
+      "hela-stuck-points",
+      "hela-dark-voice-quest",
+      "hela-almost-lovers-quest"
     ]
   },
   {
@@ -22,6 +24,7 @@
     "slugs": [
       "hela-puzzle-mechanics",
       "hela-rituals-guide",
+      "hela-help-the-birds",
       "hela-brewing-recipes"
     ]
   },

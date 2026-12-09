@@ -1,120 +1,123 @@
 ---
-title: "Hela: of Mice & Magic Xbox Guide"
+title: "Hela of Mice and Magic Xbox Guide"
 mainKeyword: "Hela of Mice and Magic Xbox"
-description: "Hela launches on Xbox Series X|S at 10:00 UTC on 1 December 2026, day one on Game Pass, with Play Anywhere, cloud saves and cross-platform co-op listed."
-lastUpdated: "2026-11-30"
+description: "Hela on Xbox Series X|S: Game Pass at launch, Xbox Play Anywhere, cloud saves, 10 languages, local and online co-op, and the 15% launch price."
+lastUpdated: "2026-12-09"
 date: "2026-11-30"
 img: "/images/hela-of-mice-and-magic/xbox-banner.webp"
 related: ["hela-game-pass", "hela-crossplay", "hela-release-time-platforms", "hela-price-editions"]
+faq: true
 humanized: true
-humanizedAt: "2026-11-30"
+humanizedAt: "2026-12-09"
 ---
 
-# Hela of Mice and Magic Xbox: Unlock Time, Game Pass and Play Anywhere
+# Hela of Mice and Magic Xbox: Game Pass and Play Anywhere
 
-Hela arrives on **Xbox Series X|S at 10:00 UTC on 1 December 2026**, and it is a **day-one Game Pass** title. The Xbox product data resolves to the same 10:00 UTC timestamp as the PlayStation Store, which corrects the common assumption that Xbox games always unlock at local midnight. The store page also lists **Play Anywhere**, **cloud saves**, **4K/HDR10/60fps+** and **cross-platform co-op**. It does not show a standard purchase price. For the wider launch table, see the [release time guide](/guides/hela-release-time-platforms).
+Hela is out on **Xbox Series X|S** and costs **$29.99**, with the same **15% launch discount to $25.49** as the other stores. It is also a **Game Pass** title, supports **Xbox Play Anywhere**, and lists **cross-platform co-op**, **10 languages** and **Handheld Optimized** support.
 
-> Official source: [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for the release timestamp, Game Pass entitlement and Xbox features, checked 30 November 2026.
+The Xbox One is not supported. A Game Pass subscription does not change that, and the store lists Series X|S only. The [release and platforms page ->](/guides/hela-release-time-platforms) compares the storefronts.
 
-> [!note] Xbox One is not supported
-> The listing is for Xbox Series X|S. A Game Pass subscription does not add Xbox One compatibility, and the older console is not listed as a supported platform.
+> [!guide] hela-game-pass
 
-## Unlock time on Xbox
+> [!note] Game Pass does not mean free forever
+> The game is in the catalogue now. It can leave later, and the Harmony Edition extras are never part of the subscription.
 
-The product data's original release date is **2026-12-01T10:00:00Z**, with the availability window ending at 09:59:59Z just before launch. That is the same clock as the PS5 store. In practice:
+![Hela key art in an Xbox banner layout](/images/hela-of-mice-and-magic/xbox-banner.webp)
 
-| Region | Local time on 1 December 2026 |
-|---|---|
-| US Pacific | 02:00 |
-| US Eastern | 05:00 |
-| UK | 10:00 |
-| Central Europe | 11:00 |
-| Japan | 19:00 |
-| Australia (AEDT) | 21:00 |
+> Official source: [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for the price, Game Pass, Play Anywhere and language list, checked 9 December 2026.
 
-If the console shows a different countdown, trust the console. Store clocks can lag behind the product data, and a last-minute change is possible. The important correction is that Xbox is not a local-midnight launch in every region; the product data points to a global UTC time.
+## Price and editions on Xbox
 
-## Game Pass on day one
+| Item | Price | Note |
+|---|---|---|
+| Standard digital | $29.99 | Base price |
+| Launch discount | $25.49 (15% off) | Ends around 15 December |
+| Game Pass | Included | Ultimate, with cloud |
+| Harmony Edition | $39.99 | Physical disc and extras |
 
-Hela joins Game Pass on release day. The publisher's announcement names **Game Pass Ultimate** and **PC Game Pass**. It does not name Premium or Standard, so those tiers are unconfirmed. If you are on Ultimate, the game should appear in the Game Pass tab on 1 December; if you are on a lower tier, check the store badge before you assume access.
+The Xbox store still shows a purchase price even though the game is on Game Pass. That is normal: the subscription covers access while the title stays in the catalogue, and the purchase option remains for people who want to own it. The [price and editions page ->](/guides/hela-price-editions) compares the Harmony Edition.
 
-Game Pass gives you the game, not the Harmony Edition extras. The artbook, poster, stickers and soundtrack are retail items. The subscription also does not make the game free forever; it stays available while it remains in the catalogue.
+The Harmony Edition includes a disc, a 48-page art book, a poster map, stickers, a soundtrack download and a slipcase. Xbox Series S owners cannot use the disc, but the extras are still included.
 
-The [Game Pass guide](/guides/hela-game-pass) covers installation, tier differences and what happens when a title leaves. The short version for Xbox players: if you already pay for Ultimate, do not buy a second copy on launch day without checking the install button.
+## Game Pass and cloud
 
-## Play Anywhere and cloud saves
+Hela joined Game Pass on release day. The store page carries the Game Pass badge and a cloud note: cloud play is included with Ultimate, while Essential and Premium require a game purchase to stream.
 
-Play Anywhere means the Xbox console version and the Windows PC version are treated as one purchase when you buy the digital game. You can install on both, and your save can move between them through cloud saves. This is not the same as cross-save with PS5 or Switch 2. It is an Xbox-and-PC feature.
+Game Pass Ultimate covers the console, the Windows PC build and cloud. PC Game Pass covers the Windows build on its own. The [Game Pass guide ->](/guides/hela-game-pass) breaks down the tiers and installation steps.
 
-The practical benefit is a laptop session away from the TV. Start on the console, finish on the PC, and pick up the same save. You need the Xbox app on Windows and the same Microsoft account. The PC version still has to meet the system requirements, which are higher than the Switch 2's 6.8 GB install: 16 GB of RAM, a GTX 1060 6 GB or RX 580 8 GB at minimum, and 15 GB of storage.
+Online multiplayer on console needs an eligible Game Pass plan. That is separate from the single-player campaign, which needs no subscription.
 
-If you own the game on Steam, Play Anywhere does not apply. Steam and the Xbox app are separate storefronts, so do not assume your save carries over.
+## Xbox Play Anywhere
 
-![Hela key art with the Xbox banner layout](/images/hela-of-mice-and-magic/xbox-banner.webp)
+Play Anywhere treats the Xbox console version and the Windows PC version as one digital purchase. Install on both, and cloud saves move the progress between them with the same Microsoft account.
 
-## Cross-platform co-op: what is confirmed
+This is an Xbox-and-PC feature. It does not extend to PS5, Switch 2 or Steam. A Steam purchase is a separate library, and its save does not appear in the Xbox app version.
 
-The Xbox store page explicitly lists **cross-platform co-op**. That is the strongest official statement of any platform page. It does not list which platforms can join which, and it does not say whether the feature covers all four platforms or only a subset.
+The PC build has the same requirements as the Steam version: 16 GB of RAM, a GTX 1060 6 GB or RX 580 8 GB at minimum, and 15 GB of storage. The Xbox app version is not the build Valve tested for Steam Deck, so the Verified rating does not apply to it.
 
-That leaves three practical cases:
+## Cross-platform co-op
 
-1. **Xbox to PC**: the safest cross-platform pair, because both are Microsoft storefronts and Play Anywhere ties them together.
-2. **Xbox to PS5**: possible in theory, but not confirmed by either store page. Do not buy a second copy for this pair until someone tests it.
-3. **Xbox to Switch 2**: not confirmed. Nintendo's page does not mention cross-platform co-op.
+The Xbox store page lists cross-platform co-op. That is the clearest official statement of any storefront, and Nintendo's page also carries a cross-platform play tag. Steam lists cross-platform multiplayer too.
 
-The [crossplay guide](/guides/hela-crossplay) keeps a matrix of confirmed and unconfirmed pairs. The honest summary is that Xbox lists the feature, but the exact matchmaking rules are unpublished.
+What the stores do not publish is the pair matrix. Xbox to PC is the safest pair because both use the Microsoft ecosystem and Play Anywhere ties the libraries together. Xbox to PS5 and Xbox to Switch 2 are plausible but not documented by either side.
 
-> [!guide] hela-crossplay
+If you are buying a second copy to play with a friend on another platform, test the connection first. The [crossplay guide ->](/guides/hela-crossplay) tracks the confirmed pairs.
 
-## Performance claims on the store page
+## Languages and regional details
 
-The Xbox listing says **4K/HDR10/60fps+**. That is a capability statement, not a guarantee for every mode. It does not say whether 4K and 60 fps happen at the same time, or whether the 60 fps target applies to split-screen. Microsoft's store labels are often a summary of the best-case output.
+The Xbox store lists 10 supported languages. Nintendo's page lists the same set for the Switch 2 version: French, German, Italian, Spanish, Korean, Russian, Simplified Chinese, Brazilian Portuguese, Traditional Chinese and American English.
 
-Treat the label as three separate facts:
+The game is rated ESRB Everyone with a Comic Mischief descriptor. That matches the family-friendly tone and the no-combat design.
 
-- The game can output 4K on a compatible display.
-- HDR10 is supported.
-- The frame rate can reach 60 fps or higher.
+Handheld Optimized is an Xbox label for Windows handhelds such as the ROG Ally. It does not mean the game runs on the Switch 2, which is a separate build.
 
-It does not tell you the resolution in split-screen, the frame rate in the busiest lake scenes, or whether there is a performance/quality toggle. Those details will come from independent testing after launch.
+## Local and online play
 
-## Price and editions
+The Xbox version supports two players locally on one console and up to four online. Local play needs a second controller and no second copy. Online play needs one copy per player and an eligible Game Pass plan for console multiplayer.
 
-The Xbox store page did not show a standard purchase price on 30 November 2026. The price fields in the product data resolved to zero because the entitlement is tied to Game Pass, not a paid SKU. That is why you should not read the zero as "free" or as a $0 launch price.
+Solo play uses the Shade System, which creates copies of your mouse to hold plates, ropes and targets. Every puzzle has a solo solution.
 
-The Harmony Edition is the physical Xbox version. It includes a disc, a 48-page artbook, a poster map, stickers, a soundtrack download and a slipcase for $39.99. If you have an Xbox Series S, the disc is not usable, but the extras still are.
+## Is the Xbox version worth it?
 
-The standard digital edition should appear as a purchasable product when the store updates. Check the checkout total on your own account rather than a third-party tracker.
+Xbox is the lowest-friction platform if you already subscribe to Ultimate. The game is included, Play Anywhere covers a PC, and cloud saves make switching devices easy.
 
-## Should you play on Xbox?
-
-Xbox is the lowest-friction platform if you already subscribe to Ultimate. The game is included at launch, Play Anywhere covers a PC, and cloud saves make switching devices easy. That combination is hard to beat on value.
-
-It is not the best choice if your friends are on PS5 or Switch 2 and you need confirmed crossplay. The store lists cross-platform co-op, but the supported pairs are not published. It is also not the best choice if you want a portable version; that is the Switch 2.
+It is not the best choice if your friends are on PS5 and you need confirmed crossplay, or if you want a portable version. The Switch 2 build is the handheld option, and the PS5 build carries the Pro Enhanced label.
 
 If you are choosing between Xbox and PC and do not care about the console, PC Game Pass is the cheaper subscription. The Xbox version adds the living-room setup and Play Anywhere convenience, not exclusive content.
 
+## What about Xbox One?
+
+There is no Xbox One version. The store lists Xbox Series X|S and PC, and the game is Optimized for Series X|S. A Game Pass subscription does not add compatibility with the older console.
+
 ## FAQ
 
-### What time does Hela unlock on Xbox?
+### Is Hela on Game Pass?
 
-The Xbox product data lists 1 December 2026 at 10:00 UTC. That is 02:00 Pacific and 05:00 Eastern, not local midnight.
+Yes. It joined Game Pass on 1 December 2026 and is covered by Ultimate, with cloud play included. PC Game Pass covers the Windows version.
 
-### Is Hela on Game Pass at launch?
+### How much is Hela on Xbox?
 
-Yes. It is a day-one Game Pass title. The publisher names Ultimate and PC Game Pass; Premium and Standard are not named.
+$29.99, or $25.49 during the 15% launch sale. Game Pass subscribers do not need to buy it while it stays in the catalogue.
 
-### Does Hela support cross-platform co-op on Xbox?
+### Does Hela support Xbox Play Anywhere?
 
-The Xbox store page lists cross-platform co-op, but it does not publish the supported platform pairs. Treat Xbox-to-PC as the safest pair and wait for testing before buying a second copy for PS5 or Switch 2.
+Yes. The digital Xbox purchase includes the Windows PC version, with cloud saves between them.
+
+### Can I play Hela on Xbox One?
+
+No. The game is Xbox Series X|S only.
+
+### Does Hela have cross-platform co-op on Xbox?
+
+The store lists cross-platform co-op, but the supported platform pairs are not published. Xbox to PC is the safest pair.
 
 ## Sources and further reading
 
-- [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for the release data, Game Pass, Play Anywhere, cloud saves and cross-platform co-op.
-- [Jinderman Publishing Game Pass announcement](https://www.jindermanpublishing.com/blog/hela-of-mice-and-magic-is-coming-to-xbox-game-pass) for the named tiers and day-one date.
-- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the PC requirements and the separate Steam purchase.
+- [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for price, Game Pass, Play Anywhere, languages and crossplay.
+- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the shared feature set and PC requirements.
+- [Official Hela site](https://www.helagame.com/) for the game overview.
 
 > [!next] Keep reading
-> - [Game Pass tiers and installation](/guides/hela-game-pass)
-> - [Crossplay explained](/guides/hela-crossplay)
-> - [Release time by platform](/guides/hela-release-time-platforms)
+> - [Game Pass guide ->](/guides/hela-game-pass): tiers, install steps and catalogue risk.
+> - [Crossplay guide ->](/guides/hela-crossplay): which platform pairs are confirmed.
+> - [Price and editions ->](/guides/hela-price-editions): the Harmony Edition contents.

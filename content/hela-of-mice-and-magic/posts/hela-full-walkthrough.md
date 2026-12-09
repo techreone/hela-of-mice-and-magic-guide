@@ -93,7 +93,7 @@ Jesper lives in Ersgarn. Find the blank cassette near the green box outside his 
 
 The sea cave machine has four switches. Set triangle to 1, rectangle to 3, pentagon to 2 and hexagon to 2, then pull the lever. Collect the Sea Cave Rumble.
 
-Brew Tailwind with 5 Devil's Tooth and 50 Glimmer. Return to Jesper's garden shed, blow the dark clouds off all four instruments, then use the mixer to draw him inside. Tailwind also spins fans and clears the final Air mechanism, so it stays useful after the quest.
+Brew Tailwind with 5 Devil's Tooth and 50 Glimmer. Return to Jesper's garden shed, blow the dark clouds off all four instruments, then use the mixer to draw him inside. Tailwind also spins fans and clears the final Air mechanism, so it stays useful after the quest. The [Dark Voice quest guide ->](/guides/hela-dark-voice-quest) has the cassette route, shape counts and full brew order.
 
 ### Almost Lovers: Gohar
 
@@ -101,7 +101,7 @@ Gohar's garden is in Smastuge. The Bold Token sits on top of the two pillars; th
 
 Collect four Longing pickups and five Rose Petals. Rose petals fly away when you approach, so chase them instead of stopping. Brew Matchmaker with both tokens, the Longings, the petals and 50 Glimmer.
 
-Use Matchmaker to move the red boxes and enter Gohar's porch. The painting shows a tree; the broken half is in the cave by the water. The stump gives the date June 22 at 9:00. Return to the garden and set the sculptures to day 22, month 6 and time 9. If the puzzle does not complete, check that the sunlight reaches the central figure.
+Use Matchmaker to move the red boxes and enter Gohar's porch. The painting shows a tree; the broken half is in the cave by the water. The stump gives the date June 22 at 9:00. Return to the garden and set the sculptures to day 22, month 6 and time 9. If the puzzle does not complete, check that the sunlight reaches the central figure. The [Almost Lovers guide ->](/guides/hela-almost-lovers-quest) lists the four Longings, the 226 safe and the sculpture dials.
 
 ## Opening the Ritual Door
 

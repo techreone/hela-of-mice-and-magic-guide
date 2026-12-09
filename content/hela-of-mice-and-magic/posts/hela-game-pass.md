@@ -1,118 +1,134 @@
 ---
-title: "Is Hela: of Mice & Magic on Game Pass?"
+title: "Is Hela of Mice and Magic on Game Pass?"
 mainKeyword: "Hela of Mice and Magic Game Pass"
-description: "Yes, Hela is on Game Pass at launch for Xbox Series X|S and PC. The tiers named so far are Ultimate and PC Game Pass, not every tier."
-lastUpdated: "2026-11-30"
+description: "Yes. Hela is on Game Pass Ultimate for Xbox Series X|S, PC and cloud. Here are the tiers that include it, the install steps and what it does not cover."
+lastUpdated: "2026-12-09"
 date: "2026-11-30"
 img: "/images/hela-of-mice-and-magic/buying-gamepass.webp"
 related: ["hela-xbox-guide", "hela-price-editions", "hela-release-time-platforms", "hela-faq"]
+faq: true
 humanized: true
-humanizedAt: "2026-11-30"
+humanizedAt: "2026-12-09"
 ---
 
-# Hela of Mice and Magic Game Pass: Day-One Availability Explained
+# Hela of Mice and Magic Game Pass: Day-One Availability
 
-Yes. Hela: of Mice & Magic is a day-one Game Pass title on 1 December 2026 for Xbox Series X|S and PC. The publisher's announcement names **Game Pass Ultimate** and **PC Game Pass** specifically. It does not name Premium or Standard, so do not assume every tier includes it. If you are on PS5 or Switch 2, Game Pass is not an option at all. For the exact unlock clock, see the [release time guide](/guides/hela-release-time-platforms).
+Hela: of Mice & Magic is on Game Pass. It joined on 1 December 2026, the day it released, and the Xbox store page still carried the Game Pass badge on 9 December. The version covered by the subscription is the Xbox Series X|S build, the Windows PC build and cloud streaming through Ultimate.
 
-> Official source: [Jinderman Publishing announcement](https://www.jindermanpublishing.com/blog/hela-of-mice-and-magic-is-coming-to-xbox-game-pass), published 3 September 2026, checked 30 November 2026.
+The game costs $29.99 on its own, with a 15% launch discount to $25.49 until 15 December. If you already pay for Ultimate, there is no reason to buy it twice on the same account. If you are on a lower tier, check the store button before you assume access. The [release and platforms page ->](/guides/hela-release-time-platforms) has the full price and storefront table.
 
-> [!note] What "day one" means here
-> The game joins the catalogue on its release date. It is not a trial, a demo or a discount coupon. You still need an active subscription, and the game can leave the catalogue later.
+> [!note] Which tiers include it
+> The publisher named Game Pass Ultimate and PC Game Pass at announcement. The store page now adds the cloud detail: Ultimate includes cloud play, while Essential and Premium require a purchase to stream.
+
+> [!guide] hela-xbox-guide
+
+![A mouse with a lantern in a cozy room](/images/hela-of-mice-and-magic/buying-gamepass.webp)
+
+> Official source: [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for the Game Pass badge and cloud note, checked 9 December 2026.
 
 ## The short answer by platform
 
-| Platform | Game Pass? | Which subscription | Note |
+| Platform | Game Pass? | Tier | Note |
 |---|---|---|---|
-| Xbox Series X\|S | Yes, day one | Ultimate named | Install from the Game Pass tab |
-| PC | Yes, day one | PC Game Pass or Ultimate | Windows PC via the Xbox app |
-| PS5 | No | None | Buy separately when listed |
-| Switch 2 | No | None | Buy separately; $29.99 tracking price |
+| Xbox Series X\|S | Yes | Ultimate | Install from the Game Pass tab |
+| Windows PC | Yes | PC Game Pass or Ultimate | Install through the Xbox app |
+| Cloud | Yes | Ultimate | Stream to supported devices |
+| PS5 | No | None | Buy from the PlayStation Store |
+| Switch 2 | No | None | Buy from the Nintendo eShop |
 | Xbox One | No | None | Not a supported platform |
 
-The Xbox One row matters because the game is listed for Xbox Series X|S, not the older console. A Game Pass subscription does not add platform support that the game does not have.
+Game Pass is a Microsoft subscription. It does not cover PlayStation or Nintendo hardware, and it does not add Xbox One compatibility to a game built for Series X|S.
 
-## Which tier actually includes it
+## Ultimate, PC Game Pass and the lower tiers
 
-This is the part that causes most of the confusion. Microsoft's Game Pass branding covers several tiers, and publishers sometimes say "Game Pass" without listing all of them. The Hela announcement names Ultimate and PC Game Pass. That is the safe list.
+**Game Pass Ultimate** is the full package: console, PC and cloud. This is the tier the Xbox store page describes for cloud play, and the one most console owners already have.
 
-- **Game Pass Ultimate**: includes console, PC and cloud-supported titles. This is the tier to check first on an Xbox.
-- **PC Game Pass**: the PC-only subscription. It is the cheaper route if you do not need console play.
-- **Premium / Standard**: not named in the announcement. Treat them as unconfirmed until the store page shows the Game Pass badge for your region.
+**PC Game Pass** covers the Windows version. It is the cheaper route if you do not need the console or cloud streaming, and it uses the same Xbox app install. The [Xbox guide ->](/guides/hela-xbox-guide) covers Play Anywhere and the console feature list.
 
-If you are already on Ultimate, you do not need to buy the game to play it on Xbox or PC while it stays in the catalogue. If you are on a lower tier, open the Xbox app or the console store and search for Hela. The install button will tell you more than a general tier chart.
+**Essential and Premium** are not the same product for this game. The store note says a game purchase is required to stream with those tiers. That means the subscription alone does not unlock Hela there.
 
-![A mouse carrying a lantern past a Game Pass shelf in a cozy room](/images/hela-of-mice-and-magic/buying-gamepass.webp)
+If the store page shows a price instead of an Install button, your tier is the first thing to check. The second is the region, since catalogues differ by country.
 
-## How to install it on Xbox
+## Installing on Xbox
 
 1. Turn on the console and open the Store or the Game Pass app.
-2. Search for **Hela: of Mice & Magic**.
-3. Open the product page and check the button. It should say Install rather than Buy.
-4. Choose the internal drive if you have space. The Switch 2 build is 6.8 GB; the PC build needs 15 GB, and the Xbox install size is not listed on the product page I checked.
-5. Let the download finish before launching. The game supports Play Anywhere and cloud saves, so a second Xbox or a PC can pick up the same save.
+2. Search for Hela: of Mice & Magic.
+3. Open the product page. The button should read Install, not Buy.
+4. Start the download on the internal drive if you have room. The store does not publish the Xbox install size, so check the console's estimate before you commit.
+5. Launch from the dashboard once the download finishes.
 
-If the page shows a price instead of Install, your tier or region is the first thing to check. Do not buy it a second time until you have confirmed that your subscription is active and that the store page lists the Game Pass benefit.
+If the console shows the game but the button says Buy, your subscription may have lapsed or the title may have left the catalogue in your region. Check the subscription status before buying a second copy.
 
-## How to install it on PC
+## Installing on PC
 
-1. Install or open the Xbox app on Windows 10 or 11.
-2. Sign in with the Microsoft account tied to your PC Game Pass or Ultimate subscription.
+1. Open the Xbox app on Windows 10 or 11.
+2. Sign in with the Microsoft account tied to PC Game Pass or Ultimate.
 3. Search for Hela and open the product page.
-4. Check the system requirements before you download. The game asks for 16 GB of RAM, a GTX 1060 6 GB or RX 580 8 GB at minimum, and 15 GB of storage.
-5. Start the install and launch through the Xbox app, not a separate Steam copy.
+4. Check the requirements before downloading: 16 GB of RAM, a GTX 1060 6 GB or RX 580 8 GB at minimum, and 15 GB of storage. The [PC requirements page ->](/guides/hela-pc-requirements) has the full table.
+5. Install and launch through the Xbox app.
 
-The Steam version is a separate purchase. Game Pass on PC does not give you a Steam key, and Steam progress does not automatically appear in the Xbox app version. If you are choosing between the two, the [PC requirements page](/guides/hela-pc-requirements) covers the hardware side, while this page is only about subscription access.
+The Xbox app build is separate from Steam. A Game Pass subscription does not produce a Steam key, and a Steam save does not appear in the Xbox app version. If you want the Steam Deck version, buy on Steam; Valve has the game marked Verified, and the Xbox app build is not the one Valve tested.
 
-> [!guide] hela-price-editions
+## Play Anywhere and cloud saves
 
-## What happens when the game leaves Game Pass
+Xbox Play Anywhere applies to the Microsoft Store version. Buy the digital game once and you can install it on an Xbox console and a Windows PC, with cloud saves moving between them.
 
-Microsoft does not publish a fixed minimum stay for third-party titles. The publisher has not announced a leaving date for Hela, so there is no countdown to quote. When a game leaves the catalogue, the store page usually switches from Install to Buy, and your save stays in the cloud but the game will not launch until you buy it or it returns.
+That does not extend to PS5, Switch 2 or Steam. Cross-save between those platforms is not advertised. If you play on Xbox and want to continue on a laptop, use the Xbox app and the same Microsoft account.
 
-That is the main trade-off of playing through a subscription. You are renting access, not buying a licence. If you expect to revisit the game over several years, a purchase can be cheaper than keeping a subscription active for the same period. If you only want to finish the story once in December, a month of Ultimate or PC Game Pass is the lower-risk option.
+Game Pass Ultimate also covers cloud streaming. The Xbox page lists cloud play as part of Ultimate, which is useful on a handheld or a TV without a console. Streaming quality depends on your connection, and the touch controls are not the same as a controller.
 
-There is also the region question. Game Pass catalogues differ by country, and the announcement is in English. Check the Xbox store for your own region rather than assuming the US listing applies.
+## What Game Pass does not include
 
-## Game Pass versus buying the game
+The Harmony Edition extras are retail items: the disc or Game-Key Card, the 48-page art book, the poster map, stickers, the soundtrack download and the slipcase. A subscription gives you the game, not the physical package.
+
+The same goes for cosmetics or pre-order items that may appear later. Check the product page for your platform rather than assuming a subscription tier includes extras.
+
+## If the game leaves the catalogue
+
+Microsoft does not publish a fixed minimum stay for third-party titles, and the publisher has not announced a leaving date. When a title leaves, the store button usually switches from Install to Buy. Your cloud save stays, but the game will not launch until you buy it or it returns.
+
+If you expect to replay Hela over several years, a purchase at $25.49 is cheaper than keeping a subscription active for the same period. If you only want one playthrough in December, a month of Ultimate covers the 10 to 14 hour story with room to spare.
+
+## Game Pass or buy?
 
 | Your situation | Lower-cost route | Why |
 |---|---|---|
-| Already subscribe to Ultimate | Game Pass | No extra purchase while it stays in the catalogue |
-| Own a gaming PC, no console | PC Game Pass | Cheaper than Ultimate if you only play on PC |
-| Own a PS5 only | Buy on PS5 | Game Pass does not cover PlayStation |
-| Own a Switch 2 only | Buy on Switch 2 | Game Pass does not cover Nintendo |
-| Want to keep the game long-term | Buy | Access does not expire |
-| Only playing for a weekend | Game Pass | One month is enough for a short game |
-
-The comparison is not purely price. A purchase gives you the game after the subscription ends, and it may be the version you prefer for mods or Steam features. A subscription gives you the lowest entry cost if you are already paying for it. Neither is automatically better.
-
-## Does Game Pass include the Harmony Edition extras?
-
-No. Game Pass gives you the game, not the physical artbook, poster, stickers, soundtrack download or slipcase. Those are part of the $39.99 Harmony Edition, which is a retail product. If you want the extras, you are buying the edition, not subscribing to it.
-
-The same applies to any pre-order bonus that might appear later. Check the product page for your platform; do not assume a subscription tier includes cosmetic or physical extras.
+| Already on Ultimate | Game Pass | No extra purchase while it stays in the catalogue |
+| Gaming PC only | PC Game Pass | Cheaper than Ultimate if you do not need console or cloud |
+| PS5 or Switch 2 owner | Buy | Game Pass does not cover those platforms |
+| Wants the Steam Deck build | Buy on Steam | The Valve-verified build is the Steam version |
+| Wants to keep it long term | Buy | Access does not expire |
+| One weekend only | Game Pass | A single month is enough for the story |
 
 ## FAQ
 
 ### Is Hela on Game Pass at launch?
 
-Yes. It joins Game Pass on 1 December 2026, the same day it releases on Xbox Series X|S and PC.
+Yes. It joined Game Pass on 1 December 2026, the same day it released on Xbox Series X|S and PC.
 
-### Which Game Pass tier do I need for Hela?
+### Which Game Pass tier includes Hela?
 
-The publisher names Game Pass Ultimate and PC Game Pass. Premium and Standard are not named, so check the store badge for your tier before subscribing.
+Game Pass Ultimate covers console, PC and cloud. PC Game Pass covers the Windows version. Essential and Premium require a purchase to stream, according to the store note.
 
 ### Is Hela on Game Pass for PS5 or Switch 2?
 
-No. Game Pass is a Microsoft subscription and does not cover PlayStation or Nintendo platforms. You need to buy the game on those stores.
+No. Game Pass is a Microsoft subscription and does not cover PlayStation or Nintendo platforms.
+
+### Does Game Pass include the Harmony Edition extras?
+
+No. The art book, poster, stickers, soundtrack and slipcase are part of the retail Harmony Edition.
+
+### Can I play Hela on Steam Deck through Game Pass?
+
+Not through the Xbox app build that Valve tested. The Steam Deck Verified status applies to the Steam version, which is a separate purchase.
 
 ## Sources and further reading
 
-- [Jinderman Publishing Game Pass announcement](https://www.jindermanpublishing.com/blog/hela-of-mice-and-magic-is-coming-to-xbox-game-pass) for the day-one date and named tiers.
-- [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for Play Anywhere, cloud saves and cross-platform co-op.
-- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for PC requirements and the separate Steam purchase.
+- [Xbox product page](https://www.xbox.com/en-US/games/store/hela-of-mice-magic/9nmbdprkk1xf) for the Game Pass badge, cloud note, Play Anywhere and price.
+- [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the Steam purchase and Steam Deck status.
+- [Official Hela site](https://www.helagame.com/) for the platform list.
 
 > [!next] Keep reading
-> - [Xbox version guide](/guides/hela-xbox-guide)
-> - [Price and editions](/guides/hela-price-editions)
-> - [Release time by platform](/guides/hela-release-time-platforms)
+> - [Xbox guide ->](/guides/hela-xbox-guide): Play Anywhere, languages and crossplay.
+> - [Price and editions ->](/guides/hela-price-editions): the Harmony Edition contents.
+> - [PC requirements ->](/guides/hela-pc-requirements): the hardware floor for the Xbox app build.
