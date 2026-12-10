@@ -4,6 +4,8 @@
     "slugs": [
       "hela-release-time-platforms",
       "hela-of-mice-and-magic-release-2026-12-01",
+      "hela-of-mice-and-magic-gameplay",
+      "hela-of-mice-and-magic-map",
       "hela-how-long-to-beat",
       "hela-demo-guide",
       "hela-settings-performance",
@@ -57,6 +59,7 @@
     "label": "Buying",
     "slugs": [
       "hela-price-editions",
+      "hela-of-mice-and-magic-steam",
       "hela-game-pass"
     ]
   },

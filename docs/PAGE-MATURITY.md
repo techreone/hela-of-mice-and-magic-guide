@@ -10,10 +10,11 @@
 ---
 
 ## 进度概览
-- **成熟度进度**：26 / 27 Mature (96%)
-- **本轮（2026-12-09）**：存量 10 篇 raw → mature；新增 3 篇 mature（almost lovers / dark voice / help the birds）
+- **成熟度进度**：29 / 30 Mature (97%)
+- **本轮（2026-12-10）**：存量 raw 已耗尽，轨道 A 休眠（唯一 raw 为 12-01 存档页，按台账保留原样）；新增 3 篇 mature（gameplay / map / steam）
+- **上一轮（2026-12-09）**：存量 10 篇 raw → mature；新增 3 篇 mature（almost lovers / dark voice / help the birds）
 - **剩余 raw**：1 篇（发售日历史页 `hela-of-mice-and-magic-release-2026-12-01`，保留作 12-01 当日存档）
-- **数据基准**：Steam API / SteamDB、PlayStation Store、Xbox 产品页、Nintendo eShop、Neoseeker、Mice and Magic、TheGamer，2026-12-09。
+- **数据基准**：Steam API / SteamDB、PlayStation Store、Xbox 产品页、Nintendo eShop、Neoseeker、Mice and Magic、TheGamer，2026-12-10。
 
 ---
 
@@ -47,13 +48,25 @@
 | hela-almost-lovers-quest | mature | 2026-12-09 | 2026-12-09 | Neoseeker Part 5 / 站内流程 | 新增：4 个 Longing、保险箱 226、Bold Token 图腾、Matchmaker 完整 brew、6/22 9:00 雕塑与晨光判定 |
 | hela-dark-voice-quest | mature | 2026-12-09 | 2026-12-09 | Neoseeker Part 4 / 站内流程 | 新增：Ersgarn 磁带、海洞 1/3/2/2（菱形非矩形）、Devil's Tooth ×5、Tailwind brew、四乐器与 mixer |
 | hela-help-the-birds | mature | 2026-12-09 | 2026-12-09 | Mice and Magic / TheGamer / 站内流程 | 新增：Keeper 五项请求、羽毛标记、10 鸟巢、Toskahola 会合、Witch Mountain Emblem 与 Whoosh! |
+| hela-of-mice-and-magic-gameplay | mature | 2026-12-10 | 2026-12-10 | Steam / Xbox / 站内流程 | 新增：五步循环（探索→采集→酿造→开路→Harmony）、首小时五步、四类谜题、3 Harmony+23 仪式门槛、3 Shade 单机替代、2 本地/4 在线 |
+| hela-of-mice-and-magic-map | mature | 2026-12-10 | 2026-12-10 | Steam / Neoseeker / Mice and Magic | 新增：12 个具名地点表、22 洞穴传送点与女巫传送、按区域的最短路线、Keeper 巡回、5 个导航误区 |
+| hela-of-mice-and-magic-steam | mature | 2026-12-10 | 2026-12-10 | Steam API / SteamDB / Xbox | 新增：appid 3161310、$29.99/15% $25.49、15GB、12 语言、30 成就、Cloud/Remote Play Together/Family Sharing、Deck Verified、Demo 已下架 |
 
 ---
 
-## 本轮说明
+## 2026-12-09 轮说明
 
 - 新增 3 页全部直接入 `mature`，并已补入 `data/hela-of-mice-and-magic/nav.json` 的 Walkthrough / Puzzles 分组。
 - 存量 10 页保留原 slug、主关键词与 H1 主词，做事实替换与补链，避免影响已有排名。
 - 本轮重点纠错：Switch 2 下载 5.6GB（非 6.8GB）、演示已下架、Game Pass 层级与云串流边界、PS5 无跨平台标注、女巫官方未命名。
 - 所有新页补齐 3 条以上权威外链、GEO 官方出处引用、FAQ 与本地上标图（≤200KB）。
 - 剩余 1 篇 raw 为 12-01 发售日历史存档页，保留原样，不再作为增量改写目标。
+
+## 2026-12-10 轮说明
+
+- 轨道 A：`raw` 存量为 0（唯一 raw 为发售日存档页，按台账保留），本轮休眠。
+- 轨道 B：新增 3 页直接入 `mature`，意图分别为「玩法循环」「地图与传送」「Steam 购买与特性」，与既有 walkthrough / puzzle mechanics / price / pc requirements 做了分工，避免同词互食。
+- 新增 slug 已补入 nav：gameplay、map 进 Getting Started，steam 进 Buying。
+- 事实口径沿用上一轮核验：Switch 2 5.6GB、Demo 已下架、Steam Deck Verified（11-27）、$29.99/15% $25.49、30 成就、12 语言。
+- 顺手修正 FAQ 中残留的 6.8GB 旧口径为 5.6GB；12-01 存档页保留当日原文不动。
+- 三张主图取自 Steam 官方商店截图并转本地 webp（1280×720，均 ≤200KB）；每页 3 条以上外链、官方出处、FAQ 与 `[!next]` 回链齐全。

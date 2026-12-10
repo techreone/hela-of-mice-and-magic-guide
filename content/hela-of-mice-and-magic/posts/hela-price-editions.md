@@ -75,7 +75,7 @@ The poster is double-sided and includes a map, so it is meant to be used. If you
 
 On Xbox and PC, Game Pass changes the maths. The game is included with **PC Game Pass** and **Game Pass Ultimate**, and the Xbox page lists it as a cloud-playable title. If you already subscribe, you can play at no extra cost while it remains in the catalogue.
 
-You do not get the Harmony extras, and you do not own the game after it leaves. If you are choosing between $25.49 and a month of PC Game Pass, the subscription is cheaper for a single playthrough only if you do not already value the rest of the catalogue. The [Game Pass page ->](/guides/hela-game-pass) breaks down the tiers.
+You do not get the Harmony extras, and you do not own the game after it leaves. If you are choosing between $25.49 and a month of PC Game Pass, the subscription is cheaper for a single playthrough only if you do not already value the rest of the catalogue. The [Game Pass page ->](/guides/hela-game-pass) breaks down the tiers, and the [Steam page guide ->](/guides/hela-of-mice-and-magic-steam) covers the store-only features you give up.
 
 > [!guide] hela-game-pass
 

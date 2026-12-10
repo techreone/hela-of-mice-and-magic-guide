@@ -15,7 +15,7 @@ humanizedAt: "2026-12-08"
 
 The full story runs about 10 to 14 hours: the opening cave, Arctic Tonic, the glide unlock, three Harmony quests, 23 rituals and the final Instrument. The route below follows that order and marks the points where players normally get stuck. If you only need the clock, the [how long to beat page ->](/guides/hela-how-long-to-beat) has the breakdown by playstyle.
 
-This walkthrough is written for the released game, not the demo. It covers the critical path and the side content that changes traversal. It does not list every collectible; the [collectibles index ->](/guides/hela-collectibles) handles that cleanup after the credits.
+This walkthrough is written for the released game, not the demo. It covers the critical path and the side content that changes traversal. It does not list every collectible; the [collectibles index ->](/guides/hela-collectibles) handles that cleanup after the credits. If you want the moment-to-moment loop instead of the route, the [gameplay overview ->](/guides/hela-of-mice-and-magic-gameplay) covers it.
 
 > [!note] Route order is flexible
 > After the glide unlock, the three villager letters can be done in any order. The order below is the one that saves the most backtracking because Recollector and Tailwind both help later puzzles.

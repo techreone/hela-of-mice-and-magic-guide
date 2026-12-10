@@ -55,7 +55,7 @@ If a glass orb will not pick up, check the quest stage. The orb is usually gated
 
 ## Burrows, landmarks and egg nests
 
-Burrows are the closest thing to fast travel. There are 22, and entering one adds it to the map. They also hide bones, ingredients and the occasional hat, so clearing them early pays for itself.
+Burrows are the closest thing to fast travel. There are 22, and entering one adds it to the map. They also hide bones, ingredients and the occasional hat, so clearing them early pays for itself. The [map and fast travel page ->](/guides/hela-of-mice-and-magic-map) groups them by region.
 
 Landmarks are 16 named locations. They do not reward an item, but they fill the map and make the last cleanup pass shorter.
 

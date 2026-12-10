@@ -86,7 +86,7 @@ Yes, on PC Game Pass and Game Pass Ultimate. It is not part of PS5 or Switch 2 s
 
 ### Is there a Switch 2 performance mode?
 
-Nintendo does not publish frame rate or resolution targets. The eShop lists a 6.8 GB download, HDR, touch input and GameShare. Any claim of a locked 60 fps is unverified.
+Nintendo does not publish frame rate or resolution targets. The eShop lists a 5.6 GB download, HDR, touch input and GameShare. Any claim of a locked 60 fps is unverified.
 
 ### Is the game good for children?
 
