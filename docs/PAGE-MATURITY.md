@@ -56,6 +56,12 @@
 | hela-of-mice-and-magic-patch-1-3 | mature | 2026-12-13 | 2026-12-13 | Steam 官方 1.3 公告 / SteamDB | 新增：1.3 于 2026-12-11 上线；崩溃修复 4 类、PC 内部分辨率可超 1080p、嗅探标记 20 秒（原 9）、回家传送提前、四类存档级任务修复；magpie 卡死不可回溯修复；同日公布 Steam-only 联机（未上线、无日期） |
 | hela-of-mice-and-magic-review | mature | 2026-12-13 | 2026-12-13 | Metacritic / OpenCritic / Steam / Pure Xbox 汇总 | 新增：Metacritic 75（17 家，10 正 7 混）、OpenCritic 76（45 家）、Steam Mixed 69%（524 条）；8 家媒体 7~8.8 分表；解释媒体与用户分差（首发崩溃、magpie 卡死、EOS 账号）、1.3 后购买建议与 Game Pass 路径 |
 
+### 2026-12-13 新页字段
+
+- `hela-of-mice-and-magic-trophy-guide` · matured_at: 2026-12-13 · benchmark_source: PSRay / TrueTrophies / 100% Guides · verified: 30 杯 19/9/2、无白金、两金归属、Little Chef 0.7%、10 小时路线
+- `hela-of-mice-and-magic-patch-1-3` · matured_at: 2026-12-13 · benchmark_source: Steam 官方 1.3 公告 / SteamDB · verified: 12-11 上线、4 类崩溃修复、>1080p 内部分辨率、嗅探 20 秒、传送提前、magpie 不可回溯
+- `hela-of-mice-and-magic-review` · matured_at: 2026-12-13 · benchmark_source: Metacritic / OpenCritic / Steam / Pure Xbox 汇总 · verified: MC 75(17)、OC 76(45)、Steam 69%(524)、8 家媒体分数
+
 ---
 
 ## 2026-12-09 轮说明
