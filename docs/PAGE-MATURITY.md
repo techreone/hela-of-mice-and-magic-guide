@@ -10,11 +10,12 @@
 ---
 
 ## 进度概览
-- **成熟度进度**：29 / 30 Mature (97%)
-- **本轮（2026-12-10）**：存量 raw 已耗尽，轨道 A 休眠（唯一 raw 为 12-01 存档页，按台账保留原样）；新增 3 篇 mature（gameplay / map / steam）
+- **成熟度进度**：32 / 33 Mature (97%)
+- **本轮（2026-12-13）**：存量 `raw=0`，轨道 A 休眠（唯一 raw 仍为 12-01 存档页）；新增 3 篇 mature（trophy guide / patch 1.3 / review），并修正 4 处旧页事实（PS5 无白金、1.3 已发布、magpie 卡死、Steam 页评分解读）
+- **上一轮（2026-12-10）**：存量 raw 已耗尽，轨道 A 休眠；新增 3 篇 mature（gameplay / map / steam）
 - **上一轮（2026-12-09）**：存量 10 篇 raw → mature；新增 3 篇 mature（almost lovers / dark voice / help the birds）
 - **剩余 raw**：1 篇（发售日历史页 `hela-of-mice-and-magic-release-2026-12-01`，保留作 12-01 当日存档）
-- **数据基准**：Steam API / SteamDB、PlayStation Store、Xbox 产品页、Nintendo eShop、Neoseeker、Mice and Magic、TheGamer，2026-12-10。
+- **数据基准**：Steam API / SteamDB、PlayStation Store、Xbox 产品页、Nintendo eShop、PSRay / TrueTrophies、Metacritic / OpenCritic、Neoseeker、Mice and Magic、TheGamer，2026-12-13。
 
 ---
 
@@ -51,6 +52,9 @@
 | hela-of-mice-and-magic-gameplay | mature | 2026-12-10 | 2026-12-10 | Steam / Xbox / 站内流程 | 新增：五步循环（探索→采集→酿造→开路→Harmony）、首小时五步、四类谜题、3 Harmony+23 仪式门槛、3 Shade 单机替代、2 本地/4 在线 |
 | hela-of-mice-and-magic-map | mature | 2026-12-10 | 2026-12-10 | Steam / Neoseeker / Mice and Magic | 新增：12 个具名地点表、22 洞穴传送点与女巫传送、按区域的最短路线、Keeper 巡回、5 个导航误区 |
 | hela-of-mice-and-magic-steam | mature | 2026-12-10 | 2026-12-10 | Steam API / SteamDB / Xbox | 新增：appid 3161310、$29.99/15% $25.49、15GB、12 语言、30 成就、Cloud/Remote Play Together/Family Sharing、Deck Verified、Demo 已下架 |
+| hela-of-mice-and-magic-trophy-guide | mature | 2026-12-13 | 2026-12-13 | PSRay / TrueTrophies / 100% Guides | 新增：PS5 30 杯（19 铜 9 银 2 金，无白金）、两金为 The World Is Yours 与 Whoosh!、Little Chef 最稀银杯（0.7%）、10 小时单周目路线、Arctic Mouse Trap 为唯一联机杯、PS5 7.98GB 数字版；修正旧页“有白金”说法 |
+| hela-of-mice-and-magic-patch-1-3 | mature | 2026-12-13 | 2026-12-13 | Steam 官方 1.3 公告 / SteamDB | 新增：1.3 于 2026-12-11 上线；崩溃修复 4 类、PC 内部分辨率可超 1080p、嗅探标记 20 秒（原 9）、回家传送提前、四类存档级任务修复；magpie 卡死不可回溯修复；同日公布 Steam-only 联机（未上线、无日期） |
+| hela-of-mice-and-magic-review | mature | 2026-12-13 | 2026-12-13 | Metacritic / OpenCritic / Steam / Pure Xbox 汇总 | 新增：Metacritic 75（17 家，10 正 7 混）、OpenCritic 76（45 家）、Steam Mixed 69%（524 条）；8 家媒体 7~8.8 分表；解释媒体与用户分差（首发崩溃、magpie 卡死、EOS 账号）、1.3 后购买建议与 Game Pass 路径 |
 
 ---
 
@@ -69,4 +73,13 @@
 - 新增 slug 已补入 nav：gameplay、map 进 Getting Started，steam 进 Buying。
 - 事实口径沿用上一轮核验：Switch 2 5.6GB、Demo 已下架、Steam Deck Verified（11-27）、$29.99/15% $25.49、30 成就、12 语言。
 - 顺手修正 FAQ 中残留的 6.8GB 旧口径为 5.6GB；12-01 存档页保留当日原文不动。
+- 三张主图取自 Steam 官方商店截图并转本地 webp（1280×720，均 ≤200KB）；每页 3 条以上外链、官方出处、FAQ 与 `[!next]` 回链齐全。
+
+## 2026-12-13 轮说明
+
+- 轨道 A：`raw` 存量为 0，本轮标注「raw=0 休眠」；唯一 raw 仍为 12-01 发售日存档页。
+- 轨道 B：新增 3 页直接入 `mature`，意图分别为「PS5 奖杯路线」「1.3 补丁与联机公告」「媒体与用户评测汇总」，与 achievements / settings / steam 旧页做了分工。
+- 新增 slug 已补入 nav：patch 进 Getting Started，trophy 进 Collectibles，review 进 Buying。
+- 新增事实：1.3 于 2026-12-11 上线；PS5 无白金、30 杯为 19/9/2；Metacritic 75（17 家）/ OpenCritic 76（45 家）/ Steam Mixed 69%；Steam-only 联机仅公布、无日期。
+- 顺手修正 4 处旧页：PS5 页删除“有白金”；成就页改为 19/9/2 并链到奖杯页；卡点页补 magpie 卡死与 1.3 修复边界；性能页把“9 日仍无补丁”更新为 1.3 已发布。
 - 三张主图取自 Steam 官方商店截图并转本地 webp（1280×720，均 ≤200KB）；每页 3 条以上外链、官方出处、FAQ 与 `[!next]` 回链齐全。

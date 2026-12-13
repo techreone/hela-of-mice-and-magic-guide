@@ -84,9 +84,9 @@ There is no PS4 version. The PlayStation Store lists a PS5 product only, and the
 
 ## Trophy notes
 
-The PS5 version uses the same 30-task list as the Steam achievements. The [achievements guide ->](/guides/hela-achievements-guide) lists every task, including the one that needs a second player for Arctic Mouse Trap.
+The PS5 version uses the same 30-task list as the Steam achievements. Sony grades them 19 bronze, 9 silver and 2 gold, and there is no platinum trophy. None of the tasks are missable, and only Arctic Mouse Trap needs a second player.
 
-The platinum requires the full list, and none of the tasks are missable. The longest parts are the 23 rituals, the 10 egg nests and the optional interaction trophies.
+The [trophy guide ->](/guides/hela-of-mice-and-magic-trophy-guide) has the full grade table, PSN earn rates and a one-run route. The [achievements guide ->](/guides/hela-achievements-guide) lists every task in plain order. The longest parts are the 23 rituals, the 10 egg nests and the optional interaction trophies.
 
 ## FAQ
 

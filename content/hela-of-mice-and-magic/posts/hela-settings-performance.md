@@ -86,7 +86,7 @@ GameShare works locally and online. Online GameShare needs GameChat and a Ninten
 
 ## Launch-week bugs
 
-Windup published a launch-week update acknowledging bugs reported since 1 December and said fixes were being tested. No dated patch notes were available on 9 December, so the launch build is still the current one.
+Windup published a launch-week update acknowledging bugs reported since 1 December. Patch 1.3 followed on 11 December with crash fixes, a higher internal rendering resolution on PC and repairs for four quest blockers. The [patch 1.3 notes ->](/guides/hela-of-mice-and-magic-patch-1-3) list every change.
 
 If you hit a repeatable bug, note the platform, the area and the quest stage before reporting it. The developer asks for that context through the support page and Discord.
 

@@ -111,7 +111,7 @@ The only task that requires another person is Arctic Mouse Trap. If you play sol
 
 ## PlayStation trophies
 
-The PlayStation version tracks the same in-game tasks, but Sony's trophy grades are separate from Steam's list. Steam shows 30 achievements; it does not show whether the PS5 list has a platinum. Check the trophy list on your console for the grade breakdown. The tasks and the cleanup route are the same.
+The PlayStation version tracks the same 30 tasks, graded 19 bronze, 9 silver and 2 gold with no platinum. Nothing is missable, and the [trophy guide ->](/guides/hela-of-mice-and-magic-trophy-guide) covers the PSN earn rates and a one-run route. The tasks and the cleanup route are the same.
 
 ## FAQ
 

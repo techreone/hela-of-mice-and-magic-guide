@@ -15,7 +15,7 @@ humanizedAt: "2026-12-10"
 
 Hela: of Mice & Magic is on Steam as app **3161310**, released on 1 December 2026. The Windows build costs $29.99, with a 15% launch discount that brings it to $25.49. It is not a Steam exclusive: the same game is sold on Epic, PS5, Xbox Series X|S and Switch 2, and it is included with PC Game Pass.
 
-The Steam build is the same game as the console versions, with Valve's features on top: Cloud saves, achievements, Remote Play Together and a Verified Deck rating. The store facts below decide whether to buy here, on Epic, or not at all because PC Game Pass already has it. The [price and editions guide ->](/guides/hela-price-editions) compares the other storefronts.
+The Steam build is the same game as the console versions, with Valve's features on top: Cloud saves, achievements, Remote Play Together and a Verified Deck rating. The store facts below decide whether to buy here, on Epic, or not at all because PC Game Pass already has it. The [price and editions guide ->](/guides/hela-price-editions) compares the other storefronts, and the [review roundup ->](/guides/hela-of-mice-and-magic-review) collects the critic and user scores.
 
 ![Three mice linking a rope on a fallen log above a lake](/images/hela-of-mice-and-magic/steam-coop-log.webp)
 

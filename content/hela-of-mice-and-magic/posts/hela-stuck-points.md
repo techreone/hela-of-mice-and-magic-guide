@@ -139,6 +139,8 @@ Real blockers are rare, but they have a signature:
 
 Reload the last checkpoint first. If the state persists across a full restart, note the platform, region and last quest. The [puzzle mechanics page ->](/guides/hela-puzzle-mechanics) explains normal Shade behaviour so you can tell a bug from a miscount.
 
+Patch 1.3 fixed four save-level blockers, including the Befriend a Magpie quest that could lock after a reload while carrying the Shiny Rock. A save that hit that bug before 11 December stays blocked; the [patch 1.3 notes ->](/guides/hela-of-mice-and-magic-patch-1-3) explain the workaround and the other repaired quests.
+
 For item-specific dead ends, the [collectibles index ->](/guides/hela-collectibles) covers the glass orbs and customization sets. For route order, restart from the [walkthrough ->](/guides/hela-full-walkthrough).
 
 ## FAQ
