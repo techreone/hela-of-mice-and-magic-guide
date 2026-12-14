@@ -2,13 +2,13 @@
 title: "Hela of Mice and Magic Map: Regions and Fast Travel"
 mainKeyword: "Hela of Mice and Magic map"
 description: "The named regions of Hela, how burrow fast travel works, and the route order that keeps the 23-ritual run from turning into backtracking."
-lastUpdated: "2026-12-10"
+lastUpdated: "2026-12-14"
 date: "2026-12-10"
 img: "/images/hela-of-mice-and-magic/map-waterfall.webp"
 related: ["hela-full-walkthrough", "hela-collectibles", "hela-help-the-birds", "hela-stuck-points"]
 faq: true
 humanized: true
-humanizedAt: "2026-12-10"
+humanizedAt: "2026-12-14"
 ---
 
 # Hela of Mice and Magic Map: Regions and Fast Travel
@@ -26,7 +26,7 @@ The developer does not publish a full region map. What follows is built from the
 
 ## The locations you will actually use
 
-These are the places that appear in quest text, not every rock with a name.
+These are the places that appear in quest text, not every rock with a name. Animal altars and their race routes are in the [animal friends guide ->](/guides/hela-animal-friends).
 
 | Location | Where it sits | What is there |
 |---|---|---|

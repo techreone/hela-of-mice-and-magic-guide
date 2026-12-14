@@ -2,13 +2,13 @@
 title: "Hela: of Mice & Magic Puzzle Mechanics Explained"
 mainKeyword: "Hela: of Mice & Magic puzzle mechanics"
 description: "How Hela's Shade System, plates, tethers, remedies and physics puzzles work, from the four-plate door to the final Instrument mechanisms."
-lastUpdated: "2026-12-08"
+lastUpdated: "2026-12-14"
 date: "2026-11-30"
 img: "/images/hela-of-mice-and-magic/puzzle-yarn.webp"
 related: ["hela-full-walkthrough", "hela-stuck-points", "hela-coop-guide", "hela-rituals-guide"]
 faq: true
 humanized: true
-humanizedAt: "2026-12-08"
+humanizedAt: "2026-12-14"
 ---
 
 # Hela: of Mice & Magic Puzzle Mechanics: Shades, Plates and Physics
@@ -65,7 +65,7 @@ If the door stays shut, the problem is almost always a displaced copy. Walk back
 
 ## The movement verbs and their boundaries
 
-Froggy is the backpack, and it carries most of the traversal vocabulary. Each verb has a condition the tutorial does not always spell out.
+Froggy is the backpack, and it carries most of the traversal vocabulary. Each verb has a condition the tutorial does not always spell out. The [Froggy backpack guide ->](/guides/hela-froggy-backpack) covers the unlock order and the co-op versions.
 
 | Verb | Works when | Fails when |
 |---|---|---|
