@@ -10,12 +10,13 @@
 ---
 
 ## 进度概览
-- **成熟度进度**：32 / 33 Mature (97%)
-- **本轮（2026-12-13）**：存量 `raw=0`，轨道 A 休眠（唯一 raw 仍为 12-01 存档页）；新增 3 篇 mature（trophy guide / patch 1.3 / review），并修正 4 处旧页事实（PS5 无白金、1.3 已发布、magpie 卡死、Steam 页评分解读）
+- **成熟度进度**：35 / 36 Mature (97%)
+- **本轮（2026-12-14）**：存量 `raw=0`（唯一 raw 仍为 12-01 存档页，保留作当日快照），轨道 A 休眠；新增 3 篇 mature（froggy backpack / animal friends / beginner tips）
+- **上一轮（2026-12-13）**：存量 `raw=0`，轨道 A 休眠；新增 3 篇 mature（trophy guide / patch 1.3 / review），并修正 4 处旧页事实（PS5 无白金、1.3 已发布、magpie 卡死、Steam 页评分解读）
 - **上一轮（2026-12-10）**：存量 raw 已耗尽，轨道 A 休眠；新增 3 篇 mature（gameplay / map / steam）
 - **上一轮（2026-12-09）**：存量 10 篇 raw → mature；新增 3 篇 mature（almost lovers / dark voice / help the birds）
 - **剩余 raw**：1 篇（发售日历史页 `hela-of-mice-and-magic-release-2026-12-01`，保留作 12-01 当日存档）
-- **数据基准**：Steam API / SteamDB、PlayStation Store、Xbox 产品页、Nintendo eShop、PSRay / TrueTrophies、Metacritic / OpenCritic、Neoseeker、Mice and Magic、TheGamer，2026-12-13。
+- **数据基准**：Steam API / SteamDB、PlayStation Store、Xbox 产品页、Nintendo eShop、PSRay / TrueTrophies、Metacritic / OpenCritic、Neoseeker、Mice and Magic、TheGamer、GamesPress，2026-12-14。
 
 ---
 
@@ -55,6 +56,10 @@
 | hela-of-mice-and-magic-trophy-guide | mature | 2026-12-13 | 2026-12-13 | PSRay / TrueTrophies / 100% Guides | 新增：PS5 30 杯（19 铜 9 银 2 金，无白金）、两金为 The World Is Yours 与 Whoosh!、Little Chef 最稀银杯（0.7%）、10 小时单周目路线、Arctic Mouse Trap 为唯一联机杯、PS5 7.98GB 数字版；修正旧页“有白金”说法 |
 | hela-of-mice-and-magic-patch-1-3 | mature | 2026-12-13 | 2026-12-13 | Steam 官方 1.3 公告 / SteamDB | 新增：1.3 于 2026-12-11 上线；崩溃修复 4 类、PC 内部分辨率可超 1080p、嗅探标记 20 秒（原 9）、回家传送提前、四类存档级任务修复；magpie 卡死不可回溯修复；同日公布 Steam-only 联机（未上线、无日期） |
 | hela-of-mice-and-magic-review | mature | 2026-12-13 | 2026-12-13 | Metacritic / OpenCritic / Steam / Pure Xbox 汇总 | 新增：Metacritic 75（17 家，10 正 7 混）、OpenCritic 76（45 家）、Steam Mixed 69%（524 条）；8 家媒体 7~8.8 分表；解释媒体与用户分差（首发崩溃、magpie 卡死、EOS 账号）、1.3 后购买建议与 Game Pass 路径 |
+| hela-froggy-backpack | mature | 2026-12-14 | 2026-12-14 | Steam / 官方 Playground 深潜 / 官方站点 | 新增：Froggy 全动作（舌拉、摆荡、攀爬、滑翔、弹跳、俯冲、二段跳、动物骑乘）；解锁来源与顺序表；摆荡需动量、滑翔看入速；合作双人拉绳、气泡踏脚与半空 Shade 借力 |
+| hela-animal-friends | mature | 2026-12-14 | 2026-12-14 | Steam / GamesPress 官方新闻稿 / Neoseeker 支线（社区） | 新增：野兔、喜鹊、梭子鱼三祭坛位置、投喂与比赛、额外赛道与成就；松鼠二段跳配方；麋鹿为独立骑乘；动物攻略顺序建议 |
+| hela-beginner-tips | mature | 2026-12-14 | 2026-12-14 | Steam / 官方 1.3 补丁 / 官方商店 | 新增：首 10 小时习惯（嗅探 20 秒、四板门 3 Shade、北极汤优先、快速旅行、联机设置、首周目不必 100%）；5 个高耗时错误；1.3 内部分辨率与分屏性能口径 |
+| hela-of-mice-and-magic-release-2026-12-01 | raw | 2026-12-01 | - | 当日商店页 / 官方公告 | 12-01 发售日快照，保留原文与旧口径（含早期 6.8GB 页面数据），按站规不作重写目标 |
 
 ### 2026-12-13 新页字段
 
@@ -88,4 +93,12 @@
 - 新增 slug 已补入 nav：patch 进 Getting Started，trophy 进 Collectibles，review 进 Buying。
 - 新增事实：1.3 于 2026-12-11 上线；PS5 无白金、30 杯为 19/9/2；Metacritic 75（17 家）/ OpenCritic 76（45 家）/ Steam Mixed 69%；Steam-only 联机仅公布、无日期。
 - 顺手修正 4 处旧页：PS5 页删除“有白金”；成就页改为 19/9/2 并链到奖杯页；卡点页补 magpie 卡死与 1.3 修复边界；性能页把“9 日仍无补丁”更新为 1.3 已发布。
+- 三张主图取自 Steam 官方商店截图并转本地 webp（1280×720，均 ≤200KB）；每页 3 条以上外链、官方出处、FAQ 与 `[!next]` 回链齐全。
+
+## 2026-12-14 轮说明
+
+- 轨道 A：`raw` 存量为 0，本轮标注「raw=0 休眠」；唯一 raw 仍为 12-01 发售日存档页，保留当日快照，不重写。
+- 轨道 B：新增 3 页直接入 `mature`，意图分别为「Froggy 背包全动作」「野兔/喜鹊/梭子鱼动物好友」「首 10 小时新手习惯」，与 full walkthrough / puzzle mechanics / coop 旧页做了分工。
+- 新增 slug 已补入 nav：beginner tips 与 froggy backpack 进 Getting Started，animal friends 进 Walkthrough。
+- 新增事实：1.3 将嗅探标记延长到 20 秒、女巫小屋快速旅行改为首次离家即解锁；Froggy 舌可拉物/摆荡、充气后可滑翔与地面弹跳、动物可骑乘；野兔/喜鹊/梭子鱼各有祭坛、投喂与额外赛道，松鼠教二段跳。
 - 三张主图取自 Steam 官方商店截图并转本地 webp（1280×720，均 ≤200KB）；每页 3 条以上外链、官方出处、FAQ 与 `[!next]` 回链齐全。
