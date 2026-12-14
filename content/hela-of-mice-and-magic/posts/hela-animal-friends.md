@@ -13,7 +13,7 @@ humanizedAt: "2026-12-14"
 
 # Hela of Mice and Magic Animals: Hare, Magpie and Pike
 
-Hela has three summonable animal friends: the hare, the magpie and the pike. A fourth animal, the squirrel, teaches the double jump instead of joining the summon wheel. Each friendship starts at an altar, asks for a small favour, then turns into a race. Finish the first race and you get the summon token plus an achievement. Finish the extra races and the matching altar behind the witch's hut lights its candles. The [map guide ->](/guides/hela-of-mice-and-magic-map) names the regions, and the [Froggy guide ->](/guides/hela-froggy-backpack) explains how the rides fit the movement kit.
+Hela has three summonable animal friends: the hare, the magpie and the pike. A fourth animal, the squirrel, teaches the double jump instead of joining the summon wheel. Each friendship starts at an altar, asks for a small favour, then turns into a race. Return to the altar after the first race and you get the summon token plus an achievement. Finish the extra races and the matching altar behind the witch's hut lights its candles. The [map guide ->](/guides/hela-of-mice-and-magic-map) names the regions, and the [Froggy guide ->](/guides/hela-froggy-backpack) explains how the rides fit the movement kit.
 
 > [!note] Three summons, one teacher
 > The hare, magpie and pike are summoned from the radial menu after their quests. The squirrel is a one-time ability teacher for the double jump recipe and does not become a summon.
@@ -43,7 +43,7 @@ The Hare Altar sits in the large field below Holger's farm. The hare bolts if yo
 
 The two extra races are at Navernabben and Smaslatta. Both are longer field runs with targets placed around rocks and fences. The hare is the fastest way to cross open ground, and it pairs well with Holger's route because his house and the treehouse are on opposite sides of the same valley.
 
-Finishing the first race earns A Fast Friendship. Lighting the Hare Altar behind the witch's hut after both extra races closes the storyline, but the summon works as soon as you finish the first race.
+Finishing the first race and returning to the altar earns A Fast Friendship. Lighting the Hare Altar behind the witch's hut after both extra races closes the storyline, but the summon works as soon as you finish the first race.
 
 ## Magpie: the aerial shortcut
 
@@ -51,13 +51,13 @@ The Magpie Altar is south of Jesper's house on the eastern side of the map. Walk
 
 Placing the eye produces a blue crystal. Give the crystal to the magpie, then hold the ride input and fly through the targets. The first course runs through airborne targets. The extra races are at Storhemmet, Granlia and Stenudden.
 
-The magpie is the most useful summon for vertical routes. It can drop you on high ledges that would otherwise need a long climb, including the pillars where the Bold Token sits during Almost Lovers. If you are following the story order, befriend the magpie before you start Gohar's quest. The first race earns A Soaring Friendship.
+The magpie is the most useful summon for vertical routes. It can drop you on high ledges that would otherwise need a long climb, including the pillars where the Bold Token sits during Almost Lovers. If you are following the story order, befriend the magpie before you start Gohar's quest. The first race and the return to the altar earn A Soaring Friendship.
 
 ## Pike: the water route
 
 The Pike Altar is west of the witch's hut, past the Owl Altar field. Pick up the fish food from the bowl beside the altar and throw it into open water. The pike swims over to eat, and then you can hold the ride input to surf behind it. The first race runs through targets on the lake.
 
-The extra races are at Klapperviken and Haxmark. Both use water, so the pike takes longer to master if you have been avoiding the swimming routes. It turns long lake crossings into a direct route, and Stenvattnet Lake has enough open water to justify the detour. The first race earns A Splashing Friendship.
+The extra races are at Klapperviken and Haxmark. Both use water, so the pike takes longer to master if you have been avoiding the swimming routes. It turns long lake crossings into a direct route, and Stenvattnet Lake has enough open water to justify the detour. The first race and the return to the altar earn A Splashing Friendship.
 
 ## Squirrel and the double jump
 
