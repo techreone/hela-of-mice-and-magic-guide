@@ -2,20 +2,20 @@
 title: "Hela of Mice and Magic Release Time and Platforms"
 mainKeyword: "Hela of Mice and Magic release time"
 description: "Hela released on 1 December 2026 at 10:00 UTC. Here is the launch clock, every store that sells it, file sizes and the platform differences that matter."
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-18"
 date: "2026-11-30"
 img: "/images/hela-of-mice-and-magic/release-sunset.webp"
 related: ["hela-ps5-guide", "hela-xbox-guide", "hela-switch-2-guide", "hela-price-editions"]
 faq: true
 humanized: true
-humanizedAt: "2026-12-09"
+humanizedAt: "2026-12-18"
 ---
 
 # Hela of Mice and Magic Release Time and Platforms
 
 Hela: of Mice & Magic released on **1 December 2026 at 10:00 UTC**. The game is now on PC, PlayStation 5, Xbox Series X|S and Nintendo Switch 2, with a second PC storefront on Epic Games. Nothing about the launch clock is a mystery any more, so this page keeps the timestamp for the record and collects the store details that still change: price, file size, sale dates and the features each platform lists.
 
-If you are already past the title screen, the [settings guide ->](/guides/hela-settings-performance) covers performance and the [PS5 guide ->](/guides/hela-ps5-guide) covers the console-specific labels. This page is the availability picture.
+If you are already past the title screen, the [settings guide ->](/guides/hela-settings-performance) covers performance and the [PS5 guide ->](/guides/hela-ps5-guide) covers the console-specific labels. This page is the availability picture. For the dated list of launch, patches and the Steam-only co-op update, the [release date timeline ->](/guides/hela-of-mice-magic-release-date) tracks what changed after 1 December.
 
 > [!note] The unlock time was 10:00 UTC
 > The PlayStation Store and the Xbox product data both pointed at 2026-12-01T10:00:00Z. Steam, Epic and the eShop went live in the same window, not at local midnight.

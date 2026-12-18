@@ -10,6 +10,7 @@
       "hela-demo-guide",
       "hela-settings-performance",
       "hela-of-mice-and-magic-patch-1-3",
+      "hela-of-mice-magic-release-date",
       "hela-faq",
       "hela-beginner-tips",
       "hela-froggy-backpack"
@@ -57,7 +58,8 @@
       "hela-ps5-guide",
       "hela-xbox-guide",
       "hela-switch-1-ps4",
-      "hela-pc-requirements"
+      "hela-pc-requirements",
+      "hela-of-mice-magic-switch-2-review"
     ]
   },
   {
@@ -72,7 +74,8 @@
   {
     "label": "Reference",
     "slugs": [
-      "hela-story-characters"
+      "hela-story-characters",
+      "hela-of-mice-magic-wikipedia"
     ]
   }
 ]

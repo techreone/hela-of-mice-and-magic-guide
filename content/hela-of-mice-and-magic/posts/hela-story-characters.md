@@ -2,20 +2,20 @@
 title: "Hela of Mice and Magic Story and Characters"
 mainKeyword: "Hela of Mice and Magic story"
 description: "Who the witch is, why the mice leave home, and how the story ends. A spoiler-light look at Hela's characters, villagers and story fragments."
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-18"
 date: "2026-11-30"
 img: "/images/hela-of-mice-and-magic/story-witch.webp"
 related: ["hela-full-walkthrough", "hela-collectibles", "hela-faq", "hela-almost-lovers-quest"]
 faq: true
 humanized: true
-humanizedAt: "2026-12-09"
+humanizedAt: "2026-12-18"
 ---
 
 # Hela of Mice and Magic Story: The Witch, Her Mice and the Ending
 
 Hela tells a small story with a large frame. A witch who has cared for the forest for centuries falls ill, and her mice leave home to do the work she can no longer do. The land is out of harmony, and the fix is a series of small kindnesses rather than a fight.
 
-The game is careful not to over-explain. This page separates what the official material and the released game state from what players infer, so you can read the story without being told a version that is not there. The [full walkthrough ->](/guides/hela-full-walkthrough) covers where each chapter happens.
+The game is careful not to over-explain. This page separates what the official material and the released game state from what players infer, so you can read the story without being told a version that is not there. The [full walkthrough ->](/guides/hela-full-walkthrough) covers where each chapter happens. For credits, platforms and the reception summary, the [Wikipedia-style overview ->](/guides/hela-of-mice-magic-wikipedia) gathers the reference facts in one place.
 
 > [!note] Spoiler scope
 > This page covers the premise, the main characters and the shape of the ending. It does not describe scene-by-scene events from the final area.

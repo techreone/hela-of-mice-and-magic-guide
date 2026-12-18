@@ -10,13 +10,14 @@
 ---
 
 ## 进度概览
-- **成熟度进度**：35 / 36 Mature (97%)
-- **本轮（2026-12-14）**：存量 `raw=0`（唯一 raw 仍为 12-01 存档页，保留作当日快照），轨道 A 休眠；新增 3 篇 mature（froggy backpack / animal friends / beginner tips）
+- **成熟度进度**：38 / 39 Mature (97%)
+- **本轮（2026-12-18）**：存量 `raw=0`（唯一 raw 仍为 12-01 存档页，保留作当日快照），轨道 A 休眠；新增 3 篇 mature（release date / wikipedia / switch 2 review），并更新 4 处旧页事实与回链（1.3.1 Steam-only 联机已上线、Nintendo 体积 5.4 GB、商店页回链）
+- **上一轮（2026-12-14）**：存量 `raw=0`，轨道 A 休眠；新增 3 篇 mature（froggy backpack / animal friends / beginner tips）
 - **上一轮（2026-12-13）**：存量 `raw=0`，轨道 A 休眠；新增 3 篇 mature（trophy guide / patch 1.3 / review），并修正 4 处旧页事实（PS5 无白金、1.3 已发布、magpie 卡死、Steam 页评分解读）
 - **上一轮（2026-12-10）**：存量 raw 已耗尽，轨道 A 休眠；新增 3 篇 mature（gameplay / map / steam）
 - **上一轮（2026-12-09）**：存量 10 篇 raw → mature；新增 3 篇 mature（almost lovers / dark voice / help the birds）
 - **剩余 raw**：1 篇（发售日历史页 `hela-of-mice-and-magic-release-2026-12-01`，保留作 12-01 当日存档）
-- **数据基准**：Steam API / SteamDB、PlayStation Store、Xbox 产品页、Nintendo eShop、PSRay / TrueTrophies、Metacritic / OpenCritic、Neoseeker、Mice and Magic、TheGamer、GamesPress，2026-12-14。
+- **数据基准**：Steam API / Steam 官方 1.3 与 1.3.1 公告、PlayStation Store、Xbox 产品页、Nintendo eShop、PSRay / TrueTrophies、Metacritic / OpenCritic、Nintendo Life / Nintendo Everything / What's It Like?、Wikipedia 2026 游戏列表、Neoseeker、TheGamer、GamesPress，2026-12-18。
 
 ---
 
@@ -59,7 +60,16 @@
 | hela-froggy-backpack | mature | 2026-12-14 | 2026-12-14 | Steam / 官方 Playground 深潜 / 官方站点 | 新增：Froggy 全动作（舌拉、摆荡、攀爬、滑翔、弹跳、俯冲、二段跳、动物骑乘）；解锁来源与顺序表；摆荡需动量、滑翔看入速；合作双人拉绳、气泡踏脚与半空 Shade 借力 |
 | hela-animal-friends | mature | 2026-12-14 | 2026-12-14 | Steam / GamesPress 官方新闻稿 / Neoseeker 支线（社区） | 新增：野兔、喜鹊、梭子鱼三祭坛位置、投喂与比赛、额外赛道与成就；松鼠二段跳配方；麋鹿为独立骑乘；动物攻略顺序建议 |
 | hela-beginner-tips | mature | 2026-12-14 | 2026-12-14 | Steam / 官方 1.3 补丁 / 官方商店 | 新增：首 10 小时习惯（嗅探 20 秒、四板门 3 Shade、北极汤优先、快速旅行、联机设置、首周目不必 100%）；5 个高耗时错误；1.3 内部分辨率与分屏性能口径 |
+| hela-of-mice-magic-release-date | mature | 2026-12-18 | 2026-12-18 | Steam 商店 / Steam 官方 1.3 与 1.3.1 公告 / Wikipedia 2026 列表 | 新增：发售日 2026-12-01 10:00 UTC 已发售；9-9 定档、11-27 Steam Deck Verified、12-1 发售、12-11 Patch 1.3、12-15 首发折扣结束回到 $29.99、12-17 Patch 1.3.1 上线 Steam Only 联机（Steam 账号免 EOS，Crossplay 为默认，需全队同模式）；1.3.1 修复三 Harmony 任务存档卡死与四人联机问题 |
+| hela-of-mice-magic-wikipedia | mature | 2026-12-18 | 2026-12-18 | Steam / 官网 helagame.com / Nintendo 产品页 / Metacritic / OpenCritic / Wikipedia 列表页 | 新增：英文维基无独立条目（仅两个列表页收录）；开发商 Windup Games AB（瑞典于默奥）、发行 Knights Peak（MY.GAMES 部门；Steam 另列 Boltray Games、Shochiku）；12-01 发售；无战斗、Froggy 与 Shade 玩法、23 仪式；MC 综合 75（PS5 18 家 / PC 81 / Xbox 78 / Switch 2 71）、OC 76（56 家，68% 推荐）、Steam Mixed 69%（602 条）、MC 用户 8.1（70 人） |
+| hela-of-mice-magic-switch-2-review | mature | 2026-12-18 | 2026-12-18 | Nintendo 产品页 / Nintendo Life / Nintendo Everything / What's It Like? / Metacritic / OpenCritic | 新增：Switch 2 MC 71（7 家）对比 PC 81（15 家）/ PS5 75（18 家）；Nintendo Life 4/10、What's It Like? 88%、Nintendo Everything 四星；官方未公布分辨率/帧率，评测称 30fps 大体稳、分屏有掉帧与 pop-in；eShop 12-18 体积 5.4 GB（早期快照 5.6 GB）；本地 1-2、在线 1-4、GameShare 需 GameChat+NSO、10 语言、ESRB E |
 | hela-of-mice-and-magic-release-2026-12-01 | raw | 2026-12-01 | - | 当日商店页 / 官方公告 | 12-01 发售日快照，保留原文与旧口径（含早期 6.8GB 页面数据），按站规不作重写目标 |
+
+### 2026-12-18 新页字段
+
+- `hela-of-mice-magic-release-date` · matured_at: 2026-12-18 · benchmark_source: Steam 商店 / Steam 官方 1.3 与 1.3.1 公告 / Wikipedia 2026 列表 · verified: 12-01 10:00 UTC 发售、12-15 折扣结束 $29.99、12-17 1.3.1 上线 Steam Only 联机
+- `hela-of-mice-magic-wikipedia` · matured_at: 2026-12-18 · benchmark_source: Steam / 官网 / Nintendo 产品页 / Metacritic / OpenCritic / Wikipedia 列表页 · verified: 无独立维基条目、Windup Games AB、发行商、MC 75 / PC 81 / Xbox 78 / Switch 2 71、OC 76（56）、Steam 69%（602）
+- `hela-of-mice-magic-switch-2-review` · matured_at: 2026-12-18 · benchmark_source: Nintendo 产品页 / Nintendo Life / Nintendo Everything / What's It Like? / Metacritic / OpenCritic · verified: MC Switch 2 71（7 家）、三篇 Switch 2 评测分数、5.4 GB 下载、本地 1-2 / 在线 1-4、GameShare 限制
 
 ### 2026-12-13 新页字段
 
@@ -102,3 +112,12 @@
 - 新增 slug 已补入 nav：beginner tips 与 froggy backpack 进 Getting Started，animal friends 进 Walkthrough。
 - 新增事实：1.3 将嗅探标记延长到 20 秒、女巫小屋快速旅行改为首次离家即解锁；Froggy 舌可拉物/摆荡、充气后可滑翔与地面弹跳、动物可骑乘；野兔/喜鹊/梭子鱼各有祭坛、投喂与额外赛道，松鼠教二段跳。
 - 三张主图取自 Steam 官方商店截图并转本地 webp（1280×720，均 ≤200KB）；每页 3 条以上外链、官方出处、FAQ 与 `[!next]` 回链齐全。
+
+## 2026-12-18 轮说明
+
+- 轨道 A：`raw` 存量为 0（唯一 raw 仍为 12-01 发售日存档页），本轮标注「raw=0 休眠」，实际成熟化 0 篇。
+- 轨道 B：新增 3 页直接入 `mature`，意图分别为「发售与补丁时间线」「维基式总览」「Switch 2 评测与性能汇总」，与 release-time-platforms / story / review / switch-2-guide 旧页做了分工。
+- 新增 slug 已补入 nav：release-date 进 Getting Started，wikipedia 进 Reference，switch 2 review 进 Platforms。
+- 新增事实：Patch 1.3.1 于 2026-12-17 上线，Steam Only 联机正式可用（需全队同模式；Crossplay 默认仍走 EOS）；三 Harmony 任务存档卡死修复；Nintendo 页面 12-18 标 5.4 GB；Steam 评价 69%/602，Metacritic Switch 2 71（7 家）/ PC 81（15 家）/ PS5 75（18 家）/ Xbox 78（4 家），OpenCritic 76（56 家，68% 推荐）。
+- 旧页同步：patch-1-3 将「Steam-only 未上线」改为 1.3.1 已上线；release-time-platforms 补时间线回链；story-characters 补 wikipedia 回链；switch-2-guide 更新 5.4 GB 并补 Switch 2 评测回链。
+- 三张主图取自 Steam 官方截图与官方站点媒体图并转本地 webp（1280×720，64~180KB 区间，均 ≤200KB）；每页 3 条以上外链、官方出处、FAQ 与 `[!next]` 回链齐全。

@@ -2,20 +2,20 @@
 title: "Hela of Mice and Magic Switch 2 Guide"
 mainKeyword: "Hela of Mice and Magic Switch 2"
 description: "Hela on Switch 2: the 5.6 GB download, TV and handheld modes, 1-2 player local co-op, four-player online, GameShare, HDR and cross-platform play."
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-18"
 date: "2026-11-30"
 img: "/images/hela-of-mice-and-magic/switch-branch.webp"
 related: ["hela-switch-1-ps4", "hela-local-co-op", "hela-crossplay", "hela-release-time-platforms"]
 faq: true
 humanized: true
-humanizedAt: "2026-12-09"
+humanizedAt: "2026-12-18"
 ---
 
 # Hela of Mice and Magic Switch 2: What the eShop Confirms
 
 The Switch 2 version of Hela is a **5.6 GB download** with TV, tabletop and handheld modes, **1-2 players on one system** and **1-4 players online**. Nintendo also lists **HDR output**, **touch screen support** and **GameShare** for local and online sessions. It does not list a resolution or frame rate, so claims of a locked 60 fps on Switch 2 are unverified.
 
-The file size is the detail most sites get wrong. Earlier coverage used 6.8 GB, but Nintendo's live product page says 5.6 GB. The [release and platforms page ->](/guides/hela-release-time-platforms) has the store comparison.
+The file size is the detail most sites get wrong. Earlier coverage used 6.8 GB, Nintendo's page listed 5.6 GB in early December and 5.4 GB on 18 December. The [release and platforms page ->](/guides/hela-release-time-platforms) has the store comparison. For the critic scores and how the port handles handheld and split-screen play, the [Switch 2 review roundup ->](/guides/hela-of-mice-magic-switch-2-review) collects the published verdicts.
 
 > [!guide] hela-local-co-op
 

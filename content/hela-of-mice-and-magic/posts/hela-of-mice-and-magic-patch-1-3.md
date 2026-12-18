@@ -2,13 +2,13 @@
 title: "Hela of Mice and Magic Patch 1.3: Full Notes"
 mainKeyword: "Hela of Mice and Magic patch 1.3"
 description: "Patch 1.3 landed on 11 December 2026 with crash fixes, quest-blocker repairs, a 20-second sniff marker and earlier fast travel. What changed."
-lastUpdated: "2026-12-13"
+lastUpdated: "2026-12-18"
 date: "2026-12-13"
 img: "/images/hela-of-mice-and-magic/patch-memory-orb.webp"
 related: ["hela-stuck-points", "hela-coop-guide", "hela-settings-performance", "hela-full-walkthrough"]
 faq: true
 humanized: true
-humanizedAt: "2026-12-13"
+humanizedAt: "2026-12-18"
 ---
 
 # Hela of Mice and Magic Patch 1.3: Full Notes
@@ -85,11 +85,9 @@ Audio and localisation got three targeted repairs: the French intro voice-over l
 
 No new content, no new region and no new remedy. The patch is a repair pass. Performance on console is not mentioned, so if your frame rate changed after 1.3, the notes do not explain it.
 
-## Steam-only co-op is coming
+## Steam-only co-op shipped in Patch 1.3.1
 
-The same day as the patch, Windup announced an optional Steam-only co-op mode. The current online mode uses Epic Online Services and asks every player to sign in with an EOS account. The new mode would let Steam friends join with just their Steam account, and the existing cross-play mode stays available for friends on other platforms. You will be able to switch between the two.
-
-There is no release date. Windup says it will post again when the mode is ready, so the safe answer today is that Steam-only co-op is announced and not yet live. Players on PS5, Xbox and Switch 2 keep using the current cross-play path.
+When 1.3 went live on 11 December, Windup also announced an optional Steam-only co-op mode with no release date. Patch 1.3.1 shipped it on 17 December 2026. Steam players now choose between Steam Only, which needs just a Steam account and no third-party sign-in, and the default Crossplay mode, which uses Epic Online Services and an Epic Games account. Everyone in a group has to pick the same mode, and the switch sits under Settings, then Gameplay. Players on PS5, Xbox and Switch 2 keep using the crossplay route. The [release date timeline ->](/guides/hela-of-mice-magic-release-date) records the 17 December patch and its other fixes.
 
 ## If your save is already broken
 
@@ -107,7 +105,7 @@ It stops the bug from happening, but it cannot repair a save that is already blo
 
 ### Can I play Hela co-op without an Epic account after 1.3?
 
-Not yet. The Steam-only co-op mode is announced and in development, with no date. Until it ships, online co-op still uses Epic Online Services.
+On Steam, yes, since Patch 1.3.1 on 17 December 2026 added the optional Steam Only mode. Before that update, online co-op used Epic Online Services and asked for an EOS sign-in.
 
 ### Did the patch add 1440p or 4K rendering on PC?
 
@@ -120,7 +118,8 @@ Not officially confirmed. The notes are published on Steam and do not list conso
 ## Sources and further reading
 
 - [Hela's 1.3 update is live](https://store.steampowered.com/news/app/3161310/view/686398872497423187) for the full changelog.
-- [Steam-only co-op is coming to Hela](https://store.steampowered.com/news/app/3161310/view/686398872497423203) for the co-op announcement on the same day.
+- [Steam-only co-op is coming to Hela](https://store.steampowered.com/news/app/3161310/view/1851729137120031) for the 11 December co-op announcement.
+- [Hela Patch 1.3.1 – Smoother Adventures Together!](https://store.steampowered.com/news/app/3161310/view/1852363463728439) for the 17 December update that added Steam Only mode.
 - [Steam store page](https://store.steampowered.com/app/3161310/Hela_of_Mice_and_Magic/) for the EOS account requirement and feature list.
 - [SteamDB patch history](https://steamdb.info/app/3161310/patchnotes/) for build timestamps.
 
