@@ -20,6 +20,7 @@ import AdsterraBanner from './AdsterraBanner'
 import AdsterraHeaderAd from './AdsterraHeaderAd'
 import AdsterraNative from './AdsterraNative'
 import AdsterraSideAd from './AdsterraSideAd'
+import AffPromoCard from './AffPromoCard'
 import CodesBlock from './CodesBlock'
 import { ADS, ADSTERRA_INARTICLE_KEY } from '../lib/ads'
 import type { CodeEntry } from '../lib/posts'
@@ -548,6 +549,7 @@ export default function PostArticleView({
               <AdsterraBanner idKey={ADSTERRA_INARTICLE_KEY} width={300} height={250} />
             )}
 
+            <AffPromoCard placement="mobile" />
           </article>
 
           {/* =========================================================================
@@ -557,6 +559,7 @@ export default function PostArticleView({
             {/* 160×600 摩天楼跟随广告（外框 100% 满幅与左侧 TOC 保持严格等宽视觉对称） */}
             <div className="w-full">
               <AdsterraSideAd />
+              <AffPromoCard placement="sidebar" />
             </div>
           </aside>
         </div>

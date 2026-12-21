@@ -61,6 +61,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <head>
+        <meta name="mitgo-verification" content="aa1d92e8-2351-44e2-9cc7-2168e4b01e62" />
         {/* Google Analytics 4（衡量 ID 在 lib/ads.ts 配置；未配置则不加载） */}
         {ADS.ga4 && (
           <>
