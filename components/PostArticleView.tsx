@@ -100,7 +100,15 @@ const InArticleAds = memo(function InArticleAds({ contentHtml }: { contentHtml: 
     // Native CPM 远高于普通 banner（direct 实测 10+ 级），放最前 = 没读完的读者也能看到
     // （2026-09-27 提前；原为第 3 个 slot 偏中后）。回滚：把 index 改回 3。
     const NATIVE_SLOT_INDEX = 1
-    const out: { html: string; adAfter: boolean; isNative: boolean }[] = []
+    let totalContentBlocks = 0
+    let seenFaq = false
+    for (const blk of merged) {
+      if (!seenFaq && /<h[1-4][^>]*id=["']faq/i.test(blk)) seenFaq = true
+      if (!seenFaq && !/^<h[1-4]/.test(blk) && !/^<(img|hr)/.test(blk)) totalContentBlocks++
+    }
+    const affTargetP = totalContentBlocks >= 5 ? Math.max(4, Math.floor(totalContentBlocks * 0.4)) : totalContentBlocks
+    let affInserted = false
+    const out: { html: string; adAfter: boolean; isNative: boolean; affAfter: boolean }[] = []
     for (const b of merged) {
       if (!inFaq && /<h[1-4][^>]*id=["']faq/i.test(b)) inFaq = true
       const isHeading = /^<h[1-4]/.test(b)
@@ -112,7 +120,10 @@ const InArticleAds = memo(function InArticleAds({ contentHtml }: { contentHtml: 
         lastAdP = targetP
         adsInserted++
       }
-      out.push({ html: b, adAfter, isNative: adAfter && adsInserted === NATIVE_SLOT_INDEX })
+      const isNative = adAfter && adsInserted === NATIVE_SLOT_INDEX
+      const affAfter = !affInserted && !isHeading && !isFigure && !adAfter && pCount >= affTargetP
+      if (affAfter) affInserted = true
+      out.push({ html: b, adAfter, isNative, affAfter })
     }
     return { parts: out, hasAds: adsInserted > 0 }
   }, [contentHtml])
@@ -140,6 +151,7 @@ const InArticleAds = memo(function InArticleAds({ contentHtml }: { contentHtml: 
             ) : ADS.inarticle ? (
               <AdsterraBanner idKey={ADSTERRA_INARTICLE_KEY} width={300} height={250} />
             ) : null)}
+          {part.affAfter && <AffPromoCard placement="mobile" />}
         </Fragment>
       ))}
     </div>
@@ -549,7 +561,6 @@ export default function PostArticleView({
               <AdsterraBanner idKey={ADSTERRA_INARTICLE_KEY} width={300} height={250} />
             )}
 
-            <AffPromoCard placement="mobile" />
           </article>
 
           {/* =========================================================================

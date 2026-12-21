@@ -10,6 +10,8 @@ export interface AffOffer {
   cta: string
   badge: string
   href: string
+  logo?: string
+  image?: string
 }
 
 export const AFF_SITE_DOMAIN = "hela-of-mice-and-magic.wiki"
@@ -26,6 +28,7 @@ export const AFF_OFFERS: AffOffer[] = [
     cta: "Shop Govee",
     badge: "Official Store",
     href: "https://rthsu.com/g/yzzx0gmxy0bda39e49c53791d3d079/?ulp=https%3A%2F%2Fstore.govee.com%2F&subid=hela-of-mice-and-magic.wiki",
+    logo: "/aff/logo-govee.png",
   },
   {
     id: "aliexpress",
@@ -37,5 +40,6 @@ export const AFF_OFFERS: AffOffer[] = [
     cta: "See Deals",
     badge: "Global Deals",
     href: "https://rzekl.com/g/1e8d114494bda39e49c516525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fw%2Fwholesale-gaming-controller.html&subid=hela-of-mice-and-magic.wiki",
+    logo: "/aff/logo-aliexpress.svg",
   },
 ]
